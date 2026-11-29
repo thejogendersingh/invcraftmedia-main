@@ -60,10 +60,14 @@
       "gallery.title": "Ayush &amp; Ishika",
       "gallery.swipe": "Swipe to see more",
       "events.title": "The celebrations",
-      "events.mayraDay": "SOMVAR, 25 JAN",
-      "events.mayraTime": "Subah 10:00 baje se",
-      "events.mayraName": "Mayra",
-      "events.mayraPlace": "Sanghvi Nohra, Ahore, Rajasthan",
+      "events.mayraGroomDay": "SOMVAR, 25 JAN",
+      "events.mayraGroomTime": "Subah 10:00 am baje se",
+      "events.mayraGroomName": "Mayra (Groom Side)",
+      "events.mayraGroomPlace": "Sanghvi Nohra, Ahore, Rajasthan",
+      "events.mayraBrideDay": "MANGALVAR, 26 JAN",
+      "events.mayraBrideTime": "Subah 10:00 am baje se",
+      "events.mayraBrideName": "Mayra (Bride Side)",
+      "events.mayraBridePlace": "Sanghvi Nohra, Ahore, Rajasthan",
       "events.bandoliDay": "SOMVAR, 25 JAN",
       "events.bandoliTime": "Ratri 8:00 baje se",
       "events.bandoliName": "Bandoli",
@@ -95,7 +99,7 @@
       "countdown.hours": "Hours",
       "countdown.minutes": "Minutes",
       "countdown.seconds": "Seconds",
-      "countdown.sub": "until the Bandoli, on Monday, 25 January 2027",
+      "countdown.sub": "until the Mayra (Groom Side), on Monday, 25 January 2027",
       "location.title": "Shubhsthal",
       "location.city": "AHORE, RAJASTHAN",
       "location.venue": "Moti Nivas, Dera ki Seri",
@@ -122,8 +126,9 @@
       "rsvp.sub": "Please let us know how many of you are joining each celebration in Ahore.",
       "rsvp.nameLabel": "YOUR NAME",
       "rsvp.namePlaceholder": "e.g. Rajesh Kothari",
-      "rsvp.mayraDate": "Mon, 25 Jan · 10:00 am",
+      "rsvp.mayraGroomDate": "Mon, 25 Jan · 10:00 am",
       "rsvp.bandoliDate": "Mon, 25 Jan · 8:00 pm",
+      "rsvp.mayraBrideDate": "Tue, 26 Jan · 10:00 am",
       "rsvp.haldiDate": "Tue, 26 Jan · 1:00 pm",
       "rsvp.sangeetDate": "Tue, 26 Jan · 8:00 pm",
       "rsvp.weddingLabel": "Baraat, Varmala &amp; Phere",
@@ -171,10 +176,14 @@
       "gallery.title": "आयुष एवं इशिका",
       "gallery.swipe": "और तस्वीरें देखने के लिए स्वाइप करें",
       "events.title": "मांगलिक कार्यक्रम",
-      "events.mayraDay": "सोमवार, २५ जनवरी",
-      "events.mayraTime": "सुबह १०:०० बजे से",
-      "events.mayraName": "मायरा",
-      "events.mayraPlace": "संघवी नोहरा, अहोरे, राजस्थान",
+      "events.mayraGroomDay": "सोमवार, २५ जनवरी",
+      "events.mayraGroomTime": "सुबह १०:०० बजे से",
+      "events.mayraGroomName": "मायरा (वर पक्ष)",
+      "events.mayraGroomPlace": "संघवी नोहरा, अहोरे, राजस्थान",
+      "events.mayraBrideDay": "मंगलवार, २६ जनवरी",
+      "events.mayraBrideTime": "सुबह १०:०० बजे से",
+      "events.mayraBrideName": "मायरा (वधू पक्ष)",
+      "events.mayraBridePlace": "संघवी नोहरा, अहोरे, राजस्थान",
       "events.bandoliDay": "सोमवार, २५ जनवरी",
       "events.bandoliTime": "रात्रि ८:०० बजे से",
       "events.bandoliName": "बन्दोली",
@@ -206,7 +215,7 @@
       "countdown.hours": "घंटे",
       "countdown.minutes": "मिनट",
       "countdown.seconds": "सेकंड",
-      "countdown.sub": "बन्दोली समारोह तक — सोमवार, २५ जनवरी २०२७",
+      "countdown.sub": "मायरा (वर पक्ष) समारोह तक — सोमवार, २५ जनवरी २०२७",
       "location.title": "शुभस्थल",
       "location.city": "अहोरे, राजस्थान",
       "location.venue": "मोती निवास, डेरा की सेरी",
@@ -233,8 +242,9 @@
       "rsvp.sub": "कृपया बताएं कि अहोरे में प्रत्येक समारोह में कितने सदस्य पधार रहे हैं।",
       "rsvp.nameLabel": "आपका नाम",
       "rsvp.namePlaceholder": "जैसे: राजेश कोठारी",
-      "rsvp.mayraDate": "सोमवार, २५ जनवरी · सुबह १०:०० बजे",
+      "rsvp.mayraGroomDate": "सोमवार, २५ जनवरी · सुबह १०:०० बजे",
       "rsvp.bandoliDate": "सोमवार, २५ जनवरी · रात्रि ८:०० बजे",
+      "rsvp.mayraBrideDate": "मंगलवार, २६ जनवरी · सुबह १०:०० बजे",
       "rsvp.haldiDate": "मंगलवार, २६ जनवरी · दोपहर १:०० बजे",
       "rsvp.sangeetDate": "मंगलवार, २६ जनवरी · रात्रि ८:०० बजे",
       "rsvp.weddingLabel": "बारात, वरमाला एवं फेरे",
@@ -788,10 +798,10 @@
   }
 
   // ---------------------------------------------------------
-  // 7. LIVE COUNTDOWN (Target: 25 Jan 2027, 8:00 PM IST — Bandoli)
+  // 7. LIVE COUNTDOWN (Target: 25 Jan 2027, 10:00 AM IST — Mayra Groom Side)
   // ---------------------------------------------------------
   function initCountdown() {
-    const targetMs = new Date("2027-01-25T20:00:00+05:30").getTime();
+    const targetMs = new Date("2027-01-25T10:00:00+05:30").getTime();
     const elD = document.getElementById("cdDays");
     const elH = document.getElementById("cdHours");
     const elM = document.getElementById("cdMins");
@@ -822,12 +832,19 @@
   // 8. ADD TO CALENDAR (.ics FILE DOWNLOAD)
   // ---------------------------------------------------------
   const CALENDAR_EVENTS = {
-    mayra: {
-      title: "Ayush & Ishika — Mayra",
+    mayraGroom: {
+      title: "Ayush & Ishika — Mayra (Groom Side)",
       start: "20270125T043000Z", // 10:00 AM IST
       end: "20270125T083000Z",
       location: "Sanghvi Nohra, Ahore, Rajasthan",
-      desc: "Mayra celebration (Magh Vad 3) — #Jashn-ऐ-इश्का.",
+      desc: "Mayra — Groom Side (Magh Vad 3) — #Jashn-ऐ-इश्का.",
+    },
+    mayraBride: {
+      title: "Ayush & Ishika — Mayra (Bride Side)",
+      start: "20270126T043000Z", // 10:00 AM IST
+      end: "20270126T070000Z",
+      location: "Sanghvi Nohra, Ahore, Rajasthan",
+      desc: "Mayra — Bride Side (Magh Vad 5) — #Jashn-ऐ-इश्का.",
     },
     bandoli: {
       title: "Ayush & Ishika — Bandoli",
@@ -973,7 +990,7 @@
     });
 
     // RSVP Guest Counter Steppers
-    const counts = { bandoli: 1, haldi: 1, sangeet: 1, wedding: 1 };
+    const counts = { mayraGroom: 1, bandoli: 1, mayraBride: 1, haldi: 1, sangeet: 1, wedding: 1 };
     document.querySelectorAll(".stepper").forEach((stepper) => {
       const fn = stepper.getAttribute("data-fn");
       const countEl = stepper.querySelector(".stepper-count");
@@ -995,8 +1012,8 @@
         const name = (nameInput?.value || "").trim() || (currentLang === "hi" ? "मेहमान" : "Guest");
 
         const msg = currentLang === "hi"
-          ? `जय जिनेन्द्र / नमस्ते! चि. आयुष एवं सौ. का. इशिका के विवाह (#Jashn-ऐ-इश्का) के लिए हमारा RSVP:\nनाम: ${name}\n• बन्दोली (25 जनवरी): ${counts.bandoli}\n• हल्दी कार्निवल (26 जनवरी): ${counts.haldi}\n• संगीत संध्या (26 जनवरी): ${counts.sangeet}\n• बारात, वरमाला एवं फेरे (27 जनवरी): ${counts.wedding}\nअहोरे में जल्द मिलते हैं!`
-          : `Jai Jinendra / Namaste! RSVP for Chi. Ayush & Sau. Ka. Ishika's wedding (#Jashn-ऐ-इश्का):\nName: ${name}\n• Bandoli (Mon, 25 Jan): ${counts.bandoli}\n• Haldi Carnival (Tue, 26 Jan): ${counts.haldi}\n• Sangeet Sandhya (Tue, 26 Jan): ${counts.sangeet}\n• Baraat, Varmala & Phere (Wed, 27 Jan): ${counts.wedding}\nCan't wait to celebrate together in Ahore!`;
+          ? `जय जिनेन्द्र / नमस्ते! चि. आयुष एवं सौ. का. इशिका के विवाह (#Jashn-ऐ-इश्का) के लिए हमारा RSVP:\nनाम: ${name}\n• मायरा (वर पक्ष - 25 जनवरी): ${counts.mayraGroom}\n• बन्दोली (25 जनवरी): ${counts.bandoli}\n• मायरा (वधू पक्ष - 26 जनवरी): ${counts.mayraBride}\n• हल्दी कार्निवल (26 जनवरी): ${counts.haldi}\n• संगीत संध्या (26 जनवरी): ${counts.sangeet}\n• बारात, वरमाला एवं फेरे (27 जनवरी): ${counts.wedding}\nअहोरे में जल्द मिलते हैं!`
+          : `Jai Jinendra / Namaste! RSVP for Chi. Ayush & Sau. Ka. Ishika's wedding (#Jashn-ऐ-इश्का):\nName: ${name}\n• Mayra — Groom Side (Mon, 25 Jan): ${counts.mayraGroom}\n• Bandoli (Mon, 25 Jan): ${counts.bandoli}\n• Mayra — Bride Side (Tue, 26 Jan): ${counts.mayraBride}\n• Haldi Carnival (Tue, 26 Jan): ${counts.haldi}\n• Sangeet Sandhya (Tue, 26 Jan): ${counts.sangeet}\n• Baraat, Varmala & Phere (Wed, 27 Jan): ${counts.wedding}\nCan't wait to celebrate together in Ahore!`;
 
         const waUrl = `https://wa.me/919440868551?text=${encodeURIComponent(msg)}`;
         showToast(currentLang === "hi" ? "व्हाट्सएप खुल रहा है..." : "Opening WhatsApp with your RSVP...");
