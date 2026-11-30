@@ -24,7 +24,26 @@ export async function onRequest(context) {
     '/suman-weds-nitin/': '/nitin-weds-suman/',
     '/priyanka-weds-aniket': '/aniket-weds-priyanka/',
     '/priyanka-weds-aniket/': '/aniket-weds-priyanka/',
-    '/ayushi-weds-chirag': '/ayushi-weds-chirag/'
+    '/ayushi-weds-chirag': '/ayushi-weds-chirag/',
+    '/chirag-weds-ayushi': '/chirag-weds-ayushi/',
+    '/het-&-khushi': '/het-and-khushi/',
+    '/het-&-khushi/': '/het-and-khushi/',
+    '/Het-&-khushi': '/het-and-khushi/',
+    '/Het-&-khushi/': '/het-and-khushi/',
+    '/Het-&-Khushi': '/het-and-khushi/',
+    '/Het-&-Khushi/': '/het-and-khushi/',
+    '/het-%26-khushi': '/het-and-khushi/',
+    '/het-%26-khushi/': '/het-and-khushi/',
+    '/Het-%26-Khushi': '/het-and-khushi/',
+    '/Het-%26-Khushi/': '/het-and-khushi/',
+    '/khushi-and-het': '/het-and-khushi/',
+    '/khushi-and-het/': '/het-and-khushi/',
+    '/rishabh-weds-nidhi': '/nidhi-weds-rishabh/',
+    '/rishabh-weds-nidhi/': '/nidhi-weds-rishabh/',
+    '/himanshu-weds-shikha': '/himanshu-and-shikha/',
+    '/himanshu-weds-shikha/': '/himanshu-and-shikha/',
+    '/shikha-and-himanshu': '/himanshu-and-shikha/',
+    '/shikha-and-himanshu/': '/himanshu-and-shikha/'
   };
 
   if (aliasRedirects[pathname]) {
@@ -33,6 +52,7 @@ export async function onRequest(context) {
 
   // Handle direct alias pages & assets (keeps alias URL in address bar)
   for (const [aliasPrefix, targetPrefix] of [
+    ['/chirag-weds-ayushi/', '/invitations/chirag-weds-ayushi-groom/'],
     ['/ayushi-weds-chirag/', '/invitations/chirag-weds-ayushi/'],
     ['/sanchita-weds-dharmendra/', '/invitations/sanchita-weds-dharmendhra/'],
     ['/dharmendhra-weds-sanchita/', '/invitations/dharmendra-weds-sanchita/'],
