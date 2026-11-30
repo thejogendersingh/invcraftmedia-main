@@ -159,6 +159,13 @@
 # STANDARD CLIENT INVITATIONS
 # ==========================================
 
+# Client: nidhi-weds-rishabh (Nidhi Garg & Rishabh Agrawal - Bride Side Code #010)
+/nidhi-weds-rishabh          /nidhi-weds-rishabh/                               302
+/nidhi-weds-rishabh/         /invitations/nidhi-weds-rishabh/index.html         200
+/nidhi-weds-rishabh/*        /invitations/nidhi-weds-rishabh/:splat             200
+/rishabh-weds-nidhi          /nidhi-weds-rishabh/                               302
+/rishabh-weds-nidhi/         /nidhi-weds-rishabh/                               302
+
 # Client: himanshu-and-shikha (Himanshu & Shikha - Engagement Ceremony)
 /himanshu-and-shikha         /himanshu-and-shikha/                               302
 /himanshu-and-shikha/        /invitations/himanshu-and-shikha/index.html         200
@@ -411,12 +418,12 @@
 /vikas-weds-nisarga/        /nisarga-weds-vikas/                               302
 /vikas-weds-nisarga/*       /invitations/nisarga-weds-vikas/:splat             200
 
-# Client: Chirag weds Ayushi (Chirag Garg & Ayushi Agrawal)
+# Client: Chirag weds Ayushi (Groom Side - Code #010 Floral Gatefold)
 /chirag-weds-ayushi         /chirag-weds-ayushi/                               302
-/chirag-weds-ayushi/        /invitations/chirag-weds-ayushi/index.html         200
-/chirag-weds-ayushi/*       /invitations/chirag-weds-ayushi/:splat             200
+/chirag-weds-ayushi/        /invitations/chirag-weds-ayushi-groom/index.html   200
+/chirag-weds-ayushi/*       /invitations/chirag-weds-ayushi-groom/:splat       200
 
-# Client alias: ayushi-weds-chirag (direct Bride-first URL)
+# Client: Ayushi weds Chirag (Bride Side - Untouched Live Invitation)
 /ayushi-weds-chirag         /ayushi-weds-chirag/                               302
 /ayushi-weds-chirag/        /invitations/chirag-weds-ayushi/index.html         200
 /ayushi-weds-chirag/*       /invitations/chirag-weds-ayushi/:splat             200

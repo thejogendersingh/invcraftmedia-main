@@ -1262,13 +1262,13 @@ body.scroll-locked {
 .couple-arch-frame {
   position: relative;
   flex-shrink: 0;
-  width: clamp(110px, 32cqw, 140px);
-  height: clamp(145px, 42cqw, 180px);
-  border-radius: 50% 50% 16px 16px;
+  width: clamp(200px, 58cqw, 240px);
+  height: clamp(215px, 62cqw, 255px);
+  border-radius: 18px;
   overflow: hidden;
-  border: 2px solid var(--gold-bright);
-  box-shadow: 0 8px 24px rgba(74, 46, 53, 0.18);
-  margin-bottom: 6px;
+  border: 2.5px solid var(--gold-bright);
+  box-shadow: 0 10px 28px rgba(74, 46, 53, 0.2), 0 0 0 4px rgba(255, 253, 248, 0.85), 0 0 0 5.5px rgba(217, 182, 90, 0.45);
+  margin-bottom: 8px;
   background: #fbf6ec;
 }
 
@@ -1276,7 +1276,7 @@ body.scroll-locked {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 12%;
   display: block;
 }
 

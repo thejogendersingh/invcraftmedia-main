@@ -40,7 +40,7 @@ const CONFIG = {
 
   entranceVideo: "./Assets/entrance_video.mp4",
   entrancePoster: "./Assets/Entrance_first_frame.webp",
-  backgroundMusic: "./Assets/wedding-song.mp3",
+  backgroundMusic: "./Assets/wedding-song.mp3?v=2",
 
   sectionBackgrounds: {
     hero: "./Assets/bg_images/bg_hero_mobile.webp",
@@ -299,7 +299,7 @@ function applyConfigToDOM() {
 
   const footerNames = document.querySelector('.footer-names');
   if (footerNames && CONFIG.groom.name && CONFIG.bride.name) {
-    footerNames.textContent = `${CONFIG.bride.name} & ${CONFIG.groom.name}`;
+    footerNames.textContent = `${CONFIG.groom.name} & ${CONFIG.bride.name}`;
   }
 }
 
@@ -1448,7 +1448,7 @@ function setLanguage(lang) {
   if (lang !== 'en' && lang !== 'hi') lang = 'en';
   AppState.currentLang = lang;
   try {
-    localStorage.setItem('himanshu_shikha_lang_v2', lang);
+    localStorage.setItem('himanshu_shikha_lang_v3', lang);
   } catch (e) { }
 
   document.documentElement.lang = lang;
@@ -1490,17 +1490,17 @@ function initLanguageSwitcher() {
   const langBtn = document.getElementById('langToggleBtn');
   if (!langBtn) return;
 
-  // Default strictly to Hindi (hi) unless user explicitly clicks EN
-  let savedLang = 'hi';
+  // Default strictly to English (en); Hindi is secondary on toggle
+  let savedLang = 'en';
   try {
-    const cached = localStorage.getItem('himanshu_shikha_lang_v2');
+    const cached = localStorage.getItem('himanshu_shikha_lang_v3');
     if (cached === 'en' || cached === 'hi') {
       savedLang = cached;
     } else {
-      savedLang = 'hi';
+      savedLang = 'en';
     }
   } catch (e) {
-    savedLang = 'hi';
+    savedLang = 'en';
   }
 
   langBtn.addEventListener('click', (e) => {
@@ -1539,5 +1539,5 @@ document.addEventListener('DOMContentLoaded', () => {
   try { initWeddingEvents(); } catch (e) { console.error(e); }
   try { initShareAndHashtag(); } catch (e) { console.error(e); }
   try { initLanguageSwitcher(); } catch (e) { console.error(e); }
-  try { setLanguage(AppState.currentLang || 'hi'); } catch (e) { console.error(e); }
+  try { setLanguage(AppState.currentLang || 'en'); } catch (e) { console.error(e); }
 });
