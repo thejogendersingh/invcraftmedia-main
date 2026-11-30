@@ -159,6 +159,15 @@
 # STANDARD CLIENT INVITATIONS
 # ==========================================
 
+# Client: himanshu-and-shikha (Himanshu & Shikha - Engagement Ceremony)
+/himanshu-and-shikha         /himanshu-and-shikha/                               302
+/himanshu-and-shikha/        /invitations/himanshu-and-shikha/index.html         200
+/himanshu-and-shikha/*       /invitations/himanshu-and-shikha/:splat             200
+/himanshu-weds-shikha        /himanshu-and-shikha/                               302
+/himanshu-weds-shikha/       /himanshu-and-shikha/                               302
+/shikha-and-himanshu         /himanshu-and-shikha/                               302
+/shikha-and-himanshu/        /himanshu-and-shikha/                               302
+
 # Client: het-weds-khushi (Het Shah & Khushi Shah - Engagement Invitation)
 /het-weds-khushi         /het-weds-khushi/                               302
 /het-weds-khushi/        /invitations/het-weds-khushi/index.html         200
