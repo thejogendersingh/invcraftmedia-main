@@ -40,7 +40,7 @@ const CONFIG = {
 
   entranceVideo: "./Assets/entrance_video.mp4",
   entrancePoster: "./Assets/Entrance_first_frame.webp",
-  backgroundMusic: "./Assets/wedding-song.mp3?v=2",
+  backgroundMusic: "./Assets/wedding-song.mp3?v=3",
 
   sectionBackgrounds: {
     hero: "./Assets/bg_images/bg_hero_mobile.webp",
