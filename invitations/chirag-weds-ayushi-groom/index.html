@@ -516,9 +516,121 @@
 				padding: 14px 14px 18px;
 			}
 		}
+	
+		/* Top-Right Floating Hindi / EN Language Switcher */
+		.ca-lang-switch {
+			position: fixed;
+			top: 14px;
+			right: 14px;
+			z-index: 99995;
+			display: inline-flex;
+			align-items: center;
+			padding: 3px;
+			border-radius: 999px;
+			background: rgba(255, 250, 240, 0.92);
+			-webkit-backdrop-filter: blur(10px);
+			backdrop-filter: blur(10px);
+			border: 1.3px solid rgba(197, 147, 59, 0.8);
+			box-shadow: 0 6px 20px rgba(95, 37, 15, 0.22);
+		}
+		.ca-lang-btn {
+			border: none;
+			background: transparent;
+			color: #5f250f;
+			font-family: 'Montserrat', 'Noto Serif Devanagari', sans-serif;
+			font-size: 11.5px;
+			font-weight: 700;
+			padding: 6px 12px;
+			border-radius: 999px;
+			cursor: pointer;
+			transition: all 0.22s ease;
+			line-height: 1.1;
+		}
+		.ca-lang-btn.is-active {
+			background: linear-gradient(135deg, #6e2810, #9b3d1a);
+			color: #fdf6e9;
+			box-shadow: 0 2px 8px rgba(95, 37, 15, 0.25);
+		}
+
+		/* Keep music button neatly shifted if top-right overlaps on small screens */
+		.siyaram-music-wrap {
+			top: 14px !important;
+			left: 14px !important;
+			right: auto !important;
+		}
+
+		/* Royal Feast / Sneh Milan Section below Couple Intro */
+		.ca-feast-section {
+			position: relative;
+			background: transparent;
+			padding: 40px 16px 48px;
+			text-align: center;
+			color: #5f250f;
+		}
+		.ca-feast-card {
+			max-width: 500px;
+			margin: 0 auto;
+			background: rgba(255, 250, 240, 0.92);
+			border: 1.6px solid rgba(197, 147, 59, 0.72);
+			border-radius: 24px;
+			padding: 26px 20px 24px;
+			box-shadow: 0 12px 32px rgba(95, 37, 15, 0.12), inset 0 0 0 4px rgba(255, 252, 245, 0.82);
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 10px;
+		}
+		.ca-feast-row {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 2px;
+			width: 100%;
+			padding-bottom: 10px;
+			border-bottom: 1px dashed rgba(197, 147, 59, 0.4);
+		}
+		.ca-feast-row:last-of-type {
+			border-bottom: none;
+			padding-bottom: 2px;
+		}
+		.ca-feast-label {
+			font-family: var(--hi-ui);
+			font-size: 11.5px;
+			font-weight: 700;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+			color: #9e6b24;
+		}
+		.ca-feast-val {
+			font-family: var(--hi-serif);
+			font-size: clamp(16.5px, 4.3vw, 19.5px);
+			font-weight: 700;
+			color: #5f250f;
+			line-height: 1.4;
+		}
+		html[lang="en"] .ca-section-heading,
+		html[lang="en"] .ca-pair-name,
+		html[lang="en"] .ca-gal-caption {
+			font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif !important;
+			font-weight: 700 !important;
+		}
+		html[lang="en"] .ca-feast-val,
+		html[lang="en"] .ca-name-line,
+		html[lang="en"] .ca-firm-title,
+		html[lang="en"] .ca-firm-addr,
+		html[lang="en"] .ca-pair-parents,
+		html[lang="en"] .ca-pair-grand {
+			font-family: 'Cormorant Garamond', Georgia, serif !important;
+		}
 	</style>
 </head>
 <body class="siyaram-body">
+	<!-- ============ TOP-RIGHT LANGUAGE SWITCHER (हिन्दी / EN) ============ -->
+	<div class="ca-lang-switch" role="group" aria-label="Language Switcher">
+		<button type="button" class="ca-lang-btn is-active" data-ca-lang="hi" aria-pressed="true">हिन्दी</button>
+		<button type="button" class="ca-lang-btn" data-ca-lang="en" aria-pressed="false">EN</button>
+	</div>
+
 
 	<!-- ============ INTRO VIDEO OVERLAY (TOUCH TO PLAY) ============ -->
 	<div id="intro-overlay" class="intro-overlay">
@@ -937,7 +1049,7 @@
 				<!-- Groom Card (Left - Groom Side First) -->
 				<article class="ca-pair-card siyaram-reveal" data-siyaram-reveal="rise">
 					<div class="ca-pair-arch">
-						<img src="./assets/couple/single-groom.webp" alt="चिराग गर्ग - वर" loading="lazy">
+						<img src="./assets/couple/single-groom.webp?v=2" alt="चिराग गर्ग - वर" loading="lazy">
 					</div>
 					<span class="ca-pair-role">वर</span>
 					<h3 class="ca-pair-name">चिराग गर्ग</h3>
@@ -957,6 +1069,22 @@
 					<p class="ca-pair-parents">सुपुत्री: श्रीमती संगीता अग्रवाल एवं श्री सतीश अग्रवाल</p>
 					<p class="ca-pair-grand">सुपौत्री: स्व. श्रीमती राम दुलारी देवी एवं स्व. श्री किशनलाल जी अग्रवाल</p>
 				</article>
+			</div>
+		</section>
+
+		
+		<!-- ============ SECTION A2: स्नेह संध्या एवं व्यंजनों की बगिया ============ -->
+		<section class="siyaram-flow ca-feast-section" id="chirag-feast" aria-label="स्नेह संध्या एवं व्यंजनों की बगिया">
+			<img class="siyaram-flow__ornament siyaram-reveal" data-siyaram-reveal="rise" src="./assets/siyaram/images/decorations/lotus-ornament-mobile.webp" alt="" draggable="false">
+			<h2 class="ca-section-heading siyaram-reveal" data-siyaram-reveal="zoom" data-en="Sneh Sandhya &amp; Wedding Dinner" style="font-size: clamp(26px, 7vw, 38px); color: #7b2d14;">स्नेह संध्या एवं स्वरुचि भोज</h2>
+			<div class="ca-orn-divider" style="margin-bottom: 18px;" aria-hidden="true">
+				<span class="line"></span><span class="gem"></span><span class="line"></span>
+			</div>
+
+			<div class="ca-name-list siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="60" style="gap: 8px;">
+				<span class="ca-name-line" data-en="Date – 12 December 2026, Saturday">दिनांक – 12 दिसम्बर 2026, शनिवार</span>
+				<span class="ca-name-line" data-en="Time – 8:00 PM onwards till your arrival">समय – रात्रि 08 बजे से आपके आगमन तक</span>
+				<span class="ca-name-line" data-en="Venue – Purple Orchid Hotel &amp; Resort, Ambikapur">स्थान – पर्पल ऑर्किड होटल एंड रिसॉर्ट, अंबिकापुर</span>
 			</div>
 		</section>
 
@@ -1168,6 +1296,144 @@
 					'अतिथि: ' + guests +
 					(msg ? '\nसंदेश: ' + msg : '');
 				window.open('https://wa.me/919806685600?text=' + encodeURIComponent(text), '_blank', 'noopener');
+			});
+		})();
+	</script>
+
+	<script>
+		(function () {
+			var MAP = [
+				['.intro-tap-heading', 'निमंत्रण खोलें', 'Tap to Open'],
+				['.siyaram-scrollcue__text', 'नीचे देखें', 'Scroll Down'],
+				['.siyaram-hero__name--first', 'चिराग', 'Chirag'],
+				['.siyaram-hero__connector', 'संग', '&'],
+				['.siyaram-hero__name--second', 'आयुषी', 'Ayushi'],
+				['.siyaram-details__parents--first', '<span class="iu-nm">श्रीमती रजनी गर्ग</span> एवं <span class="iu-nm">श्री संजय गर्ग</span>', '<span class="iu-nm">Smt. Rajni Garg</span> &amp; <span class="iu-nm">Shri Sanjay Garg</span>'],
+				['.siyaram-details__line', 'स्व. श्रीमती रोशनी गर्ग एवं स्व. श्री रामलाल गर्ग के पावन आशीर्वाद से, हम आपको अपने सुपुत्र के शुभ विवाह में सादर आमंत्रित करते हैं', 'With joy and the blessings of Late Smt. Roshni Garg &amp; Late Shri Ram Lal Garg, we invite you to the wedding of their beloved son'],
+				['.siyaram-details__name--first', 'चिराग', 'Chirag'],
+				['.siyaram-details__connector', 'संग', 'with'],
+				['.siyaram-details__name--second', 'आयुषी', 'Ayushi'],
+				['.siyaram-details__label', 'सुपुत्री', 'Daughter of'],
+				['.siyaram-details__parents--second', '<span class="iu-nm">श्रीमती संगीता अग्रवाल</span> एवं <span class="iu-nm">श्री सतीश अग्रवाल</span>', '<span class="iu-nm">Smt. Sangeeta Agrawal</span> &amp; <span class="iu-nm">Shri Satish Agrawal</span>'],
+				['.siyaram-details__intro', 'सुपौत्री स्व. श्रीमती राम दुलारी देवी एवं स्व. श्री किशनलाल जी अग्रवाल। आपके स्नेहमय आगमन एवं शुभाशीर्वाद से यह पावन उत्सव और भी मंगलमय होगा।', 'Granddaughter of Late Smt. Ram Dulari Devi &amp; Late Shri Kishan Lalji Agrawal. Your gracious presence and blessings will make our celebration truly memorable.'],
+				['.siyaram-date__eyebrow', 'पावन शुभ तिथि', 'A Date To Remember'],
+				['.siyaram-date__hint', 'तिथि जानने के लिए दिलों को स्क्रैच करें ❤️', 'Scratch the hearts to reveal the date ❤️'],
+				['.siyaram-date__msg', '09 से 12 दिसम्बर 2026 · अंबिकापुर — हमारे नवजीवन के इस पावन उत्सव में सपरिवार पधारकर हमें अनुगृहीत करें।', '9th to 12th December 2026 · Ambikapur — Mark your calendars as our forever begins with your blessings.'],
+				['.siyaram-couple__heading', '<span>मिलिए हमारे</span><br><span>वर एवं वधू से</span>', '<span>Meet the</span><br><span>Groom &amp; Bride</span>'],
+				['.siyaram-couple__message', 'प्रेम, विश्वास और बड़ों के पावन आशीर्वाद से सजे इस मंगल उत्सव में पधारकर हमारी खुशियों को और भी यादगार बनाइए!', 'With our hearts full and smiles wide, come celebrate our love, share our joy, and help make this day a memory we will cherish forever!'],
+				['.siyaram-timeline__heading', '<span class="siyaram-only-mobile">मांगलिक कार्यक्रम</span><span class="siyaram-only-desktop">मांगलिक कार्यक्रम</span>', '<span class="siyaram-only-mobile">Our Celebrations</span><span class="siyaram-only-desktop">Our Celebrations</span>'],
+				['.siyaram-timeline__subtext', '09 से 12 दिसम्बर 2026 · रस्मों, संगीत और खुशियों के पावन पल', '9th – 12th December 2026 · Save these dates, we would love to celebrate with you'],
+				['#chirag-pair .ca-section-eyebrow', 'शुभ संगम', 'Groom &amp; Bride'],
+				['#chirag-pair .ca-section-heading', 'वर एवं वधू परिचय', 'The Elegant Pair'],
+				['#chirag-pair .ca-section-sub', 'बड़ों के आशीर्वाद और स्नेह से जुड़ा दो हृदयों का पावन बंधन', 'Two souls united in love, grace, and the blessings of our elders'],
+				['#siyaram-family .siyaram-flow__heading', 'हमारे परिवार एवं प्रतिष्ठान', 'Our Families &amp; Firms'],
+				['#siyaram-family .siyaram-flow__subtext', 'पूर्वजों के पावन आशीर्वाद तथा स्वजनों के असीम स्नेह के साथ', 'With the divine blessings of our ancestors and the loving presence of our elders &amp; relatives'],
+				['#chirag-gallery .ca-section-eyebrow', 'हमारी यादें', 'Our Gallery'],
+				['#chirag-gallery .ca-section-heading', 'मधुर झलकियाँ', 'Moments Together'],
+				['#chirag-gallery .ca-section-sub', 'प्रेम, उल्लास और सुनहरे पलों की खूबसूरत तस्वीरें', 'A glimpse into our cherished journey and golden memories'],
+				['#siyaram-rsvp .ca-section-heading', 'शुभ उत्सव में पधारें', 'Join Our Celebration'],
+				['#siyaram-rsvp .ca-section-sub', 'कृपया 1 दिसम्बर 2026 तक अपने आगमन की पुष्टि करें', 'Kindly respond by 1 December 2026'],
+				['.ca-rsvp-submit', 'व्हाट्सएप पर RSVP भेजें', 'Send RSVP on WhatsApp'],
+				['.siyaram-countdown__heading', 'पावन विवाह मुहूर्त', 'The Auspicious Muhurtham'],
+				['.siyaram-countdown__text', 'हमारे जीवन के इस सबसे शुभ और आनंदमय दिन पर आपके आगमन की प्रतीक्षा है', 'Our families are delighted that you will join us for one of the happiest days of our lives']
+			];
+
+			var EXACT = {
+				'दिन': 'Days', 'माह': 'Month', 'दिस.': 'DEC', 'वर्ष': 'Year', 'घंटे': 'Hours', 'मिनट': 'Mins', 'सेकंड': 'Secs',
+				'09 दिसम्बर 2026': '09th Dec 2026', '10 दिसम्बर 2026': '10th Dec 2026', '11 दिसम्बर 2026': '11th Dec 2026', '12 दिसम्बर 2026': '12th Dec 2026',
+				'श्याम पाठ': 'Shyam Path', 'प्रातः 11:00 बजे': '11:00 AM', 'हल्दात': 'Haldat', 'सायं 04:00 बजे': '04:00 PM',
+				'बान': 'Baan', 'प्रातः 10:00 बजे': '10:00 AM', 'मेहंदी': 'Mehndi',
+				'कार्निवल': 'Carnival', 'प्रातः 10:00 बजे से': '10:00 AM Onwards',
+				'नेग तिलक': 'Neg Tilak', 'सायं 05:00 बजे': '05:00 PM', 'संगीत': 'Sangeet', 'सायं 07:00 बजे': '07:00 PM',
+				'स्वागत समारोह': 'Reception', 'रात्रि 08:00 बजे से': '08:00 PM Onwards',
+				'शुभ विवाह': 'Shubh Vivah', 'रात्रि · शुभ लग्नानुसार': 'Night · Auspicious Muhurat',
+				'होटल मयूरा': 'Hotel Mayura', 'अग्रसेन भवन': 'Agrasen Bhawan', 'द ग्रैंड इम्पेरिया': 'The Grand Imperia',
+				'पर्पल ऑर्किड होटल एंड रिसॉर्ट': 'Purple Orchid Hotel & Resort',
+				'अंबिकापुर (छत्तीसगढ़)': 'Ambikapur, Chhattisgarh',
+				'रिसेप्शन एवं स्वरुचि भोज · अंबिकापुर': 'Reception & Dinner · Ambikapur',
+				'पाणिग्रहण संस्कार एवं फेरे · अंबिकापुर': 'Panigrahan Sanskar & Phere · Ambikapur',
+				'रास्ता देखें': 'Directions', '📅 कैलेंडर': '📅 Add to Calendar',
+				'वर': 'The Groom', 'वधू': 'The Bride', 'चिराग गर्ग': 'Chirag Garg', 'आयुषी अग्रवाल': 'Ayushi Agrawal',
+				'सुपुत्र: श्रीमती रजनी गर्ग एवं श्री संजय गर्ग': 'Son of Smt. Rajni Garg & Shri Sanjay Garg',
+				'सुपुत्री: श्रीमती संगीता अग्रवाल एवं श्री सतीश अग्रवाल': 'Daughter of Smt. Sangeeta Agrawal & Shri Satish Agrawal',
+				'सुपौत्री: स्व. श्रीमती राम दुलारी देवी एवं स्व. श्री किशनलाल जी अग्रवाल': 'Granddaughter of Late Smt. Ram Dulari Devi & Late Shri Kishan Lalji Agrawal',
+				'दर्शनाभिलाषी · गर्ग परिवार': 'Darshanabhilashi · Garg Family', 'आपके स्नेहमय स्वागत को उत्सुक': 'Desire Your Gracious Presence',
+				'श्री प्रेमचंद गर्ग': 'Shri Premchand Garg', 'श्री संजय गर्ग': 'Shri Sanjay Garg', 'श्री प्रवीण गर्ग': 'Shri Parveen Garg',
+				'श्री दीपक गर्ग': 'Shri Deepak Garg', 'स्व. आशीष गर्ग': 'Late Aashish Garg', 'श्री अमित गर्ग': 'Shri Amit Garg',
+				'श्री सुयश गर्ग': 'Shri Suyash Garg', 'श्री हर्ष गर्ग': 'Shri Harsh Garg', 'एवं समस्त गर्ग परिवार': '& Entire Garg Family',
+				'वर पक्ष के प्रतिष्ठान · गर्ग परिवार': "Groom's Side Firms · Garg Family",
+				'वधू पक्ष के प्रतिष्ठान · अग्रवाल परिवार': "Bride's Side Firms · Agrawal Family",
+				'माँ दुर्गा वस्त्रालय': 'Maa Durga Vastralaya', 'अग्रसेन चौक, अंबिकापुर': 'Agrasen Chowk, Ambikapur',
+				'सी.ए. चिराग गर्ग एंड एसोसिएट्स': 'CA Chirag Garg & Associates', 'कुंडला सिटी, अंबिकापुर': 'Kundla City, Ambikapur',
+				'पी.जी. होजरी': 'P.G. Hosiery', 'महामाया गेट, अंबिकापुर': 'Mahamaya Gate, Ambikapur',
+				'भक्ति साड़ी निकेतन': 'Bhakti Saree Niketan', 'सुयश गर्ग (सॉफ्टवेयर इंजीनियर) · रिंग रोड, जरहागढ़, अंबिकापुर': 'Suyash Garg (Software Engineer) · Ring Road, Jarahgarh, Ambikapur',
+				'दीपक ड्रेसेस': 'Deepak Dresses', 'एयरपोर्ट रोड, अंबिकापुर': 'Airport Road, Ambikapur',
+				'श्री श्याम वूलटेक्स': 'Shri Shyam Wooltex', 'बरसत रोड, पानीपत (हरियाणा)': 'Barsat Road, Panipat (Haryana)',
+				'चंदगीराम कोल्ड स्टोरेज एंड रियल इस्टेट प्रा. लि.': 'Chandgiram Cold Storage & Real Estate Pvt. Ltd.', 'छातामुड़ा बाईपास, उड़ीसा रोड, रायगढ़ (छ.ग.)': 'Chhatamuda Bypass, Odisha Road, Raigarh (C.G.)',
+				'चंदगीराम श्री किशन': 'Chandgiram Shri Kishan', 'सदर रोड, अंबिकापुर (छ.ग.)': 'Sadar Road, Ambikapur (C.G.)',
+				'आयुष ट्रेडर्स': 'Ayush Traders', 'शंकर नगर, रायपुर (छ.ग.)': 'Shankar Nagar, Raipur (C.G.)',
+				'जय बालाजी एग्रो': 'Jai Balaji Agro', 'बगीडीही, अंबिकापुर (छ.ग.)': 'Bagidihi, Ambikapur (C.G.)',
+				'श्री किशन फूड एंड कोल्ड स्टोरेज': 'Shri Kishan Food & Cold Storage', 'मेटल पार्क, रायपुर (छ.ग.)': 'Metal Park, Raipur (C.G.)',
+				'जय बालाजी कोल्ड स्टोरेज': 'Jai Balaji Cold Storage', 'सोनपुरकला, अंबिकापुर (छ.ग.)': 'Sonpurkala, Ambikapur (C.G.)',
+				'मातृछाया इंडस्ट्रीज': 'Matrichhaya Industries', 'कोरबा (छ.ग.)': 'Korba (C.G.)',
+				'स्नेह': 'Love', 'उल्लास': 'Joy', 'संगम': 'Together', 'सदैव': 'Forever', 'विश्वास': 'Always', 'हमसफ़र': 'Soulmates',
+				'संपर्क सूत्र · गर्ग परिवार': 'Contact · Garg Family', 'व्हाट्सएप': 'WhatsApp',
+				'चिराग एवं आयुषी • #ChiragKiAyushi • 09–12 दिसम्बर 2026': 'Chirag & Ayushi • #ChiragKiAyushi • 9–12 December 2026'
+			};
+
+			// Store original Hindi for exact-text nodes & data-en nodes
+			var exactNodes = [];
+			document.querySelectorAll('span, h3, p, figcaption').forEach(function (el) {
+				if (el.children.length === 0) {
+					var t = el.textContent.trim();
+					if (EXACT[t]) exactNodes.push({ el: el, hi: t, en: EXACT[t] });
+				}
+			});
+			var dataEnNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en]')).map(function (el) {
+				return { el: el, hi: el.innerHTML, en: el.getAttribute('data-en') };
+			});
+			var groomGrand = document.querySelector('#chirag-pair .ca-pair-card:first-child .ca-pair-grand');
+			var groomGrandHi = groomGrand ? groomGrand.innerHTML : '';
+
+			function setLang(lang) {
+				document.documentElement.lang = lang;
+				document.querySelectorAll('.ca-lang-btn').forEach(function (b) {
+					var act = b.getAttribute('data-ca-lang') === lang;
+					b.classList.toggle('is-active', act);
+					b.setAttribute('aria-pressed', String(act));
+				});
+				MAP.forEach(function (item) {
+					var el = document.querySelector(item[0]);
+					if (el) el.innerHTML = (lang === 'en') ? item[2] : item[1];
+				});
+				exactNodes.forEach(function (n) { n.el.textContent = (lang === 'en') ? n.en : n.hi; });
+				dataEnNodes.forEach(function (n) { n.el.innerHTML = (lang === 'en') ? n.en : n.hi; });
+				if (groomGrand) {
+					groomGrand.innerHTML = (lang === 'en')
+						? 'Grandson of Late Smt. Roshni Garg &amp; Late Shri Ram Lal Garg<br>Ambikapur, Chhattisgarh'
+						: groomGrandHi;
+				}
+				var nameIn = document.getElementById('caRsvpName');
+				var msgIn = document.getElementById('caRsvpMsg');
+				var stSel = document.getElementById('caRsvpStatus');
+				var guSel = document.getElementById('caRsvpGuests');
+				if (nameIn) nameIn.placeholder = lang === 'en' ? 'Your name' : 'आपका शुभ नाम';
+				if (msgIn) msgIn.placeholder = lang === 'en' ? 'Your message for the couple (optional)' : 'वर-वधू के लिए शुभकामना संदेश (वैकल्पिक)';
+				if (stSel) {
+					stSel.options[0].text = stSel.options[0].value = lang === 'en' ? 'Joyfully accepts' : 'सस्नेह पधार रहे हैं';
+					stSel.options[1].text = stSel.options[1].value = lang === 'en' ? 'Regretfully declines' : 'खेद है, उपस्थित नहीं हो सकेंगे';
+				}
+				if (guSel) {
+					var gList = lang === 'en'
+						? ['1 guest', '2 guests', '3 guests', '4 guests', '5+ guests (Family)']
+						: ['1 अतिथि', '2 अतिथि', '3 अतिथि', '4 अतिथि', '5+ अतिथि (सपरिवार)'];
+					for (var i = 0; i < gList.length; i++) guSel.options[i].text = guSel.options[i].value = gList[i];
+				}
+				try { localStorage.setItem('ca_groom_lang', lang); } catch (e) {}
+			}
+
+			document.querySelectorAll('.ca-lang-btn').forEach(function (btn) {
+				btn.addEventListener('click', function () { setLang(btn.getAttribute('data-ca-lang')); });
 			});
 		})();
 	</script>
