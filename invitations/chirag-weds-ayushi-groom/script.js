@@ -75,6 +75,16 @@ window.inviteutsavSiyaramData = {
       "index": 3
     },
     {
+      "name": "Chaak Bhat Mayra",
+      "date": "12th December 2026",
+      "dateShort": "12th Dec 2026",
+      "time": "10:00 AM",
+      "venue": "Purple Orchid Hotel & Resort",
+      "address": "Ambikapur, Chhattisgarh",
+      "mapUrl": "https://maps.google.com/?q=Purple+Orchid+Hotel+and+Resort+Ambikapur",
+      "index": 4
+    },
+    {
       "name": "Reception",
       "date": "12th December 2026",
       "dateShort": "12th Dec 2026",
@@ -82,7 +92,7 @@ window.inviteutsavSiyaramData = {
       "venue": "Purple Orchid Hotel & Resort",
       "address": "Ambikapur, Chhattisgarh",
       "mapUrl": "https://maps.google.com/?q=Purple+Orchid+Hotel+and+Resort+Ambikapur",
-      "index": 4
+      "index": 5
     },
     {
       "name": "Shubh Vivah & Phere",
@@ -92,7 +102,7 @@ window.inviteutsavSiyaramData = {
       "venue": "Purple Orchid Hotel & Resort",
       "address": "Ambikapur, Chhattisgarh",
       "mapUrl": "https://maps.google.com/?q=Purple+Orchid+Hotel+and+Resort+Ambikapur",
-      "index": 5
+      "index": 6
     }
   ],
   "venues": [
