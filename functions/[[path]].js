@@ -16,8 +16,6 @@ export async function onRequest(context) {
     '/dharmendhra-weds-sanchita/': '/dharmendra-weds-sanchita/',
     '/kirti-weds-arpan': '/arpan-weds-kirti/',
     '/kirti-weds-arpan/': '/arpan-weds-kirti/',
-    '/sneha-weds-shouvik': '/shouvik-weds-sneha/',
-    '/sneha-weds-shouvik/': '/shouvik-weds-sneha/',
     '/kiran-weds-sameeksha': '/sameeksha-weds-kiran/',
     '/kiran-weds-sameeksha/': '/sameeksha-weds-kiran/',
     '/suman-weds-nitin': '/nitin-weds-suman/',
