@@ -340,9 +340,9 @@
 /kirti-weds-arpan/        /arpan-weds-kirti/                               302
 /kirti-weds-arpan/*       /arpan-weds-kirti/:splat                         302
 
-/sneha-weds-shouvik         /shouvik-weds-sneha/                               302
-/sneha-weds-shouvik/        /shouvik-weds-sneha/                               302
-/sneha-weds-shouvik/*       /shouvik-weds-sneha/:splat                         302
+/sneha-weds-shouvik         /sneha-weds-shouvik/                                   301
+/sneha-weds-shouvik/        /invitations/sneha-weds-shouvik/index.html         200
+/sneha-weds-shouvik/*       /invitations/sneha-weds-shouvik/:splat        200
 
 /kiran-weds-sameeksha         /sameeksha-weds-kiran/                               302
 /kiran-weds-sameeksha/        /sameeksha-weds-kiran/                               302
