@@ -271,4 +271,12 @@ Before every production deployment:
 - Verify all invitation URLs and asset paths.
 - Report any resource-limit risks before deployment.
 
+## 12. Existing Invitation Template Reuse
+- When a user chooses an existing invitation as a template, preserve that source invitation unchanged.
+- Copy the complete source invitation folder into a new, separate folder named from the new couple's names.
+- Make all client-specific edits only in the new folder; do not edit any other invitation or shared site code.
+- Use the source for its complete design and behavior, and replace its client data with details supplied for the new invitation.
+- Keep requested photo/gallery sections in the new copy, but leave their image slots empty when the user says they will add images manually.
+- Before delivery, verify the source invitation has no diff and the new invitation's asset paths resolve only within its own folder.
+
 

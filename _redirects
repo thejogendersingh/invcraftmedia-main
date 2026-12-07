@@ -440,3 +440,8 @@
 /hindu-sample               /hindu-sample/                                     302
 /hindu-sample/              /invitations/hindu-sample/index.html               200
 /hindu-sample/*             /invitations/hindu-sample/:splat                   200
+
+# Client: uditanshu-weds-shirali
+/uditanshu-weds-shirali         /uditanshu-weds-shirali/                               302
+/uditanshu-weds-shirali/        /invitations/uditanshu-weds-shirali/index.html         200
+/uditanshu-weds-shirali/*       /invitations/uditanshu-weds-shirali/:splat             200
