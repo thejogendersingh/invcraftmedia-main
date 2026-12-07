@@ -275,8 +275,8 @@ a {
 
 .bc-hero__crest {
   position: relative;
-  margin-top: clamp(148px, 22.5vh, 210px);
-  width: clamp(114px, 25vw, 146px);
+  margin-top: clamp(168px, 24.5vh, 225px);
+  width: clamp(112px, 24vw, 142px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -294,9 +294,9 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-bottom: 6%;
+  padding-top: 2%;
   font-family: var(--font-script);
-  font-size: clamp(26px, 5.8vw, 34px);
+  font-size: clamp(24px, 5.2vw, 31px);
   color: var(--bc-accent);
   letter-spacing: 0.02em;
 }
@@ -671,7 +671,6 @@ a {
   width: clamp(220px, 58vw, 310px);
   margin: 4px auto 0;
   pointer-events: none;
-  mix-blend-mode: multiply;
 }
 
 /* ===========================
@@ -679,26 +678,53 @@ a {
 =========================== */
 .bc-dress {
   position: relative;
-  padding: 0 0 36px;
+  padding: 40px 0 48px;
+  overflow: hidden;
 }
 
 .bc-dress__deco-top,
 .bc-dress__deco-bottom {
+  position: absolute;
+  left: 0;
   width: 100%;
-  display: block;
+  z-index: 0;
   pointer-events: none;
-  mix-blend-mode: multiply;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000 20%,
+    #000 80%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000 20%,
+    #000 80%,
+    transparent 100%
+  );
+}
+
+.bc-dress__deco-top {
+  top: 0;
+}
+
+.bc-dress__deco-bottom {
+  bottom: 0;
 }
 
 .bc-dress__header {
   position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6px 22px 18px;
+  padding: 8px 22px 20px;
 }
 
 .bc-dress__cards {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1027,5 +1053,4 @@ a {
   display: block;
   margin-top: 12px;
   pointer-events: none;
-  mix-blend-mode: multiply;
 }
