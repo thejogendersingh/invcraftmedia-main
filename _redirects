@@ -15,6 +15,13 @@
 # ACTIVE PRIORITY CLIENTS
 # ==========================================
 
+# Client: Aditi Agrawal weds Sajal Khandelwal
+/aditi-weds-sajal                              /aditi-weds-sajal/                                                  302
+/aditi-weds-sajal/                             /invitations/aditi-weds-sajal/index.html                            200
+/aditi-weds-sajal/*                            /invitations/aditi-weds-sajal/:splat                                200
+/sajal-weds-aditi                              /aditi-weds-sajal/                                                  302
+/sajal-weds-aditi/                             /aditi-weds-sajal/                                                  302
+
 # Client: Chiranjeevi K S weds Anusha M
 /chiranjeevi-k-s-weds-anusha-m                 /chiranjeevi-k-s-weds-anusha-m/                                      302
 /chiranjeevi-k-s-weds-anusha-m/                /invitations/chiranjeevi-k-s-weds-anusha-m/index.html                200
