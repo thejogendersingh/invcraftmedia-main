@@ -60,7 +60,7 @@
         <clipPath id="galArch_${variant}"><path d="${archClip}"/></clipPath>
       </defs>
       <path d="${archClip}" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13" stroke-linejoin="round"/>
-      <image href="assets/couple-${variant}.jpg" x="14" y="10" width="232" height="302" preserveAspectRatio="xMidYMin slice" clip-path="url(#galArch_${variant})"/>
+      <image href="assets/couple-${variant}.jpeg" x="14" y="10" width="232" height="302" preserveAspectRatio="xMidYMin slice" clip-path="url(#galArch_${variant})"/>
       <path d="${archClip}" fill="none" stroke="#D2B070" stroke-width="0.9" opacity="0.55"/>
     </svg>`;
   }
