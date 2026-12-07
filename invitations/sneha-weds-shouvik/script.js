@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.letterSpacing = '0.02em';
-    ctx.fillText('ঘষে তারিখ দেখুন', width / 2, height / 2);
+    ctx.fillText('SCRATCH TO REVEAL', width / 2, height / 2);
 
     let isDrawing = false;
     let scratchedPixels = 0;

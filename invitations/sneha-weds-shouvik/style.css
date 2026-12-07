@@ -1286,13 +1286,13 @@ body {
 }
 
 .venue-title {
-  font-family: var(--font-cursive);
-  font-size: 3.4rem;
-  line-height: 1.15;
+  font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.65rem, 5.8vw, 2.1rem);
+  line-height: 1.2;
+  letter-spacing: 0.08em;
   color: var(--maroon-deep);
   font-weight: 600;
-  margin-top: 0.1rem;
-  text-shadow: 0 1px 2px rgba(112, 16, 19, 0.12);
+  margin-top: 0.25rem;
 }
 
 .venue-address {
@@ -1947,20 +1947,18 @@ body {
 .intro-header, .intro-screen .intro-content { display: none; }
 .couple-emblem {
   position: fixed; left: 50%; top: 50%; z-index: 1002; display: flex; flex-direction: column; align-items: center;
-  justify-content: center; width: clamp(112px, 34vw, 154px); aspect-ratio: 1.55;
-  margin: 0; border: 1px solid rgba(244, 211, 117, .88); border-radius: 50%;
-  color: #74151b; background: linear-gradient(145deg, rgba(255,252,239,.96), rgba(246,225,184,.92));
-  box-shadow: 0 0 0 4px rgba(255,249,231,.68), 0 5px 18px rgba(83, 30, 20, .18), inset 0 0 0 2px rgba(177,132,49,.2);
+  justify-content: center; width: max-content; max-width: 88vw; height: auto;
+  margin: 0; border: 0; border-radius: 0; padding: 0;
+  color: #fff4cf; background: transparent; box-shadow: none;
   transform: translate(-50%, -50%); animation: emblemFloat 4s ease-in-out infinite alternate;
   pointer-events: none;
 }
 .couple-emblem::before, .couple-emblem::after {
-  content: "?"; position: absolute; top: 50%; color: #b18431; font-size: .8rem; transform: translateY(-50%);
+  content: none;
 }
-.couple-emblem::before { left: 11px; } .couple-emblem::after { right: 11px; }
-.emblem-initials { font-family: var(--font-header); font-size: clamp(1.15rem, 5vw, 1.45rem); font-weight: 700; line-height: 1.1; white-space: nowrap; }
+.emblem-initials { display: block; font-family: 'Great Vibes', 'Alex Brush', 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.15rem, 8.5vw, 2.8rem); font-weight: 400; line-height: 1.05; letter-spacing: 0.04em; color: #fff6db; text-shadow: 0 2px 6px rgba(35, 21, 4, 0.9), 0 0 12px rgba(244, 211, 117, 0.35); }
 .emblem-amp { color: #b18431; font-family: Georgia, serif; font-size: .88em; }
-.emblem-caption { margin-top: 2px; color: #8b5b26; font-family: var(--font-hindi-title); font-size: .62rem; letter-spacing: .12em; }
+.emblem-caption { margin: 0; color: #fff4cf; font-family: var(--font-hindi-title); font-size: clamp(1rem, 5.4vw, 1.4rem); font-weight: 700; letter-spacing: .02em; white-space: nowrap; text-shadow: 0 1px 3px #3a2105, 0 0 8px rgba(35, 21, 4, .95); }
 @keyframes emblemFloat {
   from { transform: translate(-50%, -50%); }
   to { transform: translate(-50%, calc(-50% - 4px)); }
@@ -1997,7 +1995,7 @@ body {
 .intro-screen.opening .intro-footer { transition-delay: .08s; }
 .tap-instruction { font-family: var(--font-hindi-title); }
 @media (max-height: 720px) {
-  .couple-emblem { width: clamp(108px, 32vw, 144px); }
+  .couple-emblem { max-width: 90vw; }
 }
 @media (prefers-reduced-motion: reduce) {
   .couple-emblem { animation: none; }
