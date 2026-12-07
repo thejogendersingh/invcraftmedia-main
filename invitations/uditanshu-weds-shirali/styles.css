@@ -401,12 +401,15 @@ body.gate-locked .paper-body {
 
 .gate-top-text {
   text-align: center;
-  background: rgba(255, 250, 242, 0.72);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  padding: 12px 22px;
-  border-radius: 18px;
-  box-shadow: 0 8px 26px rgba(255, 255, 255, 0.55);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 252, 246, 0.86) 0%,
+    rgba(255, 252, 246, 0.55) 45%,
+    rgba(255, 252, 246, 0) 74%
+  );
+  padding: 20px 32px;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .gate-script {
@@ -2112,6 +2115,7 @@ html[lang="hi"] .swatch-hindi {
 html[lang="hi"] .section-formal .formal-name { font-size:clamp(1.35rem,5.5vw,1.9rem); line-height:1.35; }
 .hero-welcome,.hero-city,.hero-date,.gate-sub,.formal-lead,.parent-names,.event-day,.event-time,.event-name,.event-place,.family-names,.rsvp-contact-picker { text-shadow:none !important; }
 
+.foil-text,
 .gate-script.foil-text,
 .hero-name.foil-text,
 .hero-amp.foil-text {
