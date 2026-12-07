@@ -1958,7 +1958,7 @@ body {
   content: "?"; position: absolute; top: 50%; color: #b18431; font-size: .8rem; transform: translateY(-50%);
 }
 .couple-emblem::before { left: 11px; } .couple-emblem::after { right: 11px; }
-.emblem-initials { font-family: var(--font-cursive); font-size: clamp(1.25rem, 5vw, 1.75rem); font-weight: 700; line-height: 1.1; }
+.emblem-initials { font-family: var(--font-header); font-size: clamp(1.15rem, 5vw, 1.45rem); font-weight: 700; line-height: 1.1; white-space: nowrap; }
 .emblem-amp { color: #b18431; font-family: Georgia, serif; font-size: .88em; }
 .emblem-caption { margin-top: 2px; color: #8b5b26; font-family: var(--font-hindi-title); font-size: .62rem; letter-spacing: .12em; }
 @keyframes emblemFloat {
