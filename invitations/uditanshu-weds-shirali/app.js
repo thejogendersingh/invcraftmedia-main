@@ -550,7 +550,7 @@
   Object.assign(I18N.en, INVITATION_DATA_EN);
   Object.assign(I18N.hi, INVITATION_DATA);
 
-  let currentLang = "en";
+  let currentLang = "hi";
 
   function applyLanguage(lang) {
     currentLang = lang;
@@ -1300,7 +1300,7 @@
     if (window.KamalArtwork) {
       window.KamalArtwork.mountAllArtwork();
     }
-    applyLanguage("en");
+    applyLanguage("hi");
     initPondGate();
     initScratchCards();
     initScrollDecorations();
