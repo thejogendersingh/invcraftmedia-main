@@ -2157,6 +2157,50 @@ html[lang="hi"] .section-formal .formal-name { font-size:clamp(1.35rem,5.5vw,1.9
   text-align: center;
 }
 
+.meal-timeline-pill {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: calc(100% - 20px);
+  margin: 14px auto;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf9 0%, #faefe2 100%);
+  border: 1px solid rgba(182, 138, 62, 0.58);
+  box-shadow: 0 6px 16px rgba(107, 29, 48, 0.08),
+    inset 0 0 0 3px rgba(255, 250, 242, 0.9),
+    inset 0 0 0 4px rgba(182, 138, 62, 0.24);
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: #5a1c2b;
+  letter-spacing: 0.015em;
+  text-align: center;
+}
+
+.meal-ornament {
+  color: #b68a3e;
+  font-size: 0.72rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.meal-pill-text {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 5px;
+  line-height: 1.3;
+}
+
+.meal-part {
+  white-space: nowrap;
+}
+
 html[lang="hi"] .gate-script,
 html[lang="hi"] .hero-name,
 html[lang="hi"] .formal-name,

@@ -324,8 +324,13 @@
   "events.varmalaPlace": "महेश विहार, अजमेर रोड, मदनगंज-किशनगढ़",
   "events.weddingDay": "सोमवार, 11 जनवरी 2027",
   "events.weddingTime": "दोपहर 2:30 बजे",
-  "events.weddingName": "पाणिग्रहण संस्कार",
+  "events.weddingName": "फेरे",
   "events.weddingPlace": "महेश विहार, अजमेर रोड, मदनगंज-किशनगढ़",
+  "events.meal8Breakfast": "<span class=\"meal-part\">8 जनवरी · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
+  "events.meal10Breakfast": "<span class=\"meal-part\">10 जनवरी · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
+  "events.meal10Lunch": "<span class=\"meal-part\">10 जनवरी · Lunch</span> <span class=\"meal-part\">· 12:30 pm</span>",
+  "events.meal10Dinner": "<span class=\"meal-part\">10 जनवरी · Dinner</span> <span class=\"meal-part\">· 5:15 pm</span>",
+  "events.meal11Breakfast": "<span class=\"meal-part\">11 जनवरी · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
   "events.samdhiTitle": "बारात प्रस्थान",
   "events.samdhiText": "साहजी श्रीमान् रिखबचन्दजी, अजीतकुमारजी, राजेशकुमारजी, मेहुलजी चक्षनजी सा. सेठी (रांका) निवासी-जयपुर वालों के यहाँ ताजा तोरण विवाह स्थल जायेगी।",
   "countdown.title": "शुभ अवसर का शुभारंभ",
@@ -367,7 +372,7 @@
   "rsvp.mayraBrideDate": "शुक्रवार, 8 जनवरी · प्रातः 9:15 बजे",
   "rsvp.haldiDate": "रविवार, 10 जनवरी · प्रातः 11:15 बजे",
   "rsvp.sangeetDate": "रविवार, 10 जनवरी · शाम 6:15 बजे",
-  "rsvp.weddingLabel": "पाणिग्रहण संस्कार",
+  "rsvp.weddingLabel": "फेरे",
   "rsvp.weddingDate": "सोमवार, 11 जनवरी · दोपहर 2:30 बजे",
   "rsvp.sendBtn": "व्हाट्सएप पर RSVP भेजें",
   "rsvp.helper": "व्हाट्सएप में संदेश खुलेगा; भेजने से पहले आप उसे देख सकते हैं।",
@@ -467,8 +472,13 @@
   "events.varmalaPlace": "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh",
   "events.weddingDay": "MONDAY, 11 JANUARY 2027",
   "events.weddingTime": "2:30 pm",
-  "events.weddingName": "Panigrahan Sanskar",
+  "events.weddingName": "Phere",
   "events.weddingPlace": "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh",
+  "events.meal8Breakfast": "<span class=\"meal-part\">8 Jan · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
+  "events.meal10Breakfast": "<span class=\"meal-part\">10 Jan · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
+  "events.meal10Lunch": "<span class=\"meal-part\">10 Jan · Lunch</span> <span class=\"meal-part\">· 12:30 pm</span>",
+  "events.meal10Dinner": "<span class=\"meal-part\">10 Jan · Dinner</span> <span class=\"meal-part\">· 5:15 pm</span>",
+  "events.meal11Breakfast": "<span class=\"meal-part\">11 Jan · Breakfast</span> <span class=\"meal-part\">· 9:15 am</span>",
   "events.samdhiTitle": "BARAAT DEPARTURE",
   "events.samdhiText": "The baraat will leave from the home of Sahji Shri Rikhabchandji, Ajit Kumarji, Rajesh Kumarji and Mehulji Chakshanji sa. Sethi (Ranka), Jaipur, for the wedding venue.",
   "countdown.title": "The Celebration Begins",
@@ -517,7 +527,7 @@
   "rsvp.mayraBrideDate": "Fri, 8 Jan · 9:15 am",
   "rsvp.haldiDate": "Sun, 10 Jan · 11:15 am",
   "rsvp.sangeetDate": "Sun, 10 Jan · 6:15 pm",
-  "rsvp.weddingLabel": "Panigrahan Sanskar",
+  "rsvp.weddingLabel": "Phere",
   "rsvp.weddingDate": "Mon, 11 Jan · 2:30 pm",
   "rsvp.contactHint": "Choose a WhatsApp RSVP contact",
   "rsvp.sendBtn": "SEND RSVP ON WHATSAPP",
@@ -545,7 +555,7 @@
     "events.sangeetName": "संगीत संध्या",
     "events.baraatName": "निकासी",
     "events.varmalaName": "स्वरुचिभोज",
-    "events.weddingName": "पाणिग्रहण संस्कार"
+    "events.weddingName": "फेरे"
   });
   Object.assign(I18N.en, INVITATION_DATA_EN);
   Object.assign(I18N.hi, INVITATION_DATA);
@@ -1133,7 +1143,7 @@
     sangeet: { title: "Uditanshu & Shirali - Sangeet Sandhya", start: "20270110T124500Z", end: "20270110T160000Z", location: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh", desc: "Wedding celebration of Ayushman Uditanshu and Ayushmati Shirali." },
     baraat: { title: "Uditanshu & Shirali - Nikasi", start: "20270111T044500Z", end: "20270111T060000Z", location: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh", desc: "Wedding celebration of Ayushman Uditanshu and Ayushmati Shirali." },
     varmala: { title: "Uditanshu & Shirali - Swagat Bhoj", start: "20270111T073000Z", end: "20270111T090000Z", location: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh", desc: "Wedding celebration of Ayushman Uditanshu and Ayushmati Shirali." },
-    wedding: { title: "Uditanshu & Shirali - Panigrahan Sanskar", start: "20270111T090000Z", end: "20270111T120000Z", location: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh", desc: "Wedding celebration of Ayushman Uditanshu and Ayushmati Shirali." },
+    wedding: { title: "Uditanshu & Shirali - Phere", start: "20270111T090000Z", end: "20270111T120000Z", location: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh", desc: "Wedding celebration of Ayushman Uditanshu and Ayushmati Shirali." },
   };
 
   function downloadICS(key) {
@@ -1258,8 +1268,8 @@
         const name = (nameInput?.value || "").trim() || (currentLang === "hi" ? "मेहमान" : "Guest");
 
         const msg = currentLang === "hi"
-          ? `नमस्ते! आयुष्मान उदितांशु एवं आयुष्मती शिराली के विवाह समारोह के लिए हमारा RSVP:\nनाम: ${name}\n• गणपति निमंत्रण (8 जनवरी): ${counts.mayraGroom}\n• कलश एवं विनायक (8 जनवरी): ${counts.mayraBride}\n• घोड़ी बना (गीत) (9 जनवरी): ${counts.bandoli}\n• हल्दी कार्निवल (10 जनवरी): ${counts.haldi}\n• मायरा (10 जनवरी): ${counts.mayra}\n• संगीत संध्या (10 जनवरी): ${counts.sangeet}\n• निकासी (11 जनवरी): ${counts.baraat}\n• स्वरुचिभोज (11 जनवरी): ${counts.varmala}\n• पाणिग्रहण संस्कार (11 जनवरी): ${counts.wedding}\nकिशनगढ़ में सादर मिलेंगे।`
-          : `Hello! RSVP for the wedding of Ayushman Uditanshu and Ayushmati Shirali:\nName: ${name}\n• Ganpati Nimantran (8 Jan): ${counts.mayraGroom}\n• Kalash and Vinayak (8 Jan): ${counts.mayraBride}\n• Ghodi Bana (Geet) (9 Jan): ${counts.bandoli}\n• Haldi Carnival (10 Jan): ${counts.haldi}\n• Mayra (10 Jan): ${counts.mayra}\n• Sangeet Sandhya (10 Jan): ${counts.sangeet}\n• Nikasi (11 Jan): ${counts.baraat}\n• Welcome lunch (11 Jan): ${counts.varmala}\n• Panigrahan Sanskar (11 Jan): ${counts.wedding}\nWe look forward to seeing you in Kishangarh.`;
+          ? `नमस्ते! आयुष्मान उदितांशु एवं आयुष्मती शिराली के विवाह समारोह के लिए हमारा RSVP:\nनाम: ${name}\n• गणपति निमंत्रण (8 जनवरी): ${counts.mayraGroom}\n• कलश एवं विनायक (8 जनवरी): ${counts.mayraBride}\n• घोड़ी बना (गीत) (9 जनवरी): ${counts.bandoli}\n• हल्दी कार्निवल (10 जनवरी): ${counts.haldi}\n• मायरा (10 जनवरी): ${counts.mayra}\n• संगीत संध्या (10 जनवरी): ${counts.sangeet}\n• निकासी (11 जनवरी): ${counts.baraat}\n• स्वरुचिभोज (11 जनवरी): ${counts.varmala}\n• फेरे (11 जनवरी): ${counts.wedding}\nकिशनगढ़ में सादर मिलेंगे।`
+          : `Hello! RSVP for the wedding of Ayushman Uditanshu and Ayushmati Shirali:\nName: ${name}\n• Ganpati Nimantran (8 Jan): ${counts.mayraGroom}\n• Kalash and Vinayak (8 Jan): ${counts.mayraBride}\n• Ghodi Bana (Geet) (9 Jan): ${counts.bandoli}\n• Haldi Carnival (10 Jan): ${counts.haldi}\n• Mayra (10 Jan): ${counts.mayra}\n• Sangeet Sandhya (10 Jan): ${counts.sangeet}\n• Nikasi (11 Jan): ${counts.baraat}\n• Welcome lunch (11 Jan): ${counts.varmala}\n• Phere (11 Jan): ${counts.wedding}\nWe look forward to seeing you in Kishangarh.`;
 
                 const contact = document.querySelector("input[name='rsvpContact']:checked")?.value || "919610939090";
         const waUrl = `https://wa.me/${contact}?text=${encodeURIComponent(msg)}`;
