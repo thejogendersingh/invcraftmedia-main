@@ -192,6 +192,62 @@
 			padding-top: calc(var(--siyaram-u) * 12) !important;
 			padding-bottom: calc(var(--siyaram-u) * 20) !important;
 		}
+		.kids-manuhar-wrap {
+			padding: 18px 20px 30px;
+			display: flex;
+			justify-content: center;
+			background: var(--siyaram-color-cream, #faf4eb);
+		}
+		.kids-manuhar-card {
+			max-width: min(330px, 86vw);
+			background: linear-gradient(180deg, #fffdf8 0%, #f8ebd8 100%);
+			border: 2px solid rgba(212, 163, 89, 0.72);
+			border-radius: 22px;
+			padding: 12px 12px 18px;
+			box-shadow: 0 14px 32px rgba(95, 37, 15, 0.16);
+			transform: rotate(-1.6deg);
+			text-align: center;
+			transition: transform 0.3s ease;
+		}
+		.kids-manuhar-card:hover {
+			transform: rotate(0deg);
+		}
+		.kids-manuhar-img {
+			display: block;
+			width: 100%;
+			height: auto;
+			border-radius: 16px;
+			object-fit: cover;
+			border: 1px solid rgba(212, 163, 89, 0.45);
+		}
+		.kids-manuhar-body {
+			padding: 14px 10px 4px;
+		}
+		.kids-manuhar-tag {
+			display: inline-block;
+			font-family: "Montserrat", sans-serif;
+			font-size: 10px;
+			font-weight: 700;
+			letter-spacing: 0.22em;
+			text-transform: uppercase;
+			color: #a03c1b;
+			margin-bottom: 4px;
+		}
+		.kids-manuhar-names {
+			font-family: "Cinzel", "Noto Serif Devanagari", Georgia, serif;
+			font-size: 20px;
+			font-weight: 700;
+			color: #5f250f;
+			margin: 0 0 6px;
+		}
+		.kids-manuhar-note {
+			font-family: "Cormorant Garamond", "Noto Serif Devanagari", Georgia, serif;
+			font-style: italic;
+			font-size: 15.5px;
+			line-height: 1.45;
+			color: #4a2412;
+			margin: 0;
+		}
 
 		/* ============ PARENTS SECTION (SEAMLESS CARDLESS) ============ */
 		.siyaram-parents-section {
@@ -625,7 +681,7 @@
 				<picture class="siyaram-pos siyaram-couple__backdrop siyaram-shift-2"><source media="(min-width:1024px)" srcset="./assets/siyaram/images/backgrounds/couple-section-desktop.webp"><img src="./assets/siyaram/images/backgrounds/couple-section-mobile.webp" alt="" draggable="false"></picture>
 				<img class="siyaram-pos siyaram-couple__mandala siyaram-couple__mandala--left siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="mandala" src="./assets/siyaram/images/decorations/mandala.webp" alt="" draggable="false"><img class="siyaram-pos siyaram-couple__mandala siyaram-couple__mandala--right siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="mandala" src="./assets/siyaram/images/decorations/mandala.webp" alt="" draggable="false">
 				<div class="siyaram-pos siyaram-date siyaram-shift-2" id="siyaramDate"><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><clipPath id="siyaramHeartClip" clipPathUnits="objectBoundingBox"><path d="M0.5,0.94 C0.5,0.94 0.04,0.62 0.04,0.31 C0.04,0.11 0.21,0 0.36,0 C0.45,0 0.5,0.07 0.5,0.07 C0.5,0.07 0.55,0 0.64,0 C0.79,0 0.96,0.11 0.96,0.31 C0.96,0.62 0.5,0.94 0.5,0.94 Z"/></clipPath></defs></svg><canvas class="siyaram-date__fireworks siyaram-date__fireworks--left" id="siyaramFireworksLeft" aria-hidden="true"></canvas><canvas class="siyaram-date__fireworks siyaram-date__fireworks--right" id="siyaramFireworksRight" aria-hidden="true"></canvas><div class="siyaram-date__inner"><p class="siyaram-date__eyebrow siyaram-reveal" data-siyaram-reveal="rise" data-i18n="date_eyebrow">Auspicious Wedding</p><div class="siyaram-date__hearts siyaram-reveal" data-siyaram-reveal="pop" role="group" aria-label="Wedding Dates"><div class="siyaram-date__heart"><span class="siyaram-date__label" data-i18n="lbl_day">DAY</span><span class="siyaram-date__value">18</span></div><div class="siyaram-date__heart"><span class="siyaram-date__label" data-i18n="lbl_month">MONTH</span><span class="siyaram-date__value" data-i18n="val_month">JAN</span></div><div class="siyaram-date__heart"><span class="siyaram-date__label" data-i18n="lbl_year">YEAR</span><span class="siyaram-date__value">2027</span></div></div><p class="siyaram-date__hint siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="80" data-i18n="date_hint">Sunday, 17th January &amp; Monday, 18th January 2027</p><p class="siyaram-date__msg siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="120" data-i18n="date_msg">Your gracious presence and heartfelt blessings will make this celebration truly memorable.</p></div><div class="siyaram-date__cursor" id="siyaramScratchCursor" aria-hidden="true"></div></div>
-				<div class="siyaram-pos siyaram-couple__photo siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="60"><img src="./assets/couple.png?v=3" alt="Dr. Priya and Dr. Sandesh" draggable="false" class="siyaram-couple__photo-img"></div>
+				<div class="siyaram-pos siyaram-couple__photo siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="60"><img src="./assets/couple-finale.png" alt="Dr. Priya and Dr. Sandesh" draggable="false" class="siyaram-couple__photo-img"></div>
 				<h2 class="siyaram-pos siyaram-couple__heading siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="zoom"><span data-i18n="couple_heading">Cordially Invited</span></h2>
 				<div class="siyaram-pos siyaram-couple__card siyaram-shift-2"><p class="siyaram-couple__message" style="white-space:pre-line" data-i18n="couple_msg">Please grace the occasion with your family and shower your warm blessings upon Dr. Priya &amp; Dr. Sandesh.</p></div>
 			</section>
@@ -652,11 +708,21 @@
 				<div class="siyaram-family__divider"><span>❧</span></div>
 				<div class="siyaram-family__group"><span class="siyaram-family__tag" data-i18n="fam_g2_tag">Swagatotsuk</span><h3 class="siyaram-family__role" data-i18n="fam_g2_role">Cordial Welcome By</h3><p class="siyaram-family__people" data-i18n="fam_g2_people">Kapoor Chand Agrawal &middot; Suresh Kumar Agrawal<br>Smt. Sangeeta Manoj Agrawal &middot; Smt. Rinki Ashok Agrawal<br>Smt. Kamlesh Mukesh Agrawal</p></div>
 				<div class="siyaram-family__divider"><span>❧</span></div>
-				<div class="siyaram-family__group"><span class="siyaram-family__tag" data-i18n="fam_g3_tag">Meethi Manuhar</span><h3 class="siyaram-family__role" data-i18n="fam_g3_role">Aksh Agrawal</h3><p class="siyaram-family__people" data-i18n="fam_g3_people"><em>Vineet: Shyamlal Agrawal &amp; Manish Agrawal</em></p></div>
+				<div class="siyaram-family__group"><span class="siyaram-family__tag" data-i18n="fam_g3_tag">Meethi Manuhar</span><h3 class="siyaram-family__role" data-i18n="fam_g3_role">Aksh &amp; Mitansh</h3><p class="siyaram-family__people" data-i18n="fam_g3_people"><em>Vineet: Shyamlal Agrawal &amp; Manish Agrawal</em></p></div>
 				<div class="siyaram-family__divider"><span>❧</span></div>
 				<div class="siyaram-family__group"><span class="siyaram-family__tag" data-i18n="fam_g4_tag">Pratishthan &amp; Family</span><h3 class="siyaram-family__role" data-i18n="fam_g4_role">Ambikapur &amp; Delhi</h3><p class="siyaram-family__people" data-i18n="fam_g4_people">Shyamlal Manish Kumar, SBI Colony, Navapara, Ambikapur (9425586076)<br>Priya Chemicals, 22 Industrial Area, Ambikapur<br>Priya Electronics, Palace Road, Ambikapur<br>Sawariya Sales, Kajwala, Delhi &middot; Anil Kirana Store, Ambikapur</p></div>
 				<div class="siyaram-family__divider"><span>❧</span></div>
 				<div class="siyaram-family__group"><span class="siyaram-family__tag" data-i18n="fam_g5_tag">Hamare Sahji</span><h3 class="siyaram-family__role" data-i18n="fam_g5_role">Raipur</h3><p class="siyaram-family__people" data-i18n="fam_g5_people">M/s Sai Udyog, Plot No. 500B, Singhania Chowk, Urla, Raipur<br>M/s H9 Infra and Service (Marketing &amp; Digital Advertisement), Mahavir Gaushala, Modhapara, Raipur<br>M/s Haripriya Associates (Govt. Supplier), Modhapara, Raipur<br><strong>Residence:</strong> Dolphin Trande, Flat No. 102 &amp; 103, Near Sai Mandir, Devendra Nagar, Raipur</p></div>
+			</div>
+		</section>
+		<section class="kids-manuhar-wrap siyaram-reveal" data-siyaram-reveal="rise" aria-label="Meethi Manuhar">
+			<div class="kids-manuhar-card">
+				<img src="./assets/kids.jpeg" alt="Aksh and Mitansh" class="kids-manuhar-img" loading="lazy" draggable="false">
+				<div class="kids-manuhar-body">
+					<span class="kids-manuhar-tag" data-i18n="kids_tag">Meethi Manuhar</span>
+					<h3 class="kids-manuhar-names" data-i18n="kids_names">Aksh &amp; Mitansh</h3>
+					<p class="kids-manuhar-note" data-i18n="kids_note">“Please join us with your family to bless our dearest ones!”</p>
+				</div>
 			</div>
 		</section>
 		<section class="siyaram-flow siyaram-rsvp-section" id="siyaram-rsvp" aria-label="RSVP">
