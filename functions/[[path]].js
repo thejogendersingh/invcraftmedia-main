@@ -43,7 +43,11 @@ export async function onRequest(context) {
     '/shikha-and-himanshu': '/himanshu-and-shikha/',
     '/shikha-and-himanshu/': '/himanshu-and-shikha/',
     '/sajal-weds-aditi': '/aditi-weds-sajal/',
-    '/sajal-weds-aditi/': '/aditi-weds-sajal/'
+    '/sajal-weds-aditi/': '/aditi-weds-sajal/',
+    '/sandesh-weds-priya': '/priya-weds-sandesh/',
+    '/sandesh-weds-priya/': '/priya-weds-sandesh/',
+    '/umesh-weds-priyanka': '/priyanka-weds-umesh/',
+    '/umesh-weds-priyanka/': '/priyanka-weds-umesh/'
   };
 
   if (aliasRedirects[pathname]) {

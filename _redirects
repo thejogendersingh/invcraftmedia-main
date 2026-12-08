@@ -15,6 +15,20 @@
 # ACTIVE PRIORITY CLIENTS
 # ==========================================
 
+# Client: Priyanka weds Umesh
+/priyanka-weds-umesh                           /priyanka-weds-umesh/                                               302
+/priyanka-weds-umesh/                          /invitations/priyanka-weds-umesh/index.html                         200
+/priyanka-weds-umesh/*                         /invitations/priyanka-weds-umesh/:splat                             200
+/umesh-weds-priyanka                           /priyanka-weds-umesh/                                               302
+/umesh-weds-priyanka/                          /priyanka-weds-umesh/                                               302
+
+# Client: Dr. Priya weds Dr. Sandesh
+/priya-weds-sandesh                            /priya-weds-sandesh/                                                302
+/priya-weds-sandesh/                           /invitations/priya-weds-sandesh/index.html                          200
+/priya-weds-sandesh/*                          /invitations/priya-weds-sandesh/:splat                              200
+/sandesh-weds-priya                            /priya-weds-sandesh/                                                302
+/sandesh-weds-priya/                           /priya-weds-sandesh/                                                302
+
 # Client: Aditi Agrawal weds Sajal Khandelwal
 /aditi-weds-sajal                              /aditi-weds-sajal/                                                  302
 /aditi-weds-sajal/                             /invitations/aditi-weds-sajal/index.html                            200
