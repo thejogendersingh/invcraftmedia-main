@@ -996,7 +996,8 @@ window.inviteutsavSiyaramData = {
       }
     }
 
-    // Play complete video with sound
+    // Play complete video smoothly at slightly slower cinematic pace
+    video.playbackRate = 0.72;
     video.muted = false;
     var playPromise = video.play();
     if (playPromise && playPromise.catch) {
@@ -1013,9 +1014,9 @@ window.inviteutsavSiyaramData = {
   overlay.addEventListener('touchend', startVideoOnFirstTouch, { passive: true });
   overlay.addEventListener('pointerup', startVideoOnFirstTouch, { passive: true });
 
-  // When video completes (near end at 5.3s of 6.02s clip), trigger smooth white blink transition
+  // Trigger smooth white blink transition 0.5s before video ends
   video.addEventListener('timeupdate', function () {
-    if (isStarted && !transitionStarted && video.currentTime >= 5.3) {
+    if (isStarted && !transitionStarted && video.duration && isFinite(video.duration) && video.currentTime >= Math.max(0.5, video.duration - 0.5)) {
       triggerWhiteFlashTransition();
     }
   });
