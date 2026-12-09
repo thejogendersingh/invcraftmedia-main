@@ -788,25 +788,87 @@
       updateAudioUI();
     }
 
-    function start() {
-      if (!customAudio) {
-        const audio = new Audio("assets/wedding-song.mp3");
-        audio.loop = true;
-        audio.volume = 0.65;
-        audio.preload = "auto";
-        customAudio = audio;
+    let ytPlayer = null;
+    let ytReady = false;
+    let ytPendingPlay = false;
+
+    function ensureYouTubePlayer() {
+      if (ytPlayer) return;
+      if (!document.getElementById("yt-bg-player")) {
+        const div = document.createElement("div");
+        div.id = "yt-bg-player";
+        div.style.cssText =
+          "position:fixed;right:0;bottom:0;width:200px;height:200px;opacity:0.001;pointer-events:none;z-index:-1;";
+        document.body.appendChild(div);
       }
-      usingCustomFile = true;
+      const createPlayer = () => {
+        if (ytPlayer || !window.YT || !window.YT.Player) return;
+        ytPlayer = new window.YT.Player("yt-bg-player", {
+          height: "200",
+          width: "200",
+          videoId: "tdGLInZJF9I",
+          playerVars: {
+            autoplay: 0,
+            controls: 0,
+            playsinline: 1,
+            rel: 0,
+            loop: 1,
+            playlist: "tdGLInZJF9I",
+            origin: window.location.origin,
+          },
+          events: {
+            onReady: (ev) => {
+              ytReady = true;
+              if (ytPendingPlay && playing) {
+                ev.target.unMute();
+                ev.target.setVolume(85);
+                ev.target.playVideo();
+              }
+            },
+          },
+        });
+      };
+      if (window.YT && window.YT.Player) {
+        createPlayer();
+      } else {
+        const prevReady = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => {
+          if (typeof prevReady === "function") prevReady();
+          createPlayer();
+        };
+        if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+          const tag = document.createElement("script");
+          tag.src = "https://www.youtube.com/iframe_api";
+          tag.async = true;
+          document.head.appendChild(tag);
+        }
+      }
+    }
+
+    ensureYouTubePlayer();
+
+    function start() {
       playing = true;
-      customAudio.play().catch(() => {
-        usingCustomFile = false;
-        startSynth();
-      });
+      ytPendingPlay = true;
+      ensureYouTubePlayer();
+      if (ytReady && ytPlayer) {
+        try {
+          ytPlayer.unMute();
+          ytPlayer.setVolume(85);
+          ytPlayer.playVideo();
+        } catch (_) {}
+      }
       updateAudioUI();
     }
 
     function pause() {
       playing = false;
+      ytPendingPlay = false;
+      if (ytReady && ytPlayer) {
+        try {
+          ytPlayer.pauseVideo();
+        } catch (_) {}
+      }
       if (usingCustomFile && customAudio) {
         customAudio.pause();
       }
