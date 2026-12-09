@@ -36,16 +36,47 @@
       content="https://invcraftmedia.com/aditi-weds-sajal/assets/images/og-preview.jpg"
     />
 
-    <!-- Typography matching Sea Breeze -->
+    <!-- Clean, Readable Editorial Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body class="gate-locked">
+    <!-- Reusable SA Monogram -->
+    <svg width="0" height="0" style="position: absolute; pointer-events: none" aria-hidden="true">
+      <defs>
+        <linearGradient id="saGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#A68247" />
+          <stop offset="50%" stop-color="#7D5D2B" />
+          <stop offset="100%" stop-color="#5B421C" />
+        </linearGradient>
+        <symbol id="sa-monogram" viewBox="0 0 180 200">
+          <path
+            d="M104 28 L66 124 M104 28 L138 124 M78 96 L124 96 M58 124 L76 124 M126 124 L148 124"
+            fill="none"
+            stroke="url(#saGoldGrad)"
+            stroke-width="4.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M92 52 C74 44, 54 56, 60 72 C65 86, 114 98, 122 122 C130 144, 110 168, 78 168 C50 168, 36 146, 42 122 C46 106, 62 98, 74 102"
+            fill="none"
+            stroke="url(#saGoldGrad)"
+            stroke-width="4.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M54 52 L56 44 L58 52 L66 54 L58 56 L56 64 L54 56 L46 54 Z"
+            fill="#D7BE92"
+          />
+        </symbol>
+      </defs>
+    </svg>
     <!-- Background Music -->
     <audio
       id="bc-bg-audio"
@@ -110,7 +141,9 @@
               alt="Botanical leaf wreath crest"
               class="bc-hero__crest-img"
             />
-            <span class="bc-hero__monogram">A &amp; S</span>
+            <svg class="bc-hero__sa" aria-hidden="true">
+              <use href="#sa-monogram"></use>
+            </svg>
           </div>
 
           <h1 class="bc-hero__names">Aditi &amp; Sajal</h1>
@@ -166,7 +199,28 @@
           alt="Watercolor coconut palms and coastal shoreline"
           class="bc-countdown__bg"
         />
-        <hr class="bc-rule" style="margin-top: 22px" />
+
+        <!-- Heart Scratch to Reveal -->
+        <div class="bc-scratch bc-reveal" id="bc-scratch">
+          <p class="bc-eyebrow">Save The Date</p>
+          <p class="bc-scratch__hint">Scratch the hearts to reveal our wedding dates</p>
+          <div class="bc-scratch__hearts" role="group" aria-label="Scratch hearts to reveal wedding date 30-31 Jan 2027">
+            <div class="bc-heart-slot">
+              <div class="bc-heart-val">30–31</div>
+              <canvas class="bc-heart-canvas" width="120" height="112" data-label="30-31"></canvas>
+            </div>
+            <div class="bc-heart-slot">
+              <div class="bc-heart-val">JAN</div>
+              <canvas class="bc-heart-canvas" width="120" height="112" data-label="JAN"></canvas>
+            </div>
+            <div class="bc-heart-slot">
+              <div class="bc-heart-val">2027</div>
+              <canvas class="bc-heart-canvas" width="120" height="112" data-label="2027"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <hr class="bc-rule" style="margin-top: 26px" />
       </section>
 
       <!-- Section 3: Bride & Groom / Families -->
@@ -220,15 +274,23 @@
           <!-- 1. Pool Party -->
           <article class="bc-event bc-reveal">
             <img
-              src="./assets/images/stay-view.webp"
-              alt="Pool Party watercolor illustration"
-              class="bc-event__art"
+              src="./assets/images/event-pool-party.jpg"
+              alt="Pool Party celebration illustration"
+              class="bc-event__art bc-event__art--photo"
             />
             <h3 class="bc-event__name">Pool Party</h3>
             <p class="bc-event__meta">Saturday, 30 January 2027</p>
             <p class="bc-event__time">10:00 AM</p>
             <p class="bc-event__venue">By the Poolside</p>
-            <p class="bc-event__dress">Dress Code: Western &amp; Colourful</p>
+            <div class="bc-attire">
+              <span class="bc-attire__label">Tropical Pastels</span>
+              <div class="bc-swatch-pills" aria-label="Tropical Pastels colour palette">
+                <span class="bc-swatch-pill" style="background-color: #d7eae2"></span>
+                <span class="bc-swatch-pill" style="background-color: #d6e2ee"></span>
+                <span class="bc-swatch-pill" style="background-color: #f2d8cb"></span>
+                <span class="bc-swatch-pill" style="background-color: #e4dbee"></span>
+              </div>
+            </div>
             <div class="bc-event__actions">
               <a
                 class="bc-pill-btn"
@@ -245,7 +307,7 @@
                 data-cal-start="20270130T100000"
                 data-cal-end="20270130T130000"
                 data-cal-location="By the Poolside, Prime Beach Resort, Mandarmani"
-                data-cal-desc="Dress Code: Western & Colourful"
+                data-cal-desc="Attire: Tropical Pastels"
               >
                 Add to calendar
               </button>
@@ -255,17 +317,23 @@
           <!-- 2. Myra -->
           <article class="bc-event bc-reveal">
             <img
-              src="./assets/images/myra.webp"
-              alt="Myra ceremony watercolor illustration"
-              class="bc-event__art"
+              src="./assets/images/event-myra.jpg"
+              alt="Myra ceremony illustration"
+              class="bc-event__art bc-event__art--photo"
             />
             <h3 class="bc-event__name">Myra</h3>
             <p class="bc-event__meta">Saturday, 30 January 2027</p>
             <p class="bc-event__time">1:00 PM</p>
             <p class="bc-event__venue">Banquet Hall</p>
-            <p class="bc-event__dress">
-              Dress Code: Traditional &amp; Colourful
-            </p>
+            <div class="bc-attire">
+              <span class="bc-attire__label">Traditional Marwari Hues</span>
+              <div class="bc-swatch-pills" aria-label="Traditional Marwari Hues colour palette">
+                <span class="bc-swatch-pill" style="background-color: #e5b742"></span>
+                <span class="bc-swatch-pill" style="background-color: #d9783b"></span>
+                <span class="bc-swatch-pill" style="background-color: #c94860"></span>
+                <span class="bc-swatch-pill" style="background-color: #6b8548"></span>
+              </div>
+            </div>
             <div class="bc-event__actions">
               <a
                 class="bc-pill-btn"
@@ -282,27 +350,33 @@
                 data-cal-start="20270130T130000"
                 data-cal-end="20270130T163000"
                 data-cal-location="Banquet Hall, Prime Beach Resort, Mandarmani"
-                data-cal-desc="Dress Code: Traditional & Colourful"
+                data-cal-desc="Attire: Traditional Marwari Hues"
               >
                 Add to calendar
               </button>
             </div>
           </article>
 
-          <!-- 3. Sangeet -->
+          <!-- 3. Sangeet & Ring Ceremony -->
           <article class="bc-event bc-reveal">
             <img
-              src="./assets/images/sangeet.webp"
-              alt="Sangeet evening watercolor illustration"
-              class="bc-event__art"
+              src="./assets/images/event-sangeet.jpg"
+              alt="Sangeet and Ring Ceremony illustration"
+              class="bc-event__art bc-event__art--photo"
             />
-            <h3 class="bc-event__name">Sangeet</h3>
+            <h3 class="bc-event__name">Sangeet &amp; Ring Ceremony</h3>
             <p class="bc-event__meta">Saturday, 30 January 2027</p>
             <p class="bc-event__time">6:00 PM</p>
             <p class="bc-event__venue">Lawn 1</p>
-            <p class="bc-event__dress">
-              Dress Code: Indo-Western &amp; Glitter
-            </p>
+            <div class="bc-attire">
+              <span class="bc-attire__label">Glamorous Jewel Tones</span>
+              <div class="bc-swatch-pills" aria-label="Glamorous Jewel Tones colour palette">
+                <span class="bc-swatch-pill" style="background-color: #5b2333"></span>
+                <span class="bc-swatch-pill" style="background-color: #1e5c4e"></span>
+                <span class="bc-swatch-pill" style="background-color: #545e82"></span>
+                <span class="bc-swatch-pill" style="background-color: #9e829c"></span>
+              </div>
+            </div>
             <div class="bc-event__actions">
               <a
                 class="bc-pill-btn"
@@ -315,11 +389,11 @@
               <button
                 type="button"
                 class="bc-pill-btn"
-                data-cal-title="Sangeet · Aditi & Sajal (#SajKeChaliAditi)"
+                data-cal-title="Sangeet & Ring Ceremony · Aditi & Sajal (#SajKeChaliAditi)"
                 data-cal-start="20270130T180000"
                 data-cal-end="20270130T230000"
                 data-cal-location="Lawn 1, Prime Beach Resort, Mandarmani"
-                data-cal-desc="Dress Code: Indo-Western & Glitter"
+                data-cal-desc="Attire: Glamorous Jewel Tones"
               >
                 Add to calendar
               </button>
@@ -329,15 +403,23 @@
           <!-- 4. Beach Party -->
           <article class="bc-event bc-reveal">
             <img
-              src="./assets/images/beach-party.webp"
-              alt="Beach Party watercolor illustration"
-              class="bc-event__art"
+              src="./assets/images/event-beach-party.jpg"
+              alt="Beach Party celebration illustration"
+              class="bc-event__art bc-event__art--photo"
             />
             <h3 class="bc-event__name">Beach Party</h3>
             <p class="bc-event__meta">Sunday, 31 January 2027</p>
             <p class="bc-event__time">8:00 AM</p>
             <p class="bc-event__venue">Front Beach</p>
-            <p class="bc-event__dress">Dress Code: Casuals – Blue</p>
+            <div class="bc-attire">
+              <span class="bc-attire__label">Coastal Neutrals</span>
+              <div class="bc-swatch-pills" aria-label="Coastal Neutrals colour palette">
+                <span class="bc-swatch-pill" style="background-color: #ece8df"></span>
+                <span class="bc-swatch-pill" style="background-color: #cfc3b2"></span>
+                <span class="bc-swatch-pill" style="background-color: #bac9d1"></span>
+                <span class="bc-swatch-pill" style="background-color: #b8aa96"></span>
+              </div>
+            </div>
             <div class="bc-event__actions">
               <a
                 class="bc-pill-btn"
@@ -354,7 +436,7 @@
                 data-cal-start="20270131T080000"
                 data-cal-end="20270131T103000"
                 data-cal-location="Front Beach, Prime Beach Resort, Mandarmani"
-                data-cal-desc="Dress Code: Casuals – Blue"
+                data-cal-desc="Attire: Coastal Neutrals"
               >
                 Add to calendar
               </button>
@@ -364,15 +446,23 @@
           <!-- 5. Baraat & Pheras -->
           <article class="bc-event bc-reveal">
             <img
-              src="./assets/images/wedding.webp"
-              alt="Baraat and Pheras mandap watercolor illustration"
-              class="bc-event__art"
+              src="./assets/images/event-wedding.jpg"
+              alt="Baraat and Pheras mandap illustration"
+              class="bc-event__art bc-event__art--photo"
             />
             <h3 class="bc-event__name">Baraat &amp; Pheras</h3>
             <p class="bc-event__meta">Sunday, 31 January 2027</p>
             <p class="bc-event__time">Baraat: 11:00 AM &middot; Pheras: 2:00 PM</p>
             <p class="bc-event__venue">Lawn 2</p>
-            <p class="bc-event__dress">Dress Code: Festive – Beige</p>
+            <div class="bc-attire">
+              <span class="bc-attire__label">Festive Beige &amp; Ivory</span>
+              <div class="bc-swatch-pills" aria-label="Festive Beige and Ivory colour palette">
+                <span class="bc-swatch-pill" style="background-color: #f4efe6"></span>
+                <span class="bc-swatch-pill" style="background-color: #e5d7c1"></span>
+                <span class="bc-swatch-pill" style="background-color: #d3bfa0"></span>
+                <span class="bc-swatch-pill" style="background-color: #c5a267"></span>
+              </div>
+            </div>
             <div class="bc-event__actions">
               <a
                 class="bc-pill-btn"
@@ -389,7 +479,7 @@
                 data-cal-start="20270131T110000"
                 data-cal-end="20270131T163000"
                 data-cal-location="Lawn 2, Prime Beach Resort, Mandarmani"
-                data-cal-desc="Baraat: 11:00 AM | Pheras: 2:00 PM | Dress Code: Festive – Beige"
+                data-cal-desc="Baraat: 11:00 AM | Pheras: 2:00 PM | Attire: Festive Beige & Ivory"
               >
                 Add to calendar
               </button>
@@ -401,156 +491,6 @@
           src="./assets/images/celebrations-bottom.webp"
           alt="Candle lanterns and white frangipani florals"
           class="bc-celebrations__bottom bc-reveal"
-        />
-      </section>
-
-      <!-- Section 5: What to Wear -->
-      <section id="bc-dress" class="bc-dress">
-        <img
-          src="./assets/images/dress-top.webp"
-          alt=""
-          class="bc-dress__deco-top bc-reveal"
-        />
-        <div class="bc-dress__header bc-reveal">
-          <h2 class="bc-script-title">What to Wear</h2>
-        </div>
-
-        <div class="bc-dress__cards">
-          <div class="bc-dress__card bc-reveal">
-            <h3 class="bc-dress__title">Pool Party &amp; Myra</h3>
-            <p class="bc-dress__date">Saturday, 30 January 2027</p>
-            <p class="bc-dress__desc">
-              Western &amp; Colourful for Pool Party &middot; Traditional &amp;
-              Colourful for Myra
-            </p>
-            <div class="bc-swatches">
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-coral.webp"
-                  alt="Coral"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Coral</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-turquoise.webp"
-                  alt="Turquoise"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Turquoise</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-rose.webp"
-                  alt="Rose pink"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Rose pink</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-sage.webp"
-                  alt="Sage green"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Sage green</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="bc-dress__card bc-reveal">
-            <h3 class="bc-dress__title">Sangeet</h3>
-            <p class="bc-dress__date">Saturday, 30 January 2027 &middot; 6:00 PM</p>
-            <p class="bc-dress__desc">Indo-Western &amp; Glitter</p>
-            <div class="bc-swatches">
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-lavender.webp"
-                  alt="Lavender"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Lavender</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-dusty-pink.webp"
-                  alt="Dusty pink"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Dusty pink</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-sage.webp"
-                  alt="Sage"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Sage</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="bc-dress__card bc-reveal">
-            <h3 class="bc-dress__title">Beach Party</h3>
-            <p class="bc-dress__date">Sunday, 31 January 2027 &middot; 8:00 AM</p>
-            <p class="bc-dress__desc">Casuals – Blue</p>
-            <div class="bc-swatches">
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-sky-blue.webp"
-                  alt="Sky blue"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Sky blue</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-turquoise.webp"
-                  alt="Ocean blue"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Ocean blue</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-white.webp"
-                  alt="Ivory white"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Ivory white</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="bc-dress__card bc-reveal">
-            <h3 class="bc-dress__title">Baraat &amp; Pheras</h3>
-            <p class="bc-dress__date">Sunday, 31 January 2027 &middot; 11:00 AM &amp; 2:00 PM</p>
-            <p class="bc-dress__desc">Festive – Beige</p>
-            <div class="bc-swatches">
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-taupe.webp"
-                  alt="Warm beige"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Warm beige</span>
-              </div>
-              <div class="bc-swatch">
-                <img
-                  src="./assets/images/swatch-white.webp"
-                  alt="Cream ivory"
-                  class="bc-swatch__dot"
-                />
-                <span class="bc-swatch__label">Cream ivory</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <img
-          src="./assets/images/dress-bottom.webp"
-          alt=""
-          class="bc-dress__deco-bottom bc-reveal"
         />
       </section>
 
@@ -570,7 +510,17 @@
         <h3 class="bc-stay__venue-name">Prime Beach Resort</h3>
         <p class="bc-stay__venue-loc">Mandarmani</p>
 
-        <div class="bc-event__actions" style="margin-top: 16px">
+        <div class="bc-attire" style="margin: 14px auto 0; max-width: 260px">
+          <span class="bc-attire__label">Evening Elegance</span>
+          <div class="bc-swatch-pills" aria-label="Evening Elegance colour palette">
+            <span class="bc-swatch-pill" style="background-color: #efe6d8"></span>
+            <span class="bc-swatch-pill" style="background-color: #b6925a"></span>
+            <span class="bc-swatch-pill" style="background-color: #7d917d"></span>
+            <span class="bc-swatch-pill" style="background-color: #7e97a8"></span>
+          </div>
+        </div>
+
+        <div class="bc-event__actions" style="margin-top: 20px; margin-bottom: 24px">
           <a
             class="bc-pill-btn"
             href="https://www.google.com/maps/search/?api=1&query=Prime+Beach+Resort+Mandarmani"
@@ -586,7 +536,7 @@
             data-cal-start="20270131T190000"
             data-cal-end="20270131T233000"
             data-cal-location="Prime Beach Resort, Mandarmani"
-            data-cal-desc="Grand Reception · 7:00 PM onwards · #SajKeChaliAditi"
+            data-cal-desc="Grand Reception · 7:00 PM onwards · Attire: Evening Elegance · #SajKeChaliAditi"
           >
             Add to calendar
           </button>
@@ -597,156 +547,15 @@
           alt="Prime Beach Resort Mandarmani coastal watercolor illustration"
           class="bc-stay__view"
         />
-        <hr class="bc-rule" style="margin-top: 16px" />
-      </section>
-
-      <!-- Section 7: RSVP -->
-      <section id="bc-rsvp" class="bc-section bc-rsvp bc-reveal">
-        <h2 class="bc-script-title">RSVP</h2>
-        <p class="bc-eyebrow" style="margin-top: 6px">
-          Kindly Confirm Your Presence
-        </p>
-
-        <div class="bc-rsvp__panel">
-          <form id="bc-rsvp-form" novalidate>
-            <div class="bc-field">
-              <label for="rsvp-name" class="bc-field__label">
-                Your full name
-              </label>
-              <div class="bc-input-wrap">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="12" cy="7" r="4"></circle>
-                </svg>
-                <input
-                  id="rsvp-name"
-                  class="bc-input"
-                  type="text"
-                  placeholder="Example: Aarav Agrawal"
-                  required
-                />
-              </div>
-            </div>
-
-            <div class="bc-field">
-              <div class="bc-field__label-row">
-                <label for="rsvp-phone" class="bc-field__label">
-                  Phone number
-                </label>
-                <span id="rsvp-phone-count" class="bc-field__counter">0/10</span>
-              </div>
-              <div class="bc-input-wrap">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
-                  ></path>
-                </svg>
-                <select
-                  aria-label="Country code"
-                  class="bc-select"
-                  id="rsvp-code"
-                >
-                  <option value="+91">+91</option>
-                  <option value="+1">+1</option>
-                  <option value="+44">+44</option>
-                  <option value="+971">+971</option>
-                </select>
-                <input
-                  id="rsvp-phone"
-                  class="bc-input"
-                  type="tel"
-                  inputmode="numeric"
-                  placeholder="10-digit mobile number"
-                  maxlength="10"
-                  required
-                />
-              </div>
-            </div>
-
-            <div class="bc-field">
-              <span class="bc-field__label" style="margin-bottom: 8px">
-                Will you attend?
-              </span>
-              <div class="bc-choice-row">
-                <button
-                  type="button"
-                  class="bc-choice-btn is-active"
-                  data-choice="Yes, I will join"
-                  aria-pressed="true"
-                >
-                  Yes, I will join
-                </button>
-                <button
-                  type="button"
-                  class="bc-choice-btn"
-                  data-choice="Sorry, I cannot join"
-                  aria-pressed="false"
-                >
-                  Sorry, I cannot join
-                </button>
-              </div>
-            </div>
-
-            <div class="bc-field">
-              <div class="bc-field__label-row">
-                <label for="rsvp-note" class="bc-field__label">
-                  A note for the couple (optional)
-                </label>
-                <span id="rsvp-note-count" class="bc-field__counter">0/600</span>
-              </div>
-              <textarea
-                id="rsvp-note"
-                class="bc-textarea"
-                placeholder="Leave us a note or blessings"
-                maxlength="600"
-              ></textarea>
-            </div>
-
-            <button type="submit" class="bc-submit-btn">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <line x1="22" y1="2" x2="11" y2="13"></line>
-                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-              </svg>
-              Send Reply
-            </button>
-
-            <p id="rsvp-status" class="bc-rsvp__status" role="status"></p>
-            <p class="bc-rsvp__note">
-              Our families will share the check-in and travel details soon.
-            </p>
-          </form>
-        </div>
+        <hr class="bc-rule" style="margin-top: 28px" />
       </section>
 
       <!-- Section 8: Footer / Sign-off -->
       <footer class="bc-footer bc-reveal">
         <div class="bc-footer__inner">
+          <svg class="bc-footer__sa" aria-hidden="true">
+            <use href="#sa-monogram"></use>
+          </svg>
           <p class="bc-footer__names">Aditi &amp; Sajal</p>
           <p class="bc-footer__tag">#SajKeChaliAditi</p>
           <hr class="bc-rule" />

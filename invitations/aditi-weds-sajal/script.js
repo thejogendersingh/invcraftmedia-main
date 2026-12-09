@@ -162,69 +162,100 @@
   });
 
   /* ===========================
-     RSVP FORM INTERACTIVITY
+     HEART SCRATCH TO REVEAL
   =========================== */
-  const phoneInput = document.getElementById("rsvp-phone");
-  const phoneCounter = document.getElementById("rsvp-phone-count");
-  const noteInput = document.getElementById("rsvp-note");
-  const noteCounter = document.getElementById("rsvp-note-count");
-  const choiceBtns = document.querySelectorAll(".bc-choice-btn");
-  const rsvpForm = document.getElementById("bc-rsvp-form");
-  const rsvpStatus = document.getElementById("rsvp-status");
-  let attendanceChoice = "Yes, I will join";
+  const heartSlots = document.querySelectorAll(".bc-heart-slot");
+  heartSlots.forEach((slot) => {
+    const canvas = slot.querySelector(".bc-heart-canvas");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
 
-  if (phoneInput && phoneCounter) {
-    phoneInput.addEventListener("input", () => {
-      const digits = phoneInput.value.replace(/\D/g, "").slice(0, 10);
-      phoneInput.value = digits;
-      phoneCounter.textContent = `${digits.length}/10`;
-    });
-  }
+    const w = canvas.width;
+    const h = canvas.height;
 
-  if (noteInput && noteCounter) {
-    noteInput.addEventListener("input", () => {
-      const len = noteInput.value.slice(0, 600).length;
-      if (noteInput.value.length > 600) {
-        noteInput.value = noteInput.value.slice(0, 600);
+    function drawHeartFoil() {
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(w / 2, h * 0.88);
+      ctx.bezierCurveTo(w * 0.12, h * 0.62, w * 0.06, h * 0.28, w * 0.28, h * 0.16);
+      ctx.bezierCurveTo(w * 0.42, h * 0.08, w * 0.5, h * 0.22, w * 0.5, h * 0.28);
+      ctx.bezierCurveTo(w * 0.5, h * 0.22, w * 0.58, h * 0.08, w * 0.72, h * 0.16);
+      ctx.bezierCurveTo(w * 0.94, h * 0.28, w * 0.88, h * 0.62, w / 2, h * 0.88);
+      ctx.closePath();
+
+      const grad = ctx.createLinearGradient(0, 0, w, h);
+      grad.addColorStop(0, "#e5cfa8");
+      grad.addColorStop(0.5, "#c49f64");
+      grad.addColorStop(1, "#a67f45");
+      ctx.fillStyle = grad;
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = "rgba(255, 253, 249, 0.7)";
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    drawHeartFoil();
+
+    let drawing = false;
+    let revealed = false;
+
+    function getPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return {
+        x: ((clientX - rect.left) / rect.width) * w,
+        y: ((clientY - rect.top) / rect.height) * h,
+      };
+    }
+
+    function scratchAt(pos) {
+      if (revealed) return;
+      ctx.save();
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.beginPath();
+      ctx.arc(pos.x, pos.y, 16, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function checkReveal() {
+      if (revealed) return;
+      const data = ctx.getImageData(0, 0, w, h).data;
+      let cleared = 0;
+      const total = w * h;
+      for (let i = 3; i < data.length; i += 4) {
+        if (data[i] === 0) cleared++;
       }
-      noteCounter.textContent = `${len}/600`;
-    });
-  }
+      if (cleared / total > 0.68) {
+        revealed = true;
+        slot.classList.add("is-revealed");
+      }
+    }
 
-  choiceBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      choiceBtns.forEach((b) => {
-        b.classList.remove("is-active");
-        b.setAttribute("aria-pressed", "false");
-      });
-      btn.classList.add("is-active");
-      btn.setAttribute("aria-pressed", "true");
-      attendanceChoice = btn.getAttribute("data-choice") || "Yes, I will join";
+    canvas.addEventListener("pointerdown", (e) => {
+      drawing = true;
+      canvas.setPointerCapture(e.pointerId);
+      scratchAt(getPos(e));
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!drawing) return;
+      scratchAt(getPos(e));
+    });
+    const finishStroke = () => {
+      if (!drawing) return;
+      drawing = false;
+      checkReveal();
+    };
+    canvas.addEventListener("pointerup", finishStroke);
+    canvas.addEventListener("pointercancel", finishStroke);
+    canvas.addEventListener("click", () => {
+      if (!revealed) {
+        revealed = true;
+        slot.classList.add("is-revealed");
+      }
     });
   });
-
-  if (rsvpForm && rsvpStatus) {
-    rsvpForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const nameVal = (document.getElementById("rsvp-name")?.value || "").trim();
-      const phoneVal = (phoneInput?.value || "").trim();
-
-      if (!nameVal) {
-        rsvpStatus.classList.add("is-error");
-        rsvpStatus.textContent = "Please enter your full name.";
-        return;
-      }
-      if (phoneVal.length < 10) {
-        rsvpStatus.classList.add("is-error");
-        rsvpStatus.textContent = "Please enter a valid 10-digit phone number.";
-        return;
-      }
-
-      rsvpStatus.classList.remove("is-error");
-      rsvpStatus.textContent =
-        attendanceChoice === "Yes, I will join"
-          ? `Thank you, ${nameVal}! We can't wait to celebrate with you in Mandarmani.`
-          : `Thank you for letting us know, ${nameVal}. You will be missed!`;
-    });
-  }
 })();

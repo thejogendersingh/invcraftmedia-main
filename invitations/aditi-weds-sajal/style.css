@@ -1,19 +1,20 @@
 :root {
-  --bc-paper: #f4f2ec;
-  --bc-field: #faf8f2;
-  --bc-ink: #2f4938;
-  --bc-ink-soft: #526759;
-  --bc-accent: #3a5542;
-  --bc-on-accent: #f6f4ee;
-  --bc-gold: #798366;
-  --bc-line: #d8d3ca;
+  --bc-paper: #faf6ef;
+  --bc-field: #fffdf9;
+  --bc-ink: #2f4539;
+  --bc-ink-soft: #5f6f65;
+  --bc-accent: #7d917d;
+  --bc-on-accent: #fffdf9;
+  --bc-gold: #b6925a;
+  --bc-dusty-blue: #7e97a8;
+  --bc-line: #dfd5c5;
   --bc-error: #a3262c;
   --bc-shadow: 0 6px 18px rgba(59, 42, 42, 0.06);
   --bc-stage-max: 540px;
   --bc-u: min(100vw, 540px);
-  --font-script: "Pinyon Script", cursive;
+  --font-script: "Cormorant Garamond", Georgia, serif;
   --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "EB Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", "EB Garamond", sans-serif;
 }
 
 @media (min-width: 1400px) and (orientation: landscape) {
@@ -1053,4 +1054,188 @@ a {
   display: block;
   margin-top: 12px;
   pointer-events: none;
+}
+
+/* ===========================
+   SA MONOGRAM, EVENT PHOTOS & INLINE SWATCH PILLS
+=========================== */
+.bc-hero__sa {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: clamp(52px, 11.5vw, 68px);
+  height: clamp(58px, 13vw, 76px);
+  display: block;
+  filter: drop-shadow(0 1px 2px rgba(47, 69, 57, 0.14));
+}
+
+.bc-footer__sa {
+  width: 50px;
+  height: 56px;
+  margin: 0 auto 8px;
+  display: block;
+  opacity: 0.9;
+}
+
+.bc-event__art--photo {
+  width: min(100%, 340px) !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 16px;
+  border: 1px solid rgba(182, 146, 90, 0.28);
+  box-shadow: 0 8px 24px rgba(47, 69, 57, 0.08);
+  margin: 0 auto 14px;
+}
+
+.bc-attire {
+  margin-top: 12px;
+  width: 100%;
+  max-width: 260px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bc-attire__label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--bc-ink-soft);
+  margin-bottom: 8px;
+}
+
+.bc-swatch-pills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+
+.bc-swatch-pill {
+  height: 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(47, 69, 57, 0.1);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+.bc-script-title {
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+}
+
+/* ===========================
+   4 COUNTDOWN BOXES (THEME COLOURS)
+=========================== */
+.bc-count {
+  gap: 10px !important;
+  max-width: 400px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.bc-count__cell {
+  border-radius: 16px !important;
+  padding: 14px 6px !important;
+  background: linear-gradient(180deg, #fffdf9 0%, #f4eadb 100%) !important;
+  border: 1px solid rgba(182, 146, 90, 0.36) !important;
+  box-shadow: 0 6px 18px rgba(47, 69, 57, 0.06) !important;
+}
+
+.bc-count__cell:nth-child(2) {
+  background: linear-gradient(180deg, #fffdf9 0%, #eef2ec 100%) !important;
+  border-color: rgba(125, 145, 125, 0.4) !important;
+}
+
+.bc-count__cell:nth-child(3) {
+  background: linear-gradient(180deg, #fffdf9 0%, #edf2f5 100%) !important;
+  border-color: rgba(126, 151, 168, 0.4) !important;
+}
+
+.bc-count__cell:nth-child(4) {
+  background: linear-gradient(180deg, #fffdf9 0%, #f4eadb 100%) !important;
+  border-color: rgba(182, 146, 90, 0.36) !important;
+}
+
+.bc-count__cell + .bc-count__cell {
+  border-left: 1px solid rgba(182, 146, 90, 0.36) !important;
+}
+
+.bc-count__num {
+  color: #2f4539 !important;
+}
+
+.bc-count__label {
+  color: #6b6157 !important;
+  font-weight: 600 !important;
+}
+
+/* ===========================
+   HEART SCRATCH TO REVEAL
+=========================== */
+.bc-scratch {
+  margin-top: 28px;
+  padding: 22px 16px 12px;
+  text-align: center;
+}
+
+.bc-scratch__hint {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--bc-ink-soft);
+}
+
+.bc-scratch__hearts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.bc-heart-slot {
+  position: relative;
+  width: 96px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  touch-action: none;
+}
+
+.bc-heart-val {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--bc-ink);
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
+
+.bc-heart-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  transition: opacity 0.45s ease;
+}
+
+.bc-heart-slot.is-revealed .bc-heart-canvas {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ===========================
+   GRAND RECEPTION BREATHING SPACE
+=========================== */
+.bc-stay {
+  padding-top: 38px !important;
+  padding-bottom: 34px !important;
+}
+
+.bc-stay__view {
+  margin-top: 10px !important;
+  margin-bottom: 8px !important;
 }
