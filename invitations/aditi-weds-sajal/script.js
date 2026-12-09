@@ -185,13 +185,63 @@
       ctx.closePath();
 
       const grad = ctx.createLinearGradient(0, 0, w, h);
-      grad.addColorStop(0, "#e5cfa8");
-      grad.addColorStop(0.5, "#c49f64");
-      grad.addColorStop(1, "#a67f45");
+      grad.addColorStop(0, "#ebd6b0");
+      grad.addColorStop(0.5, "#caa365");
+      grad.addColorStop(1, "#a47d41");
       ctx.fillStyle = grad;
       ctx.fill();
+
+      // Clip to heart shape for glittery sand texture
+      ctx.clip();
+
+      // Fine champagne sand grain speckles
+      for (let i = 0; i < 420; i++) {
+        const sx = Math.random() * w;
+        const sy = Math.random() * h;
+        const r = Math.random() * 1.4 + 0.4;
+        ctx.fillStyle =
+          i % 3 === 0
+            ? "rgba(255, 250, 238, 0.55)"
+            : i % 3 === 1
+            ? "rgba(138, 102, 46, 0.35)"
+            : "rgba(244, 224, 182, 0.5)";
+        ctx.beginPath();
+        ctx.arc(sx, sy, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Shimmering metallic glitter glints
+      for (let j = 0; j < 28; j++) {
+        const gx = w * 0.14 + Math.random() * (w * 0.72);
+        const gy = h * 0.14 + Math.random() * (h * 0.68);
+        const gr = Math.random() * 2.2 + 1.2;
+        ctx.fillStyle = "rgba(255, 253, 245, 0.9)";
+        ctx.beginPath();
+        ctx.moveTo(gx, gy - gr * 1.6);
+        ctx.lineTo(gx + gr * 0.45, gy - gr * 0.45);
+        ctx.lineTo(gx + gr * 1.6, gy);
+        ctx.lineTo(gx + gr * 0.45, gy + gr * 0.45);
+        ctx.lineTo(gx, gy + gr * 1.6);
+        ctx.lineTo(gx - gr * 0.45, gy + gr * 0.45);
+        ctx.lineTo(gx - gr * 1.6, gy);
+        ctx.lineTo(gx - gr * 0.45, gy - gr * 0.45);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      ctx.restore();
+
+      // Subtle champagne border around heart
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(w / 2, h * 0.88);
+      ctx.bezierCurveTo(w * 0.12, h * 0.62, w * 0.06, h * 0.28, w * 0.28, h * 0.16);
+      ctx.bezierCurveTo(w * 0.42, h * 0.08, w * 0.5, h * 0.22, w * 0.5, h * 0.28);
+      ctx.bezierCurveTo(w * 0.5, h * 0.22, w * 0.58, h * 0.08, w * 0.72, h * 0.16);
+      ctx.bezierCurveTo(w * 0.94, h * 0.28, w * 0.88, h * 0.62, w / 2, h * 0.88);
+      ctx.closePath();
       ctx.lineWidth = 2;
-      ctx.strokeStyle = "rgba(255, 253, 249, 0.7)";
+      ctx.strokeStyle = "rgba(255, 253, 249, 0.75)";
       ctx.stroke();
       ctx.restore();
     }

@@ -1171,17 +1171,19 @@ a {
 }
 
 /* ===========================
-   HEART SCRATCH TO REVEAL
+   HEART SCRATCH TO REVEAL (INSIDE COUNTDOWN)
 =========================== */
-.bc-scratch {
-  margin-top: 28px;
-  padding: 22px 16px 12px;
+.bc-scratch-inline {
+  margin-top: 24px;
+  margin-bottom: 8px;
   text-align: center;
 }
 
 .bc-scratch__hint {
-  margin-top: 6px;
-  font-size: 13px;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--bc-ink-soft);
 }
 
