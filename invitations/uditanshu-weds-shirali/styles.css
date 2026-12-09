@@ -2324,9 +2324,14 @@ html[lang="hi"] .rsvp-fn-date {
    INTRO GATE FIT + SEAL + #001 HERO
 =========================== */
 .palace-hero {
-  min-height: 100dvh !important;
-  height: auto !important;
-  padding-bottom: 54px;
+  height: 100svh !important;
+  height: 100dvh !important;
+  min-height: 600px !important;
+  max-height: 920px !important;
+  padding-bottom: 0 !important;
+}
+.pond-hero .hero-reveal {
+  padding: clamp(16px, 3vh, 30px) 18px clamp(14px, 2.4vh, 24px) !important;
 }
 .intro-door-video {
   position: fixed !important;
@@ -2355,49 +2360,52 @@ html[lang="hi"] .rsvp-fn-date {
   box-shadow: 0 6px 20px rgba(107, 29, 48, 0.14) !important;
 }
 .hero-001-layout {
-  padding-top: clamp(64px, 12vh, 108px);
-  padding-bottom: 64px;
+  padding-top: clamp(6px, 1.5vh, 18px) !important;
+  padding-bottom: 6px !important;
   max-width: 340px;
   margin: 0 auto;
 }
 .hero-ganesh-idol {
-  width: clamp(74px, 18vw, 96px);
+  width: clamp(56px, 14vw, 76px);
   height: auto;
-  margin: 0 auto 10px;
+  margin: 0 auto 6px;
   display: block;
 }
 .hero-invite-para {
   font-size: 0.98rem !important;
-  line-height: 1.62 !important;
+  line-height: 1.48 !important;
   color: #5a1c2b;
   font-weight: 500 !important;
-  margin: 12px auto 18px;
-  max-width: 315px;
+  margin: 6px auto 10px !important;
+  max-width: 325px;
 }
 .hero-couple-block {
-  margin: 6px 0 4px;
+  margin: 2px 0 !important;
 }
 .hero-couple-block .hero-name {
-  font-size: clamp(2rem, 7.6vw, 2.6rem) !important;
-  line-height: 1.25 !important;
+  font-size: clamp(1.75rem, 6.6vw, 2.3rem) !important;
+  line-height: 1.18 !important;
 }
 .hero-parents-sub {
   font-size: 0.94rem !important;
-  line-height: 1.5 !important;
+  line-height: 1.42 !important;
   color: #4f2620;
   font-weight: 500 !important;
-  margin: 4px auto 14px;
+  margin: 2px auto 8px !important;
 }
 .hero-with-line {
-  font-size: 1.12rem !important;
+  font-size: 1.08rem !important;
   font-style: italic;
   color: #8a5a19;
   font-weight: 600 !important;
-  margin: 12px auto;
-  padding: 6px 0;
-  max-width: 240px;
+  margin: 6px auto !important;
+  padding: 4px 0 !important;
+  max-width: 220px;
   border-top: 1px solid rgba(182, 138, 62, 0.35);
   border-bottom: 1px solid rgba(182, 138, 62, 0.35);
+}
+.hero-date-block {
+  margin-top: 8px !important;
 }
 .hero-soft-mist {
   height: 68px !important;
@@ -2426,30 +2434,30 @@ html[lang="hi"] button {
 
 /* Global small text readability boost (noticeably larger & clearer across whole site) */
 .hero-welcome {
-  font-size: 1.04rem !important;
+  font-size: 0.96rem !important;
   font-weight: 600 !important;
-  line-height: 1.5 !important;
+  line-height: 1.42 !important;
 }
 .hero-invite-para {
-  font-size: 1.08rem !important;
-  line-height: 1.6 !important;
+  font-size: 0.98rem !important;
+  line-height: 1.48 !important;
   font-weight: 500 !important;
 }
 .hero-parents-sub {
-  font-size: 1.04rem !important;
-  line-height: 1.52 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.42 !important;
   font-weight: 500 !important;
 }
 .hero-with-line {
-  font-size: 1.22rem !important;
+  font-size: 1.08rem !important;
   font-weight: 600 !important;
 }
 .hero-date {
-  font-size: 1.38rem !important;
+  font-size: 1.24rem !important;
   font-weight: 600 !important;
 }
 .hero-city {
-  font-size: 1.08rem !important;
+  font-size: 0.98rem !important;
   font-weight: 600 !important;
 }
 .scroll-down-cue {
