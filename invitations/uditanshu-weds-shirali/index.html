@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://invcraftmedia.com/uditanshu-weds-shirali/assets/og-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body class="gate-locked">
@@ -42,51 +42,62 @@
   <main class="invite-shell" id="inviteShell">
 
     <!-- =========================================================
-         SECTION 0 & 1: INTERACTIVE LOTUS POND GATE -> HERO CARD
+         SECTION 0 & 1: #001 ROYAL PALACE DOOR INTRO -> HERO CARD
          ========================================================= -->
-    <section class="pond-hero" id="pondHero" aria-label="Opening Lotus Pond">
-      <div class="pond-art-layer" id="pondArtLayer"></div>
+    <section class="pond-hero palace-hero" id="pondHero" aria-label="Opening Royal Palace Invitation">
+      <picture class="hero-palace-bg" aria-hidden="true">
+        <source media="(min-width:1024px)" srcset="./assets/hero-desktop.jpeg" />
+        <img src="./assets/hero-mobile.png" alt="" draggable="false" />
+      </picture>
+      <div class="hero-palace-veil" aria-hidden="true"></div>
+      <div class="pond-art-layer" id="pondArtLayer" hidden></div>
       <div class="ripple-layer" id="rippleLayer" aria-hidden="true"></div>
 
-      <div class="flower-boat-wrap" id="flowerBoatWrap" aria-hidden="true">
+      <div class="flower-boat-wrap" id="flowerBoatWrap" aria-hidden="true" hidden>
         <div class="flower-boat-inner" id="flowerBoatArt"></div>
       </div>
 
-      <!-- Stage 0: Closed Pond Greeting & Hint -->
+      <!-- Stage 0: #001 Animated Envelope/Door Video Gate -->
       <div class="gate-overlay" id="gateOverlay">
-        <div class="gate-top-text">
-          <p class="gate-script foil-text" data-i18n="gate.invited">You are invited</p>
-          <p class="gate-sub tracked-caps" data-i18n="gate.sub">KAWAD FAMILY INVITES YOU · KISHANGARH</p>
-        </div>
-        <button type="button" class="gate-tap-hint" id="gateTapHint" aria-label="Tap the water to open invitation">
-          <span data-i18n="gate.tap">Tap to open</span>
+        <video id="introDoorVideo" class="intro-door-video" src="./assets/intro-door.mp4#t=0.05" playsinline webkit-playsinline muted preload="auto"></video>
+        <button type="button" class="gate-tap-hint gate-tap-pill" id="gateTapHint" aria-label="Tap to open invitation">
+          <span class="tap-star" aria-hidden="true">✦</span>
+          <span data-i18n="gate.tap">TAP HERE</span>
+          <span class="tap-star" aria-hidden="true">✦</span>
         </button>
       </div>
 
-      <!-- Stage 1: Opened Hero Overlay -->
+      <!-- Stage 1: Opened Hero Overlay (Exact #001 Template Structure) -->
       <div class="hero-reveal" id="heroReveal" aria-hidden="true">
-        <div class="hero-names-block">
-          <p class="hero-welcome ks-line" style="--d: 0ms" data-i18n="hero.welcome">॥ श्री गणेशाय नमः ॥<br>॥ श्री महावीराय नमः ॥</p>
-          <h1 class="hero-couple">
-            <span class="hero-name foil-text ks-line" style="--d: 220ms" data-i18n="couple.groomFirst">Uditanshu</span>
-            <span class="hero-amp foil-text ks-line" style="--d: 520ms">&amp;</span>
-            <span class="hero-name foil-text ks-line" style="--d: 700ms" data-i18n="couple.brideFirst">Shirali</span>
+        <div class="hero-names-block hero-001-layout">
+          <img src="./assets/ganesh-idol.png" alt="Shri Ganesh" class="hero-ganesh-idol ks-line" style="--d: 0ms" draggable="false" />
+          <p class="hero-welcome ks-line" style="--d: 120ms" data-i18n="hero.welcome">॥ श्री गणेशाय नमः ॥<br>॥ श्री महावीराय नमः ॥</p>
+          <p class="hero-invite-para ks-line" style="--d: 240ms" data-i18n="hero.inviteLine">परमपिता परमात्मा की असीम अनुकम्पा से श्रीमती बीना एवं प्रदीप कवाड़ अपने सुपुत्र एवं सुपुत्री के शुभ विवाहोत्सव में सपरिवार सादर आमंत्रित करते हैं</p>
+          <h1 class="hero-couple-block">
+            <span class="hero-name foil-text ks-line" style="--d: 360ms" data-i18n="couple.groomFull">आयुष्मान उदितांशु</span>
           </h1>
-          <div class="lotus-divider hero-divider ks-line" style="--d: 960ms" data-artwork="divider"></div>
+          <p class="hero-parents-sub ks-line" style="--d: 440ms" data-i18n="hero.groomParentsSub">श्रीमती बीना एवं प्रदीप कवाड़ के सुपुत्र</p>
 
-          <p class="hero-date tracked-caps ks-line" style="--d: 1160ms" data-i18n="hero.date">11 · 01 · 2027</p>
-          <p class="hero-city tracked-caps ks-line" style="--d: 1210ms" data-i18n="hero.city">KISHANGARH</p>
+          <p class="hero-with-line ks-line" style="--d: 540ms" data-i18n="formal.with">संग</p>
+
+          <div class="hero-couple-block">
+            <span class="hero-name foil-text ks-line" style="--d: 640ms" data-i18n="couple.brideFull">आयुष्मती शिराली</span>
+          </div>
+          <p class="hero-parents-sub ks-line" style="--d: 720ms" data-i18n="hero.brideParentsSub">श्रीमती सुमनजी एवं श्री अजीतजी सा. सेठी (रांका) की सुपुत्री</p>
+
+          <p class="hero-date tracked-caps ks-line" style="--d: 840ms" data-i18n="hero.date">11 · 01 · 2027</p>
+          <p class="hero-city tracked-caps ks-line" style="--d: 900ms" data-i18n="hero.city">किशनगढ़</p>
         </div>
 
         <a href="#sectionDate" class="scroll-down-cue" id="scrollDownCue">
-          <span class="script-sm" data-i18n="hero.scroll">Scroll to explore</span>
+          <span class="script-sm" data-i18n="hero.scroll">आगे देखें</span>
           <svg class="chevron-down" viewBox="0 0 20 12" width="16" height="10" aria-hidden="true">
             <path d="M2 2L10 10L18 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
       </div>
 
-      <div class="pond-bottom-fade" aria-hidden="true"></div>
+      <div class="pond-bottom-fade hero-soft-mist" aria-hidden="true"></div>
     </section>
 
     <!-- Paper Content Body -->
@@ -596,21 +607,9 @@
                 <p class="rsvp-fn-date" data-i18n="rsvp.mayraGroomDate">Fri, 8 Jan · 8:15 am</p>
               </div>
               <div class="stepper" data-fn="mayraGroom">
-                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Groom Mayra guests">−</button>
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Ganpati Nimantran guests">−</button>
                 <span class="stepper-count" data-count="mayraGroom">1</span>
-                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Groom Mayra guests">+</button>
-              </div>
-            </div>
-
-            <div class="rsvp-counter-row">
-              <div>
-                <p class="rsvp-fn-name" data-i18n="events.bandoliName">घोड़ी बाना (गीत)</p>
-                <p class="rsvp-fn-date" data-i18n="rsvp.bandoliDate">Sat, 9 Jan · 2:30 pm</p>
-              </div>
-              <div class="stepper" data-fn="bandoli">
-                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Bandoli guests">−</button>
-                <span class="stepper-count" data-count="bandoli">1</span>
-                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Bandoli guests">+</button>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Ganpati Nimantran guests">+</button>
               </div>
             </div>
 
@@ -620,9 +619,21 @@
                 <p class="rsvp-fn-date" data-i18n="rsvp.mayraBrideDate">Fri, 8 Jan · 9:15 am</p>
               </div>
               <div class="stepper" data-fn="mayraBride">
-                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Bride Mayra guests">−</button>
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Kalash and Vinayak guests">−</button>
                 <span class="stepper-count" data-count="mayraBride">1</span>
-                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Bride Mayra guests">+</button>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Kalash and Vinayak guests">+</button>
+              </div>
+            </div>
+
+            <div class="rsvp-counter-row">
+              <div>
+                <p class="rsvp-fn-name" data-i18n="events.bandoliName">घोड़ी बना (गीत)</p>
+                <p class="rsvp-fn-date" data-i18n="rsvp.bandoliDate">Sat, 9 Jan · 2:30 pm</p>
+              </div>
+              <div class="stepper" data-fn="bandoli">
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Ghodi Bana guests">−</button>
+                <span class="stepper-count" data-count="bandoli">1</span>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Ghodi Bana guests">+</button>
               </div>
             </div>
 
@@ -640,6 +651,18 @@
 
             <div class="rsvp-counter-row">
               <div>
+                <p class="rsvp-fn-name" data-i18n="events.mayraName">मायरा</p>
+                <p class="rsvp-fn-date" data-i18n="rsvp.mayraDate">Sun, 10 Jan · 2:30 pm</p>
+              </div>
+              <div class="stepper" data-fn="mayra">
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Mayra guests">−</button>
+                <span class="stepper-count" data-count="mayra">1</span>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Mayra guests">+</button>
+              </div>
+            </div>
+
+            <div class="rsvp-counter-row">
+              <div>
                 <p class="rsvp-fn-name" data-i18n="events.sangeetName">संगीत संध्या</p>
                 <p class="rsvp-fn-date" data-i18n="rsvp.sangeetDate">Sun, 10 Jan · 6:15 pm</p>
               </div>
@@ -652,13 +675,37 @@
 
             <div class="rsvp-counter-row">
               <div>
-                <p class="rsvp-fn-name" data-i18n="rsvp.weddingLabel">Panigrahan Sanskar</p>
+                <p class="rsvp-fn-name" data-i18n="events.baraatName">निकासी</p>
+                <p class="rsvp-fn-date" data-i18n="rsvp.baraatDate">Mon, 11 Jan · 10:15 am</p>
+              </div>
+              <div class="stepper" data-fn="baraat">
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Nikasi guests">−</button>
+                <span class="stepper-count" data-count="baraat">1</span>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Nikasi guests">+</button>
+              </div>
+            </div>
+
+            <div class="rsvp-counter-row">
+              <div>
+                <p class="rsvp-fn-name" data-i18n="events.varmalaName">स्वरुचिभोज</p>
+                <p class="rsvp-fn-date" data-i18n="rsvp.varmalaDate">Mon, 11 Jan · 1:00 pm</p>
+              </div>
+              <div class="stepper" data-fn="varmala">
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Swaruchibhoj guests">−</button>
+                <span class="stepper-count" data-count="varmala">1</span>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Swaruchibhoj guests">+</button>
+              </div>
+            </div>
+
+            <div class="rsvp-counter-row">
+              <div>
+                <p class="rsvp-fn-name" data-i18n="rsvp.weddingLabel">फेरे</p>
                 <p class="rsvp-fn-date" data-i18n="rsvp.weddingDate">Mon, 11 Jan · 2:30 pm</p>
               </div>
               <div class="stepper" data-fn="wedding">
-                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Wedding guests">−</button>
+                <button type="button" class="stepper-btn" data-delta="-1" aria-label="Decrease Phere guests">−</button>
                 <span class="stepper-count" data-count="wedding">1</span>
-                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Wedding guests">+</button>
+                <button type="button" class="stepper-btn" data-delta="1" aria-label="Increase Phere guests">+</button>
               </div>
             </div>
           </div>

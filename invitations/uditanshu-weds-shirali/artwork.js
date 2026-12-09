@@ -151,7 +151,7 @@
           el.innerHTML = `<img src="assets/lily-pads.png" alt="" class="lily-pads-img" draggable="false" />`;
           break;
         case "medallionMayraGroom":
-          el.innerHTML = buildRealMedallion("mayraGroom", "assets/medallion-mayra-groom.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("mayraGroom", "assets/medallion-ganpati.jpg", 1.08);
           break;
         case "medallionMayraBride":
           el.innerHTML = buildRealMedallion("mayraBride", "assets/medallion-mayra-bride.jpg", 1.08);

@@ -262,6 +262,9 @@
   "gate.sub": "कवाड़ परिवार की ओर से सादर आमंत्रण · किशनगढ़",
   "gate.tap": "खोलने के लिए टैप करें",
   "hero.welcome": "॥ श्री गणेशाय नमः ॥<br>॥ श्री महावीराय नमः ॥",
+  "hero.inviteLine": "श्रीमती बीना एवं प्रदीप कवाड़ सपरिवार आपको इस पावन शुभ विवाहोत्सव में सादर आमंत्रित करते हैं",
+  "hero.groomParentsSub": "श्रीमती बीना एवं प्रदीप कवाड़ के सुपुत्र",
+  "hero.brideParentsSub": "श्रीमती सुमनजी एवं श्री अजीतजी सा. सेठी (रांका) की सुपुत्री",
   "hero.city": "किशनगढ़",
   "hero.scroll": "आगे देखें",
   "couple.groomFirst": "उदितांशु",
@@ -371,7 +374,10 @@
   "rsvp.bandoliDate": "शनिवार, 9 जनवरी · दोपहर 2:30 बजे",
   "rsvp.mayraBrideDate": "शुक्रवार, 8 जनवरी · प्रातः 9:15 बजे",
   "rsvp.haldiDate": "रविवार, 10 जनवरी · प्रातः 11:15 बजे",
+  "rsvp.mayraDate": "रविवार, 10 जनवरी · दोपहर 2:30 बजे",
   "rsvp.sangeetDate": "रविवार, 10 जनवरी · शाम 6:15 बजे",
+  "rsvp.baraatDate": "सोमवार, 11 जनवरी · प्रातः 10:15 बजे",
+  "rsvp.varmalaDate": "सोमवार, 11 जनवरी · दोपहर 1:00 बजे से",
   "rsvp.weddingLabel": "फेरे",
   "rsvp.weddingDate": "सोमवार, 11 जनवरी · दोपहर 2:30 बजे",
   "rsvp.sendBtn": "व्हाट्सएप पर RSVP भेजें",
@@ -405,7 +411,10 @@
   "gate.invited": "You are invited",
   "gate.sub": "KAWAD FAMILY INVITES YOU · KISHANGARH",
   "gate.tap": "Tap to open",
-  "hero.welcome": "॥ श्री गणेशाय नमः ॥<br>॥ श्री महावीराय नमः ॥",
+  "hero.welcome": "॥ Om Shri Ganeshay Namah ॥<br>॥ Om Shri Mahaviray Namah ॥",
+  "hero.inviteLine": "Smt. Beena & Shri Pradeep Kawad cordially invite you with family to the auspicious wedding celebration of",
+  "hero.groomParentsSub": "Son of Smt. Beena & Shri Pradeep Kawad",
+  "hero.brideParentsSub": "Daughter of Smt. Sumanji & Shri Ajitji sa. Sethi (Ranka)",
   "hero.city": "KISHANGARH",
   "hero.scroll": "Scroll to explore",
   "couple.groomFirst": "Uditanshu",
@@ -526,7 +535,10 @@
   "rsvp.bandoliDate": "Sat, 9 Jan · 2:30 pm",
   "rsvp.mayraBrideDate": "Fri, 8 Jan · 9:15 am",
   "rsvp.haldiDate": "Sun, 10 Jan · 11:15 am",
+  "rsvp.mayraDate": "Sun, 10 Jan · 2:30 pm",
   "rsvp.sangeetDate": "Sun, 10 Jan · 6:15 pm",
+  "rsvp.baraatDate": "Mon, 11 Jan · 10:15 am",
+  "rsvp.varmalaDate": "Mon, 11 Jan · 1:00 pm",
   "rsvp.weddingLabel": "Phere",
   "rsvp.weddingDate": "Mon, 11 Jan · 2:30 pm",
   "rsvp.contactHint": "Choose a WhatsApp RSVP contact",
@@ -833,60 +845,53 @@
   // ---------------------------------------------------------
   function initPondGate() {
     const hero = document.getElementById("pondHero");
-    const rippleLayer = document.getElementById("rippleLayer");
     const heroReveal = document.getElementById("heroReveal");
+    const gateOverlay = document.getElementById("gateOverlay");
+    const doorVideo = document.getElementById("introDoorVideo");
     const floatingControls = document.getElementById("floatingControls");
     let opened = false;
+    let revealed = false;
 
-    function spawnRipple(x, y) {
-      for (let i = 0; i < 3; i++) {
-        setTimeout(() => {
-          const el = document.createElement("span");
-          el.className = "water-ripple";
-          el.style.left = `${x}px`;
-          el.style.top = `${y}px`;
-          rippleLayer.appendChild(el);
-          setTimeout(() => el.remove(), 1750);
-        }, i * 240);
-      }
+    function finishDoorOpen() {
+      if (revealed) return;
+      revealed = true;
+      hero.classList.add("is-opened");
+      if (gateOverlay) gateOverlay.classList.add("is-hidden");
+      heroReveal.setAttribute("aria-hidden", "false");
+      document.body.classList.remove("gate-locked");
+      floatingControls.classList.add("is-visible");
+      window.scrollTo(0, 0);
+      window.dispatchEvent(new Event("scroll"));
     }
 
-    function openPond(clientX, clientY) {
+    function openPond() {
       if (opened) return;
       opened = true;
-
-      const rect = hero.getBoundingClientRect();
-      const x = clientX ? clientX - rect.left : rect.width * 0.5;
-      const y = clientY ? clientY - rect.top : rect.height * 0.62;
-      spawnRipple(x, y);
-
-      // Start boat drift & fade out gate greeting
       hero.classList.add("is-opening");
       AmbientAudio.start();
 
-      // Gentle wake ripples along the boat's path
-      setTimeout(() => spawnRipple(rect.width * 0.34, rect.height * 0.67), 700);
-      setTimeout(() => spawnRipple(rect.width * 0.48, rect.height * 0.58), 1500);
-
-      // Reveal couple names with staggered ks-wipe + unlock scrolling
-      setTimeout(() => {
-        hero.classList.add("is-opened");
-        heroReveal.setAttribute("aria-hidden", "false");
-        document.body.classList.remove("gate-locked");
-        floatingControls.classList.add("is-visible");
-        window.scrollTo(0, 0);
-        window.dispatchEvent(new Event("scroll"));
-      }, 1750);
+      if (doorVideo) {
+        doorVideo.playbackRate = 1.25;
+        const onTime = () => {
+          if (doorVideo.duration && isFinite(doorVideo.duration) && doorVideo.currentTime >= doorVideo.duration - 0.15) {
+            doorVideo.removeEventListener("timeupdate", onTime);
+            finishDoorOpen();
+          }
+        };
+        doorVideo.addEventListener("timeupdate", onTime);
+        doorVideo.addEventListener("ended", finishDoorOpen, { once: true });
+        doorVideo.play().catch(() => finishDoorOpen());
+        setTimeout(finishDoorOpen, 10000);
+      } else {
+        setTimeout(finishDoorOpen, 900);
+      }
     }
 
-    hero.addEventListener("click", (e) => {
-      if (!opened) {
-        openPond(e.clientX, e.clientY);
-      } else {
-        // Subtle water ripple if tapping open water later
-        const rect = hero.getBoundingClientRect();
-        spawnRipple(e.clientX - rect.left, e.clientY - rect.top);
-      }
+    if (gateOverlay) {
+      gateOverlay.addEventListener("click", openPond);
+    }
+    hero.addEventListener("click", () => {
+      if (!opened) openPond();
     });
   }
 
@@ -1245,8 +1250,8 @@
       btn.addEventListener("click", () => downloadICS(btn.getAttribute("data-calendar")));
     });
 
-    // RSVP Guest Counter Steppers
-    const counts = { mayraGroom: 1, bandoli: 1, mayraBride: 1, haldi: 1, sangeet: 1, wedding: 1 };
+    // RSVP Guest Counter Steppers (all 9 functions in chronological sequence)
+    const counts = { mayraGroom: 1, mayraBride: 1, bandoli: 1, haldi: 1, mayra: 1, sangeet: 1, baraat: 1, varmala: 1, wedding: 1 };
     document.querySelectorAll(".stepper").forEach((stepper) => {
       const fn = stepper.getAttribute("data-fn");
       const countEl = stepper.querySelector(".stepper-count");

@@ -41,7 +41,7 @@
   /* Typography */
   --script: "Great Vibes", cursive;
   --serif: "Cormorant Garamond", Georgia, serif;
-  --deva: "Noto Serif Devanagari", "Tiro Devanagari Hindi", serif;
+  --deva: "Noto Sans Devanagari", "Noto Serif Devanagari", sans-serif;
   --display: "Cinzel", serif;
 
   /* Layout */
@@ -2206,9 +2206,309 @@ html[lang="hi"] .hero-name,
 html[lang="hi"] .formal-name,
 html[lang="hi"] .section-title,
 html[lang="hi"] .footer-couple {
-  font-family: "Rozha One", "Noto Serif Devanagari", serif;
-  font-weight: 400;
-  letter-spacing: 0.01em;
+  font-family: "Noto Serif Devanagari", "Noto Sans Devanagari", serif;
+  font-weight: 700;
+  letter-spacing: 0 !important;
+}
+
+html[lang="hi"] .gate-sub,
+html[lang="hi"] .hero-welcome,
+html[lang="hi"] .hero-city,
+html[lang="hi"] .formal-lead,
+html[lang="hi"] .parent-relation,
+html[lang="hi"] .parent-names,
+html[lang="hi"] .formal-invite-note,
+html[lang="hi"] .event-day,
+html[lang="hi"] .event-time,
+html[lang="hi"] .event-name,
+html[lang="hi"] .event-place,
+html[lang="hi"] .family-kicker,
+html[lang="hi"] .family-names,
+html[lang="hi"] .swagat-item,
+html[lang="hi"] .rsvp-fn-name,
+html[lang="hi"] .rsvp-fn-date {
+  font-family: "Noto Sans Devanagari", "Noto Serif Devanagari", sans-serif !important;
+  letter-spacing: 0 !important;
+  font-weight: 500 !important;
+}
+
+/* Crisp #001 Palace Door Video Intro + Hero Backdrop */
+.palace-hero .hero-palace-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.palace-hero .hero-palace-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.palace-hero .hero-palace-veil {
+  display: none !important;
+}
+.intro-door-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+.pond-hero.is-opening .gate-overlay {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+.pond-hero.is-opening .gate-seal-cover,
+.pond-hero.is-opening .gate-tap-pill {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+.gate-overlay {
+  transition: opacity 0.65s ease, visibility 0.65s ease;
+}
+.gate-overlay.is-hidden,
+.pond-hero.is-opened .gate-overlay {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.gate-overlay .gate-top-text,
+.gate-overlay .gate-tap-hint {
+  position: relative;
+  z-index: 2;
+}
+
+/* Larger, Slightly Bolder Small Text + Clear Lining Numerals (11) */
+.scratch-val,
+.cd-num,
+.hero-date,
+.event-time,
+.rsvp-fn-date {
+  font-family: "Montserrat", "Cinzel", sans-serif !important;
+  font-variant-numeric: tabular-nums lining-nums !important;
+  font-weight: 600 !important;
+}
+.parent-relation,
+.family-kicker,
+.rsvp-fn-date {
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+}
+.parent-names,
+.formal-lead,
+.formal-invite-note,
+.event-place,
+.family-names,
+.swagat-item,
+.location-address,
+.shubh-addr {
+  font-size: 0.96rem !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+.event-day {
+  font-size: 0.76rem !important;
+  font-weight: 600 !important;
+}
+.rsvp-fn-name {
+  font-size: 0.98rem !important;
+  font-weight: 600 !important;
+}
+
+/* ===========================
+   INTRO GATE FIT + SEAL + #001 HERO
+=========================== */
+.palace-hero {
+  min-height: 100dvh !important;
+  height: auto !important;
+  padding-bottom: 54px;
+}
+.intro-door-video {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+.gate-tap-pill {
+  position: fixed !important;
+  left: 50% !important;
+  bottom: clamp(44px, 9vh, 88px) !important;
+  transform: translateX(-50%) !important;
+  z-index: 4 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 10px 24px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 244, 246, 0.94) !important;
+  border: 1px solid rgba(182, 138, 62, 0.55) !important;
+  color: #6b1d30 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em !important;
+  box-shadow: 0 6px 20px rgba(107, 29, 48, 0.14) !important;
+}
+.hero-001-layout {
+  padding-top: clamp(64px, 12vh, 108px);
+  padding-bottom: 64px;
+  max-width: 340px;
+  margin: 0 auto;
+}
+.hero-ganesh-idol {
+  width: clamp(74px, 18vw, 96px);
+  height: auto;
+  margin: 0 auto 10px;
+  display: block;
+}
+.hero-invite-para {
+  font-size: 0.98rem !important;
+  line-height: 1.62 !important;
+  color: #5a1c2b;
+  font-weight: 500 !important;
+  margin: 12px auto 18px;
+  max-width: 315px;
+}
+.hero-couple-block {
+  margin: 6px 0 4px;
+}
+.hero-couple-block .hero-name {
+  font-size: clamp(2rem, 7.6vw, 2.6rem) !important;
+  line-height: 1.25 !important;
+}
+.hero-parents-sub {
+  font-size: 0.94rem !important;
+  line-height: 1.5 !important;
+  color: #4f2620;
+  font-weight: 500 !important;
+  margin: 4px auto 14px;
+}
+.hero-with-line {
+  font-size: 1.12rem !important;
+  font-style: italic;
+  color: #8a5a19;
+  font-weight: 600 !important;
+  margin: 12px auto;
+  padding: 6px 0;
+  max-width: 240px;
+  border-top: 1px solid rgba(182, 138, 62, 0.35);
+  border-bottom: 1px solid rgba(182, 138, 62, 0.35);
+}
+.hero-soft-mist {
+  height: 68px !important;
+  background: linear-gradient(to bottom, rgba(250, 242, 230, 0) 0%, rgba(250, 242, 230, 0.65) 60%, #faf2e6 100%) !important;
+}
+
+/* Eliminate broken matra/letter-spacing gaps in Hindi across the entire site */
+html[lang="hi"] .tracked-caps,
+html[lang="hi"] .location-city,
+html[lang="hi"] .hero-city,
+html[lang="hi"] .parent-relation,
+html[lang="hi"] .event-day,
+html[lang="hi"] .family-kicker,
+html[lang="hi"] .samdhi-kicker,
+html[lang="hi"] .shubh-kicker,
+html[lang="hi"] .scratch-label,
+html[lang="hi"] .rsvp-label,
+html[lang="hi"] .footer-awaiting,
+html[lang="hi"] p,
+html[lang="hi"] span,
+html[lang="hi"] a,
+html[lang="hi"] button {
+  letter-spacing: 0 !important;
+  font-family: "Noto Sans Devanagari", "Noto Serif Devanagari", sans-serif;
+}
+
+/* Global small text readability boost (noticeably larger & clearer across whole site) */
+.hero-welcome {
+  font-size: 1.04rem !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+}
+.hero-invite-para {
+  font-size: 1.08rem !important;
+  line-height: 1.6 !important;
+  font-weight: 500 !important;
+}
+.hero-parents-sub {
+  font-size: 1.04rem !important;
+  line-height: 1.52 !important;
+  font-weight: 500 !important;
+}
+.hero-with-line {
+  font-size: 1.22rem !important;
+  font-weight: 600 !important;
+}
+.hero-date {
+  font-size: 1.38rem !important;
+  font-weight: 600 !important;
+}
+.hero-city {
+  font-size: 1.08rem !important;
+  font-weight: 600 !important;
+}
+.scroll-down-cue {
+  font-size: 1.02rem !important;
+  font-weight: 600 !important;
+}
+.gate-tap-pill {
+  font-size: 0.98rem !important;
+}
+.parent-relation,
+.event-day,
+.family-kicker,
+.location-city,
+.shubh-kicker,
+.samdhi-kicker,
+.scratch-label,
+.cd-label,
+.rsvp-label,
+.footer-awaiting {
+  font-size: 0.96rem !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+}
+.location-venue,
+.shubh-names,
+.footer-host {
+  font-size: 1.35rem !important;
+  font-weight: 600 !important;
+}
+.formal-lead,
+.parent-names,
+.formal-invite-note,
+.scratch-prompt,
+.event-place,
+.countdown-sub,
+.gallery-hint,
+.family-names,
+.swagat-item,
+.samdhi-text,
+.section-subtitle,
+.location-address,
+.rsvp-fn-date,
+.rsvp-helper,
+.footer-addr,
+.shubh-phone,
+.date-time-line,
+.date-sub-line {
+  font-size: 1.08rem !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+.rsvp-fn-name {
+  font-size: 1.12rem !important;
+  font-weight: 600 !important;
+}
+.event-map-btn,
+.gold-link-btn {
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
 }
 
 html[lang="hi"] .gate-sub {
@@ -2218,6 +2518,6 @@ html[lang="hi"] .gate-sub {
 }
 
 .rsvp-contact-picker { border:0; margin:0 0 18px; padding:0; display:grid; gap:8px; }
-.rsvp-contact-picker legend { margin-bottom:8px; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--wine,#6b1d30); }
-.rsvp-contact-picker label { display:flex; align-items:center; gap:10px; padding:10px 12px; border:1px solid rgba(171,133,79,.35); border-radius:12px; background:rgba(255,255,255,.55); font-size:.92rem; font-weight:400; cursor:pointer; }
+.rsvp-contact-picker legend { margin-bottom:8px; font-size:.94rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--wine,#6b1d30); }
+.rsvp-contact-picker label { display:flex; align-items:center; gap:10px; padding:10px 12px; border:1px solid rgba(171,133,79,.35); border-radius:12px; background:rgba(255,255,255,.55); font-size:1.04rem; font-weight:500; cursor:pointer; }
 .rsvp-contact-picker input { accent-color:#8a662d; }
