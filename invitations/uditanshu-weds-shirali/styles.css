@@ -2338,14 +2338,18 @@ html[lang="hi"] .rsvp-fn-date {
    INTRO GATE FIT + SEAL + #001 HERO
 =========================== */
 .palace-hero {
-  height: 100svh !important;
-  height: 100dvh !important;
-  min-height: 600px !important;
-  max-height: 920px !important;
+  min-height: 100svh !important;
+  min-height: 100dvh !important;
+  height: auto !important;
+  max-height: none !important;
   padding-bottom: 0 !important;
 }
 .pond-hero .hero-reveal {
-  padding: clamp(54px, 9.5vh, 86px) 18px clamp(14px, 2.4vh, 24px) !important;
+  position: relative !important;
+  inset: auto !important;
+  min-height: 100svh;
+  min-height: 100dvh;
+  padding: clamp(92px, 13.5vh, 118px) 22px clamp(84px, 12vh, 110px) !important;
 }
 .intro-door-video {
   position: fixed !important;
@@ -2375,51 +2379,54 @@ html[lang="hi"] .rsvp-fn-date {
 }
 .hero-001-layout {
   padding-top: 0 !important;
-  padding-bottom: 6px !important;
+  padding-bottom: 12px !important;
   max-width: 340px;
   margin: 0 auto;
 }
 .hero-ganesh-idol {
-  width: clamp(62px, 15vw, 80px);
+  width: 78px;
   height: auto;
-  margin: 0 auto 8px;
+  margin: 0 auto 12px;
   display: block;
 }
 .hero-invite-para {
-  font-size: 0.98rem !important;
-  line-height: 1.48 !important;
+  font-size: 1rem !important;
+  line-height: 1.62 !important;
   color: #5a1c2b;
   font-weight: 500 !important;
-  margin: 8px auto 12px !important;
+  margin: 18px auto 22px !important;
   max-width: 325px;
 }
 .hero-couple-block {
-  margin: 2px 0 !important;
+  margin: 4px 0 !important;
 }
 .hero-couple-block .hero-name {
-  font-size: clamp(1.75rem, 6.6vw, 2.3rem) !important;
-  line-height: 1.18 !important;
+  font-size: clamp(1.85rem, 6.8vw, 2.4rem) !important;
+  line-height: 1.22 !important;
 }
 .hero-parents-sub {
-  font-size: 0.94rem !important;
-  line-height: 1.42 !important;
+  font-size: 0.96rem !important;
+  line-height: 1.55 !important;
   color: #4f2620;
   font-weight: 500 !important;
-  margin: 3px auto 10px !important;
+  margin: 8px auto 18px !important;
 }
 .hero-with-line {
-  font-size: 1.08rem !important;
+  font-size: 1.12rem !important;
   font-style: italic;
   color: #8a5a19;
   font-weight: 600 !important;
-  margin: 8px auto !important;
-  padding: 4px 0 !important;
+  margin: 18px auto !important;
+  padding: 6px 0 !important;
   max-width: 220px;
   border-top: 1px solid rgba(182, 138, 62, 0.35);
   border-bottom: 1px solid rgba(182, 138, 62, 0.35);
 }
 .hero-date-block {
-  margin-top: 10px !important;
+  margin-top: 20px !important;
+}
+.scroll-down-cue {
+  margin-top: 26px !important;
 }
 .hero-soft-mist {
   height: 68px !important;
