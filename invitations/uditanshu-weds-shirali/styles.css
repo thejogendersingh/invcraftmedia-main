@@ -2556,12 +2556,19 @@ html[lang="hi"] button {
 .rsvp-fn-date,
 .rsvp-helper,
 .footer-addr,
-.shubh-phone,
 .date-time-line,
 .date-sub-line {
   font-size: 1.08rem !important;
   font-weight: 500 !important;
   line-height: 1.55 !important;
+}
+.shubh-phone {
+  display: inline-block;
+  white-space: nowrap !important;
+  font-size: clamp(0.84rem, 3.6vw, 0.96rem) !important;
+  font-weight: 500 !important;
+  line-height: 1.7 !important;
+  max-width: 100%;
 }
 .rsvp-fn-name {
   font-size: 1.12rem !important;

@@ -1,7 +1,7 @@
 window.inviteutsavSiyaramData = {
   "bride": { "name": "Dr. Sandesh", "shortName": "Dr. Sandesh", "father": "Sahji Family", "mother": "Raipur" },
   "groom": { "name": "Dr. Priya", "shortName": "Dr. Priya", "father": "Shri Shyamlal Agrawal", "mother": "Agrawal Family" },
-  "wedding": { "dateISO": "2027-01-18T20:00:00+05:30", "hasDate": true, "dateDisplay": "18 January 2027", "dateNum": "18", "month": "JAN", "year": "2027", "city": "S.N. Palace, Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015", "musicSrc": "./assets/intro-bgm.mp3?v=3" },
+  "wedding": { "dateISO": "2027-01-18T20:00:00+05:30", "hasDate": true, "dateDisplay": "18 January 2027", "dateNum": "18", "month": "JAN", "year": "2027", "city": "S.N. Palace, Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015", "musicSrc": "./assets/intro-bgm.mp3?v=3" },
   "events": [],
   "venues": [],
   "journey": [],
@@ -1045,16 +1045,16 @@ window.inviteutsavSiyaramData = {
       hero_groom: "Dr. Priya",
       hero_weds: "&",
       hero_bride: "Dr. Sandesh",
-      vandana: "॥ Om Shri Ganeshay Namah ॥<br>Vakratunda Mahakaya Suryakoti Samaprabha |<br>Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada ॥",
-      blessing_line: "By the divine grace of the Almighty and eternal blessings of our ancestors and elders",
-      grandma: "Shyamlal Agrawal & Manish Agrawal",
-      intro_relation: "cordially solicit your gracious presence at the auspicious wedding of",
+      vandana: "॥ Om Shri Ganeshay Namah ॥<br>Vakratunda Mahakaya Suryakoti Samaprabha |<br>Nirvighnam Kuru Me Deva Sarvakaryeshu Sarvada ॥<br><span style=\"color:#a03c1b;font-weight:700;\">Kuldevi Maa Banbhauri Mata</span>",
+      blessing_line: "Sneh Swajan,",
+      grandma: "With the divine grace of Jagat Janani Maa Mahamaya, Baba Shyam & blessings of our ancestors, our beloved...",
+      intro_relation: "",
       groom_name: "Dr. Priya",
-      groom_parents: "(With the blessings of the Agrawal Family)",
+      groom_parents: "Granddaughter: Late Smt. Laxmi Devi &amp; Late Shri Narsi Ram<br>Daughter: Smt. Kamlesh Agrawal &amp; Shyamlal Agrawal",
       connector: "with",
       bride_name: "Dr. Sandesh",
-      bride_parents: "(With the blessings of the Sahji Family, Raipur)",
-      invite_msg: "at S.N. Palace, Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015 on 17th & 18th January 2027. Kindly join us with your family to bless the couple.",
+      bride_parents: "Grandson: Smt. Chandramati &amp; Shri Dayakishan<br>Son: Smt. Sharda Devi &amp; Late Subhash Chandra",
+      invite_msg: "cordially invite you with your family to bless the couple on the auspicious occasion of their wedding at S.N. Palace, Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015 on 17th &amp; 18th January 2027.",
       date_eyebrow: "Auspicious Wedding",
       lbl_day: "DAY",
       lbl_month: "MONTH",
@@ -1072,26 +1072,26 @@ window.inviteutsavSiyaramData = {
       ev1_p2_title: "Tilak Samaroh",
       ev1_p2_time: "05:00 PM",
       ev1_place: "S.N. Palace",
-      ev1_addr: "Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015",
+      ev1_addr: "Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015",
       ev2_date: "Sun • 17 Jan 2027",
       ev2_title: "Sangeet Sandhya",
       ev2_time: "7:00 PM Onwards",
       ev2_place: "S.N. Palace",
-      ev2_addr: "Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015",
+      ev2_addr: "Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015",
       ev3_date: "Mon • 18 Jan 2027",
       ev3_p1_title: "Chak Bhat & Maira",
       ev3_p1_time: "10 AM Onwards",
       ev3_p2_title: "Gaur Pooja",
       ev3_p2_time: "11 AM Onwards",
       ev3_place: "S.N. Palace",
-      ev3_addr: "Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015",
+      ev3_addr: "Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015",
       ev4_date: "Mon • 18 Jan 2027",
       ev4_p1_title: "Sneh Sandhya & Vyanjano Ki Bagiya",
       ev4_p1_time: "8 PM Onwards",
       ev4_p2_title: "Panigrahan",
-      ev4_p2_time: "Shubh Lagan",
+      ev4_p2_time: "Ratri Shubh Lagan Mein",
       ev4_place: "S.N. Palace",
-      ev4_addr: "Serikhedi, Near Lalit Metal, Raipur (C.G.) 492015",
+      ev4_addr: "Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015",
       family_heading: "The Agrawal Family Cordially Welcomes You",
       family_subtext: "Your gracious presence will bring immense joy and honour to our celebrations. Please join us with your family to bless Dr. Priya & Dr. Sandesh.",
       fam_g1_tag: "Darshanabhilashi",
@@ -1099,7 +1099,7 @@ window.inviteutsavSiyaramData = {
       fam_g1_people: "Smt. Kajal & Sumit Goyal (Didi & Jijaji)<br>Smt. Rupali & Manish Agrawal (Bhabhi & Bhai)",
       fam_g2_tag: "Swagatotsuk",
       fam_g2_role: "Cordial Welcome By",
-      fam_g2_people: "Kapoor Chand Agrawal · Suresh Kumar Agrawal<br>Smt. Sangeeta Manoj Agrawal · Smt. Rinki Ashok Agrawal<br>Smt. Kamlesh Mukesh Agrawal",
+      fam_g2_people: "Shri Kapoor Chand Agrawal<br>Shri Suresh Agrawal<br>Shri Manoj Agrawal<br>Shri Ashok Agrawal<br>Shri Mukesh Agrawal",
       fam_g3_tag: "Meethi Manuhar",
       fam_g3_role: "Aksh & Mitansh",
       fam_g3_people: "<em>Vineet: Shyamlal Agrawal & Manish Agrawal</em>",
@@ -1108,21 +1108,11 @@ window.inviteutsavSiyaramData = {
       kids_note: "“Please join us with your family to bless our dearest ones!”",
       fam_g4_tag: "Pratishthan & Family",
       fam_g4_role: "Ambikapur & Delhi",
-      fam_g4_people: "Shyamlal Manish Kumar, SBI Colony, Navapara, Ambikapur (9425586076)<br>Priya Chemicals, 22 Industrial Area, Ambikapur<br>Priya Electronics, Palace Road, Ambikapur<br>Sawariya Sales, Kajwala, Delhi · Anil Kirana Store, Ambikapur",
+      fam_g4_people: "<div class=\"biz-list\"><div class=\"biz-entry\"><strong>Shyamlal Manish Kumar</strong><span>SBI Colony, Navapara, Ambikapur (9425586076)</span></div><div class=\"biz-entry\"><strong>Priya Chemicals</strong><span>22 Industrial Area, Ambikapur</span></div><div class=\"biz-entry\"><strong>Priya Electronics</strong><span>Palace Road, Ambikapur</span></div><div class=\"biz-entry\"><strong>Sawariya Sales</strong><span>Kajwala, Delhi</span></div><div class=\"biz-entry\"><strong>Anil Kirana Store</strong><span>Ambikapur</span></div></div>",
       fam_g5_tag: "Hamare Sahji",
       fam_g5_role: "Raipur",
-      fam_g5_people: "M/s Sai Udyog, Plot No. 500B, Singhania Chowk, Urla, Raipur<br>M/s H9 Infra and Service (Marketing & Digital Advertisement), Mahavir Gaushala, Modhapara, Raipur<br>M/s Haripriya Associates (Govt. Supplier), Modhapara, Raipur<br><strong>Residence:</strong> Dolphin Trande, Flat No. 102 & 103, Near Sai Mandir, Devendra Nagar, Raipur",
-      rsvp_wishes_heading: "Send Your Warm Wishes",
-      rsvp_eyebrow: "RSVP",
-      rsvp_title: "Will You Grace the Occasion?",
-      rsvp_sub: "Kindly confirm your presence by sending your warm wishes to the family.",
-      rsvp_lbl_name: "Your Name / Family Name",
-      rsvp_lbl_attend: "Attendance Status",
-      rsvp_lbl_guests: "Number of Guests",
-      rsvp_lbl_msg: "Warm Wishes (Optional)",
-      rsvp_opt_yes: "Joyfully Attending",
-      rsvp_opt_wishes: "Sending Warm Wishes",
-      rsvp_btn_text: "Confirm via WhatsApp (+91 94255 86076)",
+      fam_g5_people: "<div class=\"sahji-box\"><span class=\"sahji-badge\">BUSINESS</span><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. Sai Udyog</span><span class=\"sahji-item-detail\">Plot NO. 500B, Singhania Chowk Urla Main Road<br>Mob.: 62676 26275</span></div><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. H9 Infra And Services</span><span class=\"sahji-item-detail\">Marketing and digital advertisement<br>Mahavir Gousala, Moudhapara, Raipur (C.G.)<br>Mob.: 90988 08080</span></div><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. Haripriye Associates</span><span class=\"sahji-item-detail\">(Govt. Supplier)<br>Mahavir Gousala, Moudhapara, Raipur (C.G.)<br>Mob.: 98279 99599</span></div><span class=\"sahji-res-head\">RESIDENCE</span><span class=\"sahji-res-detail\">Dolphin Trande, Flat No. 102-103, Near Sai Mandir,<br>Devendra Nagar, Raipur (C.G.)<br>Ph. No. 98277 11181</span></div>",
+      venue_map_btn: "Open Venue in Google Maps",
       cd_heading: "Wedding Countdown",
       cd_text: "Panigrahan • Monday, 18th January 2027 • S.N. Palace, Raipur",
       cd_days: "DAYS",
@@ -1140,16 +1130,16 @@ window.inviteutsavSiyaramData = {
       hero_groom: "डॉ. प्रिया",
       hero_weds: "संग",
       hero_bride: "डॉ. संदेश",
-      vandana: "॥ ॐ श्री गणेशाय नमः ॥<br>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
-      blessing_line: "परमपिता परमात्मा की असीम अनुकम्पा एवं बड़ों के शुभाशीर्वाद से",
-      grandma: "श्यामलाल अग्रवाल एवं मनीष अग्रवाल",
-      intro_relation: "के शुभ विवाहोत्सव में आपको सपरिवार सादर आमंत्रित करते हैं",
+      vandana: "॥ ॐ श्री गणेशाय नमः ॥<br>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥<br><span style=\"color:#a03c1b;font-weight:700;\">कुलदेवी माँ बनभौरी माता</span>",
+      blessing_line: "स्नेह स्वजन,",
+      grandma: "जगत जननी माँ महामाया, बाबा श्याम की असीम अनुकम्पा एवं पूर्वजों के आशीर्वाद से हमारी लाडली...",
+      intro_relation: "",
       groom_name: "डॉ. प्रिया",
-      groom_parents: "(अग्रवाल परिवार के शुभाशीर्वाद सहित)",
+      groom_parents: "सुपौत्री - स्व. श्रीमती लक्ष्मी देवी - स्व. श्री नरसी राम<br>सुपुत्री - श्रीमती कमलेश अग्रवाल - श्यामलाल अग्रवाल",
       connector: "संग",
       bride_name: "डॉ. संदेश",
-      bride_parents: "(सहजी परिवार, रायपुर के शुभाशीर्वाद सहित)",
-      invite_msg: "पावन विवाह समारोह S.N. Palace, सेरीखेड़ी, ललित मेटल के सामने, रायपुर (छ.ग.) 492015 में दिनांक 17 व 18 जनवरी 2027 को संपन्न होगा। कृपया सपरिवार पधारकर नवयुगल को आशीर्वाद दें।",
+      bride_parents: "सुपौत्र - श्रीमती चन्द्रामति - श्री दयाकिशन<br>सुपुत्र - श्रीमती शारदा देवी - स्व. सुभाष चन्द्रा",
+      invite_msg: "के मंगल परिणयोत्सव की मधुर बेला पर आपको सादर आमंत्रित करते हैं, आप सपरिवार पधारकर वर-वधू को आशीर्वाद प्रदान कर हमें अनुगृहीत करें।<br><br><strong>स्थान:</strong> S.N. Palace, सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015 · दिनांक 17 व 18 जनवरी 2027",
       date_eyebrow: "शुभ विवाहोत्सव",
       lbl_day: "दिन",
       lbl_month: "माह",
@@ -1167,26 +1157,26 @@ window.inviteutsavSiyaramData = {
       ev1_p2_title: "तिलक समारोह",
       ev1_p2_time: "शाम 5:00",
       ev1_place: "S.N. Palace",
-      ev1_addr: "सेरीखेड़ी, ललित मेटल के सामने, रायपुर (छ.ग.) 492015",
+      ev1_addr: "सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015",
       ev2_date: "रवि • 17 जन 2027",
       ev2_title: "संगीत संध्या",
       ev2_time: "शाम 7:00 से",
       ev2_place: "S.N. Palace",
-      ev2_addr: "सेरीखेड़ी, ललित मेटल के सामने, रायपुर (छ.ग.) 492015",
+      ev2_addr: "सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015",
       ev3_date: "सोम • 18 जन 2027",
       ev3_p1_title: "चाक भात व मायरा",
       ev3_p1_time: "प्रातः 10:00 से",
       ev3_p2_title: "गौर पूजा",
       ev3_p2_time: "प्रातः 11:00 से",
       ev3_place: "S.N. Palace",
-      ev3_addr: "सेरीखेड़ी, ललित मेटल के सामने, रायपुर (छ.ग.) 492015",
+      ev3_addr: "सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015",
       ev4_date: "सोम • 18 जन 2027",
       ev4_p1_title: "स्नेह संध्या व व्यंजनों की बगिया",
       ev4_p1_time: "रात्रि 8:00 से",
       ev4_p2_title: "पाणिग्रहण",
-      ev4_p2_time: "शुभ लगन में",
+      ev4_p2_time: "रात्रि शुभ लगन में",
       ev4_place: "S.N. Palace",
-      ev4_addr: "सेरीखेड़ी, ललित मेटल के सामने, रायपुर (छ.ग.) 492015",
+      ev4_addr: "सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015",
       family_heading: "अग्रवाल परिवार की ओर से आपका हार्दिक स्वागत है",
       family_subtext: "आपकी उपस्थिति हमारे लिए सम्मान और हर्ष का विषय होगी। सपरिवार पधारें और डॉ. प्रिया एवं डॉ. संदेश को अपना स्नेह व आशीर्वाद दें।",
       fam_g1_tag: "दर्शनाभिलाषी",
@@ -1194,7 +1184,7 @@ window.inviteutsavSiyaramData = {
       fam_g1_people: "श्रीमती काजल एवं सुमित गोयल (दीदी व जीजाजी)<br>श्रीमती रूपाली एवं मनीष अग्रवाल (भाभी व भाई)",
       fam_g2_tag: "स्वागतोत्सुक",
       fam_g2_role: "हार्दिक स्वागतकर्ता",
-      fam_g2_people: "कपूरचन्द अग्रवाल · सुरेश कुमार अग्रवाल<br>श्रीमती संगीता मनोज अग्रवाल · श्रीमती रिंकी अशोक अग्रवाल<br>श्रीमती कमलेश मुकेश अग्रवाल",
+      fam_g2_people: "श्री कपूरचन्द अग्रवाल<br>श्री सुरेश अग्रवाल<br>श्री मनोज अग्रवाल<br>श्री अशोक अग्रवाल<br>श्री मुकेश अग्रवाल",
       fam_g3_tag: "मीठी मनुहार",
       fam_g3_role: "अक्ष एवं मितांश",
       fam_g3_people: "<em>विनीत: श्यामलाल अग्रवाल एवं मनीष अग्रवाल</em>",
@@ -1202,22 +1192,12 @@ window.inviteutsavSiyaramData = {
       kids_names: "अक्ष एवं मितांश",
       kids_note: "“हमारे परिवार के इस पावन उत्सव में सपरिवार पधारने का स्नेहभरा आमंत्रण!”",
       fam_g4_tag: "प्रतिष्ठान एवं परिवार",
-      fam_g4_role: "अंबिकापुर एवं दिल्ली",
-      fam_g4_people: "श्यामलाल मनीष कुमार, एसबीआई कॉलोनी, नवापारा, अंबिकापुर (9425586076)<br>प्रिया केमिकल्स, 22 इंडस्ट्रियल एरिया, अंबिकापुर<br>प्रिया इलेक्ट्रॉनिक्स, पैलेस रोड, अंबिकापुर<br>सांवरिया सेल्स, कजवाला, दिल्ली · अनिल किराना स्टोर, अंबिकापुर",
+      fam_g4_role: "अम्बिकापुर एवं दिल्ली",
+      fam_g4_people: "<div class=\"biz-list\"><div class=\"biz-entry\"><strong>श्यामलाल मनीष कुमार</strong><span>एसबीआई कॉलोनी, नवापारा, अम्बिकापुर (9425586076)</span></div><div class=\"biz-entry\"><strong>प्रिया केमिकल्स</strong><span>22 इंडस्ट्रियल एरिया, अम्बिकापुर</span></div><div class=\"biz-entry\"><strong>प्रिया इलेक्ट्रॉनिक्स</strong><span>पैलेस रोड, अम्बिकापुर</span></div><div class=\"biz-entry\"><strong>सांवरिया सेल्स</strong><span>कजवाला, दिल्ली</span></div><div class=\"biz-entry\"><strong>अनिल किराना स्टोर</strong><span>अम्बिकापुर</span></div></div>",
       fam_g5_tag: "हमारे सहजी",
       fam_g5_role: "रायपुर",
-      fam_g5_people: "मे. साईं उद्योग, प्लॉट नं. 500B, सिंघानिया चौक, उरला, रायपुर<br>मे. H9 इन्फ्रा एंड सर्विस (मार्केटिंग एवं डिजिटल एडवरटाइजमेंट), महावीर गौशाला, मौदहापारा, रायपुर<br>मे. हरिप्रिया एसोसिएट्स (गवर्नमेंट सप्लायर), मौदहापारा, रायपुर<br><strong>निवास:</strong> डॉल्फिन ट्रैंड, फ्लैट नं. 102 एवं 103, साईं मंदिर के पास, देवेंद्र नगर, रायपुर",
-      rsvp_wishes_heading: "अपनी शुभकामनाएं भेजें",
-      rsvp_eyebrow: "आर.एस.वी.पी.",
-      rsvp_title: "समारोह में आपकी उपस्थिति",
-      rsvp_sub: "कृपया अपनी उपस्थिति की पुष्टि कर परिवार को शुभकामनाएं प्रेषित करें।",
-      rsvp_lbl_name: "आपका नाम / परिवार का नाम",
-      rsvp_lbl_attend: "उपस्थिति स्थिति",
-      rsvp_lbl_guests: "सदस्यों की संख्या",
-      rsvp_lbl_msg: "शुभकामना संदेश (वैकल्पिक)",
-      rsvp_opt_yes: "हाँ, अवश्य पधारेंगे",
-      rsvp_opt_wishes: "हार्दिक शुभकामनाएं",
-      rsvp_btn_text: "व्हाट्सएप पर पुष्टि करें (+91 94255 86076)",
+      fam_g5_people: "<div class=\"sahji-box\"><span class=\"sahji-badge\">BUSINESS</span><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. Sai Udyog</span><span class=\"sahji-item-detail\">Plot NO. 500B, Singhania Chowk Urla Main Road<br>Mob.: 62676 26275</span></div><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. H9 Infra And Services</span><span class=\"sahji-item-detail\">Marketing and digital advertisement<br>Mahavir Gousala, Moudhapara, Raipur (C.G.)<br>Mob.: 90988 08080</span></div><div class=\"sahji-item\"><span class=\"sahji-item-title\">M/s. Haripriye Associates</span><span class=\"sahji-item-detail\">(Govt. Supplier)<br>Mahavir Gousala, Moudhapara, Raipur (C.G.)<br>Mob.: 98279 99599</span></div><span class=\"sahji-res-head\">RESIDENCE</span><span class=\"sahji-res-detail\">Dolphin Trande, Flat No. 102-103, Near Sai Mandir,<br>Devendra Nagar, Raipur (C.G.)<br>Ph. No. 98277 11181</span></div>",
+      venue_map_btn: "विवाह स्थल गूगल मैप पर देखें",
       cd_heading: "शुभारंभ तक",
       cd_text: "पाणिग्रहण • सोमवार, 18 जनवरी 2027 • S.N. Palace, रायपुर",
       cd_days: "दिन",
@@ -1299,48 +1279,4 @@ window.inviteutsavSiyaramData = {
     });
   }
 
-  // RSVP Form Submission -> Redirect to WhatsApp on +91 94255 86076
-  var rsvpBtn = document.getElementById('rsvpSubmitBtn');
-  if (rsvpBtn) {
-    rsvpBtn.addEventListener('click', function(e) {
-      e.preventDefault();
-      var nameEl = document.getElementById('rsvpName');
-      var name = nameEl ? nameEl.value.trim() : '';
-      if (!name) {
-        if (nameEl) {
-          nameEl.focus();
-          nameEl.style.borderColor = '#c93a12';
-        }
-        alert(currentLang === 'hi' ? 'कृपया अपना नाम दर्ज करें।' : 'Please enter your name.');
-        return;
-      }
-      var attendEl = document.getElementById('rsvpAttendance');
-      var attendance = attendEl ? attendEl.value : 'Joyfully Attending';
-      var guestsEl = document.getElementById('rsvpGuests');
-      var guests = guestsEl ? guestsEl.value : '2 Guests';
-      var msgEl = document.getElementById('rsvpMsg');
-      var msg = msgEl ? msgEl.value.trim() : '';
-
-      var text = '';
-      if (currentLang === 'hi') {
-        text = 'नमस्ते! 🙏\n\n*विवाह निमंत्रण RSVP — डॉ. प्रिया एवं डॉ. संदेश*\n\n' +
-          '• *अतिथि का नाम:* ' + name + '\n' +
-          '• *उपस्थिति:* ' + attendance + '\n' +
-          '• *सदस्यों की संख्या:* ' + guests + '\n' +
-          (msg ? ('• *शुभकामना संदेश:* ' + msg + '\n') : '') +
-          '\nहार्दिक बधाई एवं मंगलकामनाएं! ✨';
-      } else {
-        text = 'Namaste! 🙏\n\n*Wedding RSVP — Dr. Priya & Dr. Sandesh*\n\n' +
-          '• *Guest Name:* ' + name + '\n' +
-          '• *Attendance:* ' + attendance + '\n' +
-          '• *Number of Guests:* ' + guests + '\n' +
-          (msg ? ('• *Wishes:* ' + msg + '\n') : '') +
-          '\nHeartiest congratulations to the newly wedded couple & family! ✨';
-      }
-
-      var phone = '919425586076';
-      var waUrl = 'https://api.whatsapp.com/send?phone=' + phone + '&text=' + encodeURIComponent(text);
-      window.open(waUrl, '_blank');
-    });
-  }
 })();
