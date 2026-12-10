@@ -214,11 +214,12 @@
 }
 .ia-fam-heading {
   font-family: "Tempting", Georgia, cursive;
-  font-size: clamp(28px, 7.6cqw, 36px);
+  font-size: clamp(23px, 6.7cqw, 31px);
   font-weight: 400;
   color: #780f32;
   margin: 0 0 6px;
-  line-height: 1.08;
+  line-height: 1.12;
+  white-space: nowrap;
 }
 .ia-fam-sub {
   font-family: Georgia, "Times New Roman", serif;
