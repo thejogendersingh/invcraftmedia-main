@@ -1,0 +1,44 @@
+.welcome-lunch{--section-blend:clamp(28px,8vw,40px);background:white;position:relative;z-index:1;width:100%;aspect-ratio:9/16;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:calc(-1 * var(--section-blend));-webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.15) calc(var(--section-blend)*.2),rgba(0,0,0,.65) calc(var(--section-blend)*.65),#000 var(--section-blend));mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.15) calc(var(--section-blend)*.2),rgba(0,0,0,.65) calc(var(--section-blend)*.65),#000 var(--section-blend))}
+.welcome-lunch[hidden]{display:none!important}
+.lunch-art{position:absolute;inset:0;pointer-events:none}
+.lunch-layer{position:absolute;pointer-events:none}
+.lunch-layer img{display:block;width:100%;height:100%;image-rendering:auto}
+.lunch-reveal,.lunch-motion{width:100%;height:100%;transform-origin:50% 100%}
+.lunch-layer:not([data-enter="fixed"]) .lunch-reveal{opacity:0}
+.lunch-layer[data-enter="fixed"] .lunch-reveal{opacity:1;transform:none;animation:none}
+.lunch-layer[data-enter="grow"] .lunch-reveal{transform:scale(0)}
+.lunch-layer[data-enter="drop"] .lunch-reveal{transform:translateY(-110%);transform-origin:50% 0}
+.lunch-layer[data-enter="slide-right"] .lunch-reveal{transform:translateX(120%)}
+.lunch-layer.arrived[data-enter="grow"] .lunch-reveal{animation:lunchGrow 1.5s cubic-bezier(.2,.7,.25,1) var(--lunch-delay,0s) both}
+.lunch-layer.arrived[data-enter="drop"] .lunch-reveal{animation:lunchDrop 1.4s cubic-bezier(.19,.7,.3,1) var(--lunch-delay,0s) both}
+.lunch-layer.arrived[data-enter="slide-right"] .lunch-reveal{animation:lunchSlide 1.6s cubic-bezier(.2,.7,.25,1) var(--lunch-delay,0s) both}
+.lunch-layer.arrived[data-enter="fade"] .lunch-reveal{animation:lunchFade 1.2s ease var(--lunch-delay,0s) both}
+.lunch-tree{--lunch-angle:.5deg}.lunch-basket{--lunch-angle:.5deg}.lunch-drape{--lunch-angle:.2deg}.lunch-lamp{--lunch-angle:1.8deg}.lunch-garland{--lunch-angle:1.5deg}
+.lunch-drape .lunch-motion,.lunch-lamp .lunch-motion,.lunch-garland .lunch-motion{transform-origin:50% 0}
+.lunch-garland .lunch-reveal{transform-origin:50% 0}
+.lunch-tree.arrived .lunch-motion,.lunch-basket.arrived .lunch-motion,.lunch-drape.arrived .lunch-motion,.lunch-lamp.arrived .lunch-motion,.lunch-garland.arrived .lunch-motion{animation:lunchSway var(--lunch-duration,6s) ease-in-out calc(var(--lunch-delay,0s) + 1.5s) infinite alternate}
+.lunch-clouds .lunch-motion{animation:lunchClouds 28s ease-in-out infinite alternate;transform-origin:50% 50%}
+.welcome-lunch:not(.in-view) .lunch-motion{animation-play-state:paused}
+.lunch-text .lunch-motion,.lunch-layer[data-enter="fixed"]:not(.lunch-clouds) .lunch-motion{transform:none!important;animation:none!important}
+.lunch-butterflies{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity 1s;background:transparent}
+.welcome-lunch.in-view .lunch-butterflies.loaded{opacity:1}
+@keyframes lunchGrow{0%{opacity:0;transform:scale(0)}25%{opacity:1}100%{opacity:1;transform:scale(1)}}
+@keyframes lunchDrop{0%{opacity:0;transform:translateY(-110%)}20%{opacity:1}100%{opacity:1;transform:translateY(0)}}
+@keyframes lunchSlide{0%{opacity:0;transform:translateX(120%)}20%{opacity:1}100%{opacity:1;transform:translateX(0)}}
+@keyframes lunchFade{from{opacity:0}to{opacity:1}}
+@keyframes lunchSway{from{transform:rotate(calc(var(--lunch-angle,.5deg)*-1))}to{transform:rotate(var(--lunch-angle,.5deg))}}
+@keyframes lunchClouds{from{transform:translateX(-.6%)}to{transform:translateX(.6%)}}
+.reduce-motion .lunch-layer.arrived .lunch-reveal{opacity:1;transform:none;animation:none!important}
+.reduce-motion .lunch-motion{animation:none!important;transform:none!important}
+.welcome-lunch[data-error="true"] .lunch-readable{position:relative;padding:3rem 1rem;text-align:center;color:#5d176a}
+
+
+/* Floors, garden and seating never participate in entry or idle transforms. */
+.lunch-layer[data-enter="fixed"]:not(.lunch-clouds),.lunch-layer[data-enter="fixed"]:not(.lunch-clouds) *{animation:none!important;transform:none!important;transition:none!important}
+.lunch-butterflies{overflow:hidden}.lunch-butterflies img{position:absolute;top:0;left:0;width:100%;height:48%;object-fit:fill;animation:lunchButterflyFlight 90s ease-in-out infinite}
+@keyframes lunchButterflyFlight{0%,100%{transform:translateY(0)}50%{transform:translateY(108.3%)}}
+.welcome-lunch:not(.in-view) .lunch-butterflies img{animation-play-state:paused}
+.reduce-motion .lunch-butterflies img{animation:none;filter:sepia(1) saturate(3)}
+
+/* Promote only moving artwork while Lunch is visible, not its fixed ground. */
+.welcome-lunch.in-view .lunch-tree .lunch-motion,.welcome-lunch.in-view .lunch-lamp .lunch-motion,.welcome-lunch.in-view .lunch-drape .lunch-motion,.welcome-lunch.in-view .lunch-garland .lunch-motion,.welcome-lunch.in-view .lunch-basket .lunch-motion{will-change:transform}

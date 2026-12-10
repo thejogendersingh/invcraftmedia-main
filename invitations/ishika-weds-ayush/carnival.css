@@ -1,0 +1,31 @@
+.carnival{--section-blend:clamp(28px,8vw,40px);background:#fff0f5;position:relative;z-index:2;width:100%;aspect-ratio:9/16;overflow:hidden;isolation:isolate;container-type:inline-size;margin-top:calc(-1 * var(--section-blend));-webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.15) calc(var(--section-blend)*.2),rgba(0,0,0,.65) calc(var(--section-blend)*.65),#000 var(--section-blend));mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.15) calc(var(--section-blend)*.2),rgba(0,0,0,.65) calc(var(--section-blend)*.65),#000 var(--section-blend))}
+.carnival[hidden]{display:none!important}.carnival-art{position:absolute;inset:0}.carnival-layer{position:absolute;pointer-events:none}.carnival-enter,.carnival-motion{width:100%;height:100%;transform-origin:50% 100%}.carnival-layer img,.carnival-layer video{width:100%;height:100%;display:block;object-fit:contain}
+.carnival-layer[data-enter='fixed'] .carnival-enter,.carnival-layer[data-enter='fixed'] .carnival-motion{opacity:1;transform:none;animation:none}
+.carnival-layer:not([data-enter='fixed']) .carnival-enter{opacity:0}.carnival-layer[data-enter='grow'] .carnival-enter{transform:scale(0)}.carnival-layer[data-enter='drop'] .carnival-enter{transform:translateY(-115%)}
+.carnival-layer.arrived[data-enter='grow'] .carnival-enter{animation:carnivalGrow 1.4s cubic-bezier(.2,.7,.25,1) var(--delay) both}.carnival-layer.arrived[data-enter='drop'] .carnival-enter{animation:carnivalDrop 1.4s ease-out var(--delay) both}.carnival-layer.arrived[data-enter='fade'] .carnival-enter{animation:carnivalFade 1.2s ease var(--delay) both}
+.carnival-tree{--angle:.45deg}.carnival-flower{--angle:1deg}.carnival-tree.arrived .carnival-motion,.carnival-flower.arrived .carnival-motion{animation:carnivalSway var(--sway-time) ease-in-out calc(var(--delay) + 1.4s) infinite alternate}
+.carnival-hanger .carnival-motion{transform-origin:50% 0;filter:url(#carnival-wave)}.carnival-hanger.arrived .carnival-motion{animation:carnivalCloth 7s ease-in-out calc(var(--delay) + 1.4s) infinite alternate}
+.carnival-heart.arrived .carnival-motion{animation:carnivalHeart 2.8s steps(1,end) 1.3s infinite}
+.carnival-clouds{position:absolute;inset:7% -20% 57%;z-index:2;pointer-events:none;opacity:.2;background:radial-gradient(ellipse at 25% 35%,white 0,transparent 48%),radial-gradient(ellipse at 80% 70%,white 0,transparent 42%);filter:blur(9px);animation:carnivalClouds 35s ease-in-out infinite alternate}
+.carnival:not(.in-view) .carnival-motion,.carnival:not(.in-view) .carnival-clouds{animation-play-state:paused}
+@keyframes carnivalGrow{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}@keyframes carnivalDrop{from{opacity:0;transform:translateY(-115%)}to{opacity:1;transform:translateY(0)}}@keyframes carnivalFade{to{opacity:1}}
+@keyframes carnivalSway{from{transform:rotate(calc(-1 * var(--angle)))}to{transform:rotate(var(--angle))}}@keyframes carnivalCloth{from{transform:skewX(-.7deg) rotate(-.35deg)}to{transform:skewX(.7deg) rotate(.35deg)}}@keyframes carnivalHeart{0%,55%,100%{transform:translateY(0) rotate(0)}65%{transform:translateY(-5px) rotate(-3deg)}78%{transform:translateY(-3px) rotate(3deg)}90%{transform:translateY(0) rotate(-1deg)}}@keyframes carnivalClouds{from{transform:translateX(-5%)}to{transform:translateX(5%)}}
+.reduce-motion .carnival-layer .carnival-enter{opacity:1!important;transform:none!important;animation:none!important}.reduce-motion .carnival-motion,.reduce-motion .carnival-clouds{animation:none!important;filter:none}
+
+
+
+
+
+/* Scenery remains registered to the original PSD canvas at every scroll position. */
+.carnival-scenery,.carnival-scenery .carnival-enter,.carnival-scenery .carnival-motion{transform:none!important;animation:none!important;opacity:1!important}
+/* Fade both adjoining edges, so the previous canvas cannot leave a hard line. */
+.welcome-lunch{--join:clamp(28px,8vw,40px);mask-image:linear-gradient(to bottom,transparent 0,#000 var(--join),#000 calc(100% - var(--join)),rgba(0,0,0,.96) calc(100% - var(--join)*.8),rgba(0,0,0,.75) calc(100% - var(--join)*.6),rgba(0,0,0,.4) calc(100% - var(--join)*.4),rgba(0,0,0,.08) calc(100% - var(--join)*.2),transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--join),#000 calc(100% - var(--join)),rgba(0,0,0,.96) calc(100% - var(--join)*.8),rgba(0,0,0,.75) calc(100% - var(--join)*.6),rgba(0,0,0,.4) calc(100% - var(--join)*.4),rgba(0,0,0,.08) calc(100% - var(--join)*.2),transparent 100%)}
+.carnival{mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.08) calc(var(--section-blend)*.2),rgba(0,0,0,.4) calc(var(--section-blend)*.4),rgba(0,0,0,.75) calc(var(--section-blend)*.6),rgba(0,0,0,.96) calc(var(--section-blend)*.8),#000 var(--section-blend));-webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.08) calc(var(--section-blend)*.2),rgba(0,0,0,.4) calc(var(--section-blend)*.4),rgba(0,0,0,.75) calc(var(--section-blend)*.6),rgba(0,0,0,.96) calc(var(--section-blend)*.8),#000 var(--section-blend))}
+
+.carnival-scenery,.carnival-scenery *{animation:none!important;transform:none!important;transition:none!important}
+/* The offscreen SVG displacement filter otherwise repaints during Lunch. */
+.carnival:not(.in-view) .carnival-hanger .carnival-motion{filter:none}
+
+/* CSS cloth skew retains gentle fabric motion without per-frame SVG repainting. */
+.carnival-hanger .carnival-motion{filter:none}
+.carnival.in-view .carnival-hanger .carnival-motion,.carnival.in-view .carnival-tree .carnival-motion,.carnival.in-view .carnival-flower .carnival-motion{will-change:transform}

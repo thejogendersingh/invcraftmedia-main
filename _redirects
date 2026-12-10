@@ -481,3 +481,8 @@
 /uditanshu-weds-shirali-4       /uditanshu-weds-shirali-4/                             302
 /uditanshu-weds-shirali-4/      /invitations/uditanshu-weds-shirali/index.html         200
 /uditanshu-weds-shirali-4/*     /invitations/uditanshu-weds-shirali/:splat             200
+
+# Client: ishika-weds-ayush
+/ishika-weds-ayush              /ishika-weds-ayush/                                    302
+/ishika-weds-ayush/             /invitations/ishika-weds-ayush/index.html              200
+/ishika-weds-ayush/*            /invitations/ishika-weds-ayush/:splat                  200
