@@ -1322,7 +1322,7 @@
       },
       "2": {
         events: ["mayraGroom", "mayraBride", "bandoli", "baraat", "varmala", "wedding"],
-        meals: ["meal8Breakfast", "meal11Breakfast"],
+        meals: ["meal8Breakfast"],
       },
       "3": {
         events: ["baraat", "varmala", "wedding"],
