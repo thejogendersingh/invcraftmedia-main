@@ -1329,7 +1329,7 @@
         meals: [],
       },
       "4": {
-        events: ["mayraGroom", "mayraBride", "baraat", "wedding"],
+        events: ["mayraGroom", "mayraBride", "baraat", "varmala", "wedding"],
         meals: [],
       },
     };
