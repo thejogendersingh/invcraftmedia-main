@@ -1,6 +1,8 @@
 export async function onRequest(context) {
   const url = new URL(context.request.url);
-  const pathname = url.pathname;
+  const rawPathname = url.pathname;
+  const pathname = rawPathname.replace(/[\s\u200B-\u200D\uFEFF]+$/g, '') || '/';
+  const lowerPath = pathname.toLowerCase();
 
   // 1. Direct aliases mapping for high-traffic variations
   const aliasRedirects = {
@@ -53,8 +55,9 @@ export async function onRequest(context) {
     '/uditanshu-weds-shirali-4': '/uditanshu-weds-shirali-4/'
   };
 
-  if (aliasRedirects[pathname]) {
-    return Response.redirect(new URL(aliasRedirects[pathname], url.origin).toString(), 302);
+  const aliasTarget = aliasRedirects[pathname] || aliasRedirects[lowerPath];
+  if (aliasTarget) {
+    return Response.redirect(new URL(aliasTarget + url.search, url.origin).toString(), 302);
   }
 
   // Handle direct alias pages & assets (keeps alias URL in address bar)
@@ -87,18 +90,18 @@ export async function onRequest(context) {
   // Matches top-level slug with no dot (not a file) and no trailing slash
   const bareSlugMatch = pathname.match(/^\/([a-zA-Z0-9_-]+)$/);
   if (bareSlugMatch) {
-    const slug = bareSlugMatch[1];
+    const slug = bareSlugMatch[1].toLowerCase();
     // Check if invitations/<slug> exists
     const checkRes = await context.env.ASSETS.fetch(new URL(`/invitations/${slug}/index.html`, url.origin));
     if (checkRes.status === 200 || checkRes.status === 308) {
-      return Response.redirect(new URL(`/${slug}/`, url.origin).toString(), 302);
+      return Response.redirect(new URL(`/${slug}/${url.search}`, url.origin).toString(), 302);
     }
   }
 
   // 3. Directory rewrite: /<slug>/ -> /invitations/<slug>/index.html
   const dirMatch = pathname.match(/^\/([a-zA-Z0-9_-]+)\/$/);
   if (dirMatch) {
-    const slug = dirMatch[1];
+    const slug = dirMatch[1].toLowerCase();
     const assetRes = await context.env.ASSETS.fetch(new URL(`/invitations/${slug}/index.html`, url.origin));
     if (assetRes.status === 200) {
       const newHeaders = new Headers(assetRes.headers);
@@ -113,8 +116,8 @@ export async function onRequest(context) {
 
   // 4. Sub-assets rewrite: /<slug>/<subpath> -> /invitations/<slug>/<subpath>
   const assetMatch = pathname.match(/^\/([a-zA-Z0-9_-]+)\/(.+)$/);
-  if (assetMatch && !pathname.startsWith('/invitations/')) {
-    const slug = assetMatch[1];
+  if (assetMatch && !lowerPath.startsWith('/invitations/')) {
+    const slug = assetMatch[1].toLowerCase();
     const subpath = assetMatch[2];
     const assetRes = await context.env.ASSETS.fetch(new URL(`/invitations/${slug}/${subpath}`, url.origin));
     if (assetRes.status === 200) {
