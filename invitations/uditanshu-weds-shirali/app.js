@@ -1314,10 +1314,57 @@
       btn.addEventListener("click", () => downloadICS(btn.getAttribute("data-calendar")));
     });
 
-    // RSVP Guest Counter Steppers (all 9 functions in chronological sequence)
+    // Variant Detection (1 = All, 2 = 8/9/11 + Meals, 3 = 11 Only No Breakfast, 4 = 8 & 11 Ganesh/Kalash No Breakfast/Lunch)
+    const INVITE_VARIANTS = {
+      "1": {
+        events: ["mayraGroom", "mayraBride", "bandoli", "haldi", "mayra", "sangeet", "baraat", "varmala", "wedding"],
+        meals: ["meal8Breakfast", "meal10Breakfast", "meal10Lunch", "meal10Dinner", "meal11Breakfast"],
+      },
+      "2": {
+        events: ["mayraGroom", "mayraBride", "bandoli", "baraat", "varmala", "wedding"],
+        meals: ["meal8Breakfast", "meal11Breakfast"],
+      },
+      "3": {
+        events: ["baraat", "varmala", "wedding"],
+        meals: [],
+      },
+      "4": {
+        events: ["mayraGroom", "mayraBride", "baraat", "wedding"],
+        meals: [],
+      },
+    };
+
+    const pathMatch = window.location.pathname.match(/uditanshu-weds-shirali-([234])\b/i);
+    const variantKey = pathMatch ? pathMatch[1] : "1";
+    const activeVariant = INVITE_VARIANTS[variantKey] || INVITE_VARIANTS["1"];
+    const allowedEvents = new Set(activeVariant.events);
+    const allowedMeals = new Set(activeVariant.meals);
+
+    document.querySelectorAll("[data-event-id]").forEach((el) => {
+      if (!allowedEvents.has(el.getAttribute("data-event-id"))) {
+        el.hidden = true;
+        el.style.display = "none";
+      }
+    });
+    document.querySelectorAll("[data-meal-id]").forEach((el) => {
+      if (!allowedMeals.has(el.getAttribute("data-meal-id"))) {
+        el.hidden = true;
+        el.style.display = "none";
+      }
+    });
+
+    // RSVP Guest Counter Steppers (filtered by active variant)
     const counts = { mayraGroom: 1, mayraBride: 1, bandoli: 1, haldi: 1, mayra: 1, sangeet: 1, baraat: 1, varmala: 1, wedding: 1 };
     document.querySelectorAll(".stepper").forEach((stepper) => {
       const fn = stepper.getAttribute("data-fn");
+      const row = stepper.closest(".rsvp-counter-row");
+      if (!allowedEvents.has(fn)) {
+        if (row) {
+          row.hidden = true;
+          row.style.display = "none";
+        }
+        return;
+      }
       const countEl = stepper.querySelector(".stepper-count");
       stepper.querySelectorAll(".stepper-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -1328,7 +1375,19 @@
       });
     });
 
-    // RSVP WhatsApp Submit (Direct to the invitation contact: +91 94140 11364)
+    const RSVP_LABELS = {
+      mayraGroom: { hi: "गणपति निमंत्रण (8 जनवरी)", en: "Ganpati Nimantran (8 Jan)" },
+      mayraBride: { hi: "कलश एवं विनायक (8 जनवरी)", en: "Kalash and Vinayak (8 Jan)" },
+      bandoli: { hi: "घोड़ी बना (गीत) (9 जनवरी)", en: "Ghodi Bana (Geet) (9 Jan)" },
+      haldi: { hi: "हल्दी कार्निवल (10 जनवरी)", en: "Haldi Carnival (10 Jan)" },
+      mayra: { hi: "मायरा (10 जनवरी)", en: "Mayra (10 Jan)" },
+      sangeet: { hi: "संगीत संध्या (10 जनवरी)", en: "Sangeet Sandhya (10 Jan)" },
+      baraat: { hi: "निकासी (11 जनवरी)", en: "Nikasi (11 Jan)" },
+      varmala: { hi: "स्वरुचिभोज (11 जनवरी)", en: "Welcome lunch (11 Jan)" },
+      wedding: { hi: "फेरे (11 जनवरी)", en: "Phere (11 Jan)" },
+    };
+
+    // RSVP WhatsApp Submit
     const rsvpForm = document.getElementById("rsvpForm");
     if (rsvpForm) {
       rsvpForm.addEventListener("submit", (e) => {
@@ -1336,9 +1395,14 @@
         const nameInput = document.getElementById("guestName");
         const name = (nameInput?.value || "").trim() || (currentLang === "hi" ? "मेहमान" : "Guest");
 
+        const lines = activeVariant.events.map((fn) => {
+          const label = RSVP_LABELS[fn]?.[currentLang] || fn;
+          return `• ${label}: ${counts[fn]}`;
+        });
+
         const msg = currentLang === "hi"
-          ? `नमस्ते! आयुष्मान उदितांशु एवं आयुष्मती शिराली के विवाह समारोह के लिए हमारा RSVP:\nनाम: ${name}\n• गणपति निमंत्रण (8 जनवरी): ${counts.mayraGroom}\n• कलश एवं विनायक (8 जनवरी): ${counts.mayraBride}\n• घोड़ी बना (गीत) (9 जनवरी): ${counts.bandoli}\n• हल्दी कार्निवल (10 जनवरी): ${counts.haldi}\n• मायरा (10 जनवरी): ${counts.mayra}\n• संगीत संध्या (10 जनवरी): ${counts.sangeet}\n• निकासी (11 जनवरी): ${counts.baraat}\n• स्वरुचिभोज (11 जनवरी): ${counts.varmala}\n• फेरे (11 जनवरी): ${counts.wedding}\nकिशनगढ़ में सादर मिलेंगे।`
-          : `Hello! RSVP for the wedding of Ayushman Uditanshu and Ayushmati Shirali:\nName: ${name}\n• Ganpati Nimantran (8 Jan): ${counts.mayraGroom}\n• Kalash and Vinayak (8 Jan): ${counts.mayraBride}\n• Ghodi Bana (Geet) (9 Jan): ${counts.bandoli}\n• Haldi Carnival (10 Jan): ${counts.haldi}\n• Mayra (10 Jan): ${counts.mayra}\n• Sangeet Sandhya (10 Jan): ${counts.sangeet}\n• Nikasi (11 Jan): ${counts.baraat}\n• Welcome lunch (11 Jan): ${counts.varmala}\n• Phere (11 Jan): ${counts.wedding}\nWe look forward to seeing you in Kishangarh.`;
+          ? `नमस्ते! आयुष्मान उदितांशु एवं आयुष्मती शिराली के विवाह समारोह के लिए हमारा RSVP:\nनाम: ${name}\n${lines.join("\n")}\nकिशनगढ़ में सादर मिलेंगे।`
+          : `Hello! RSVP for the wedding of Ayushman Uditanshu and Ayushmati Shirali:\nName: ${name}\n${lines.join("\n")}\nWe look forward to seeing you in Kishangarh.`;
 
                 const contact = document.querySelector("input[name='rsvpContact']:checked")?.value || "919610939090";
         const waUrl = `https://wa.me/${contact}?text=${encodeURIComponent(msg)}`;

@@ -466,3 +466,18 @@
 /uditanshu-weds-shirali         /uditanshu-weds-shirali/                               302
 /uditanshu-weds-shirali/        /invitations/uditanshu-weds-shirali/index.html         200
 /uditanshu-weds-shirali/*       /invitations/uditanshu-weds-shirali/:splat             200
+
+# Client: uditanshu-weds-shirali-2 (8, 9, 11 Jan + Meals)
+/uditanshu-weds-shirali-2       /uditanshu-weds-shirali-2/                             302
+/uditanshu-weds-shirali-2/      /invitations/uditanshu-weds-shirali/index.html         200
+/uditanshu-weds-shirali-2/*     /invitations/uditanshu-weds-shirali/:splat             200
+
+# Client: uditanshu-weds-shirali-3 (11 Jan Only, No Breakfast)
+/uditanshu-weds-shirali-3       /uditanshu-weds-shirali-3/                             302
+/uditanshu-weds-shirali-3/      /invitations/uditanshu-weds-shirali/index.html         200
+/uditanshu-weds-shirali-3/*     /invitations/uditanshu-weds-shirali/:splat             200
+
+# Client: uditanshu-weds-shirali-4 (8 & 11 Jan Ganesh/Kalash/Wedding, No Breakfast/Lunch)
+/uditanshu-weds-shirali-4       /uditanshu-weds-shirali-4/                             302
+/uditanshu-weds-shirali-4/      /invitations/uditanshu-weds-shirali/index.html         200
+/uditanshu-weds-shirali-4/*     /invitations/uditanshu-weds-shirali/:splat             200
