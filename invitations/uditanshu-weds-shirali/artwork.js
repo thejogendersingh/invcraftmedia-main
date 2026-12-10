@@ -60,7 +60,7 @@
         <clipPath id="galArch_${variant}"><path d="${archClip}"/></clipPath>
       </defs>
       <path d="${archClip}" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="13" stroke-linejoin="round"/>
-      <image href="assets/photo${variant}.jpeg" x="14" y="10" width="232" height="302" preserveAspectRatio="xMidYMin slice" clip-path="url(#galArch_${variant})"/>
+      <image href="assets/photo${variant}.webp" x="14" y="10" width="232" height="302" preserveAspectRatio="xMidYMin slice" clip-path="url(#galArch_${variant})"/>
       <path d="${archClip}" fill="none" stroke="#D2B070" stroke-width="0.9" opacity="0.55"/>
     </svg>`;
   }
@@ -127,19 +127,19 @@
   function mountAllArtwork() {
     const pondEl = document.getElementById("pondArtLayer");
     if (pondEl) {
-      pondEl.innerHTML = `<img src="assets/pond-bg.jpg" alt="" class="pond-bg-img" draggable="false" />`;
+      pondEl.innerHTML = `<img src="assets/pond-bg.webp" alt="" class="pond-bg-img" draggable="false" />`;
     }
 
     const boatEl = document.getElementById("flowerBoatArt");
     if (boatEl) {
-      boatEl.innerHTML = `<img src="assets/boat.png" alt="" class="flower-boat-img" draggable="false" />`;
+      boatEl.innerHTML = `<img src="assets/boat.webp" alt="" class="flower-boat-img" draggable="false" />`;
     }
 
     document.querySelectorAll("[data-artwork]").forEach((el) => {
       const key = el.getAttribute("data-artwork");
       switch (key) {
         case "divider":
-          el.innerHTML = `<img src="assets/divider.png" alt="" class="divider-img" draggable="false" />`;
+          el.innerHTML = `<img src="assets/divider.webp" alt="" class="divider-img" draggable="false" />`;
           break;
         case "mughalArch":
           el.innerHTML = buildMughalArch();
@@ -148,40 +148,40 @@
           el.innerHTML = buildMonogram();
           break;
         case "lilyCluster":
-          el.innerHTML = `<img src="assets/lily-pads.png" alt="" class="lily-pads-img" draggable="false" />`;
+          el.innerHTML = `<img src="assets/lily-pads.webp" alt="" class="lily-pads-img" draggable="false" />`;
           break;
         case "medallionMayraGroom":
-          el.innerHTML = buildRealMedallion("mayraGroom", "assets/medallion-ganpati.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("mayraGroom", "assets/medallion-ganpati.webp", 1.08);
           break;
         case "medallionMayraBride":
-          el.innerHTML = buildRealMedallion("mayraBride", "assets/medallion-mayra-bride.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("mayraBride", "assets/medallion-mayra-bride.webp", 1.08);
           break;
         case "medallionMayra":
-          el.innerHTML = buildRealMedallion("mayra", "assets/medallion-mayra-groom.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("mayra", "assets/medallion-mayra-groom.webp", 1.08);
           break;
         case "medallionBandoli":
-          el.innerHTML = buildRealMedallion("bandoli", "assets/medallion-bandoli.jpg?v=2", 1.08);
+          el.innerHTML = buildRealMedallion("bandoli", "assets/medallion-bandoli.webp?v=2", 1.08);
           break;
         case "medallionHaldi":
-          el.innerHTML = buildRealMedallion("haldi", "assets/medallion-mehendi.jpg", 1.12);
+          el.innerHTML = buildRealMedallion("haldi", "assets/medallion-mehendi.webp", 1.12);
           break;
         case "medallionSangeet":
-          el.innerHTML = buildRealMedallion("sangeet", "assets/medallion-sangeet.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("sangeet", "assets/medallion-sangeet.webp", 1.08);
           break;
         case "medallionBaraat":
-          el.innerHTML = buildRealMedallion("baraat", "assets/medallion-baraat.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("baraat", "assets/medallion-baraat.webp", 1.08);
           break;
         case "medallionVarmala":
-          el.innerHTML = buildRealMedallion("varmala", "assets/medallion-varmala.jpg", 1.08);
+          el.innerHTML = buildRealMedallion("varmala", "assets/medallion-varmala.webp", 1.08);
           break;
         case "medallionWedding":
-          el.innerHTML = buildRealMedallion("wedding", "assets/medallion-wedding.jpg", 1.14);
+          el.innerHTML = buildRealMedallion("wedding", "assets/medallion-wedding.webp", 1.14);
           break;
         case "venueHaveli":
-          el.innerHTML = `<img src="assets/venue-haveli.jpg" alt="Moti Nivas, Ahore, Rajasthan" class="venue-haveli-img" loading="lazy" />`;
+          el.innerHTML = `<img src="assets/venue-haveli.webp" alt="Moti Nivas, Ahore, Rajasthan" class="venue-haveli-img" loading="lazy" />`;
           break;
         case "dresscodeAttire":
-          el.innerHTML = `<img src="assets/dresscode-attire.png" alt="Coordinated Indian wedding attire" class="dresscode-attire-img" loading="lazy" />`;
+          el.innerHTML = `<img src="assets/dresscode-attire.webp" alt="Coordinated Indian wedding attire" class="dresscode-attire-img" loading="lazy" />`;
           break;
         case "couple1": el.innerHTML = buildRealCoupleArch(1); break;
         case "couple2": el.innerHTML = buildRealCoupleArch(2); break;
@@ -193,13 +193,13 @@
         case "couple8": el.innerHTML = buildRealCoupleArch(8); break;
         case "couple9": el.innerHTML = buildRealCoupleArch(9); break;
         case "couple1Square":
-          el.innerHTML = `<img src="assets/photo1.jpeg" alt="Uditanshu and Shirali" class="song-cover-img" loading="lazy" />`;
+          el.innerHTML = `<img src="assets/photo1.webp" alt="Uditanshu and Shirali" class="song-cover-img" loading="lazy" />`;
           break;
       }
     });
 
     document.querySelectorAll("[data-bloom-lotus]").forEach((el) => {
-      el.innerHTML = `<img src="assets/lotus-bloom.png" alt="" class="bloom-lotus-img" draggable="false" />`;
+      el.innerHTML = `<img src="assets/lotus-bloom.webp" alt="" class="bloom-lotus-img" draggable="false" />`;
     });
   }
 

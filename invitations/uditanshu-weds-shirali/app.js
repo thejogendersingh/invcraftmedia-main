@@ -1109,27 +1109,29 @@
     function update() {
       const vh = window.innerHeight || 800;
 
-      // Scroll-blooming lotus markers (90% -> 45% viewport height)
-      lotusNodes.forEach((node) => {
+      // Batch all DOM reads before writes to avoid layout thrashing on mobile
+      const lotusReads = lotusNodes.map((node) => {
         const rect = node.getBoundingClientRect();
-        const centerY = rect.top + rect.height / 2;
+        return { node, centerY: rect.top + rect.height / 2 };
+      });
+      const stageRect = (stage && lilyTop && lilyBottom) ? stage.getBoundingClientRect() : null;
+
+      for (let i = 0; i < lotusReads.length; i++) {
+        const { node, centerY } = lotusReads[i];
         const raw = (vh * 0.9 - centerY) / (vh * 0.45);
         const p = Math.max(0, Math.min(1, raw));
-
         const scale = 0.48 + p * 0.58;
         const rot = -20 + p * 20;
         const op = 0.65 + p * 0.35;
-        node.style.transform = `translate(-50%, -50%) scale(${scale.toFixed(3)}) rotate(${rot.toFixed(1)}deg)`;
+        node.style.transform = `translate3d(-50%, -50%, 0) scale(${scale.toFixed(3)}) rotate(${rot.toFixed(1)}deg)`;
         node.style.opacity = op.toFixed(2);
-      });
+      }
 
-      // Drifting lily pads horizontal parallax (±12%)
-      if (stage && lilyTop && lilyBottom) {
-        const sRect = stage.getBoundingClientRect();
-        const progress = Math.max(0, Math.min(1, (vh - sRect.top) / (vh + sRect.height)));
-        const shift = (progress - 0.5) * 24; // -12% to +12%
-        lilyTop.style.transform = `translateX(${shift.toFixed(1)}%) rotate(-6deg)`;
-        lilyBottom.style.transform = `translateX(${(-shift).toFixed(1)}%) rotate(172deg)`;
+      if (stageRect) {
+        const progress = Math.max(0, Math.min(1, (vh - stageRect.top) / (vh + stageRect.height)));
+        const shift = (progress - 0.5) * 24;
+        lilyTop.style.transform = `translate3d(${shift.toFixed(1)}%, 0, 0) rotate(-6deg)`;
+        lilyBottom.style.transform = `translate3d(${(-shift).toFixed(1)}%, 0, 0) rotate(172deg)`;
       }
     }
 
