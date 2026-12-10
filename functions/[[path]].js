@@ -47,7 +47,10 @@ export async function onRequest(context) {
     '/sandesh-weds-priya': '/priya-weds-sandesh/',
     '/sandesh-weds-priya/': '/priya-weds-sandesh/',
     '/umesh-weds-priyanka': '/priyanka-weds-umesh/',
-    '/umesh-weds-priyanka/': '/priyanka-weds-umesh/'
+    '/umesh-weds-priyanka/': '/priyanka-weds-umesh/',
+    '/uditanshu-weds-shirali-2': '/uditanshu-weds-shirali-2/',
+    '/uditanshu-weds-shirali-3': '/uditanshu-weds-shirali-3/',
+    '/uditanshu-weds-shirali-4': '/uditanshu-weds-shirali-4/'
   };
 
   if (aliasRedirects[pathname]) {
@@ -62,7 +65,10 @@ export async function onRequest(context) {
     ['/dharmendhra-weds-sanchita/', '/invitations/dharmendra-weds-sanchita/'],
     ['/gayatri-weds-sujal/', '/invitations/sujal-weds-gayatri/'],
     ['/shruti-weds-tushar/', '/invitations/tushar-weds-shruti/'],
-    ['/chiranjeevi-weds-anusha/', '/invitations/chiranjeevi-k-s-weds-anusha-m/']
+    ['/chiranjeevi-weds-anusha/', '/invitations/chiranjeevi-k-s-weds-anusha-m/'],
+    ['/uditanshu-weds-shirali-2/', '/invitations/uditanshu-weds-shirali/'],
+    ['/uditanshu-weds-shirali-3/', '/invitations/uditanshu-weds-shirali/'],
+    ['/uditanshu-weds-shirali-4/', '/invitations/uditanshu-weds-shirali/']
   ]) {
     if (pathname.startsWith(aliasPrefix)) {
       const subpath = pathname.slice(aliasPrefix.length) || 'index.html';
