@@ -29,6 +29,11 @@
 /sandesh-weds-priya                            /priya-weds-sandesh/                                                302
 /sandesh-weds-priya/                           /priya-weds-sandesh/                                                302
 
+# Client: Shirali weds Uditanshu (Bride Side)
+/shirali-weds-uditanshu                        /shirali-weds-uditanshu/                                            302
+/shirali-weds-uditanshu/                       /invitations/shirali-weds-uditanshu/index.html                      200
+/shirali-weds-uditanshu/*                      /invitations/shirali-weds-uditanshu/:splat                          200
+
 # Client: Aditi Agrawal weds Sajal Khandelwal
 /aditi-weds-sajal                              /aditi-weds-sajal/                                                  302
 /aditi-weds-sajal/                             /invitations/aditi-weds-sajal/index.html                            200
