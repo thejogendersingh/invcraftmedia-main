@@ -924,17 +924,29 @@ window.inviteutsavSiyaramData = {
       overlay.style.display = 'none';
       try { video.pause(); } catch (e) {}
 
-      // Start background music
+      // Start background music with soft volume fade-in (1.8s ramp)
       if (audio) {
         audio.currentTime = 0;
+        audio.volume = 0.02;
+        var fadeAudioIn = function () {
+          var step = 0;
+          var timer = setInterval(function () {
+            step += 1;
+            audio.volume = Math.min(0.55, 0.02 + (0.53 * step) / 18);
+            if (step >= 18) { clearInterval(timer); }
+          }, 100);
+        };
         var p = audio.play();
         if (p && p.then) {
           p.then(function () {
+            fadeAudioIn();
             document.documentElement.classList.add('siyaram-is-music-playing');
             if (musicWrap) { musicWrap.classList.add('is-playing'); }
           }).catch(function () {
             var playOnGesture = function () {
+              audio.volume = 0.02;
               audio.play().then(function () {
+                fadeAudioIn();
                 document.documentElement.classList.add('siyaram-is-music-playing');
                 if (musicWrap) { musicWrap.classList.add('is-playing'); }
               }).catch(function () {});
@@ -996,8 +1008,8 @@ window.inviteutsavSiyaramData = {
       }
     }
 
-    // Play complete video smoothly at slightly slower cinematic pace
-    video.playbackRate = 0.72;
+    // Play complete shankh video smoothly (~0.8s longer) before gentle song transition
+    video.playbackRate = 0.62;
     video.muted = false;
     var playPromise = video.play();
     if (playPromise && playPromise.catch) {
@@ -1014,10 +1026,13 @@ window.inviteutsavSiyaramData = {
   overlay.addEventListener('touchend', startVideoOnFirstTouch, { passive: true });
   overlay.addEventListener('pointerup', startVideoOnFirstTouch, { passive: true });
 
-  // Trigger smooth white blink transition 0.5s before video ends
+  // Softly fade shankh video volume right at the end, then transition on ended
   video.addEventListener('timeupdate', function () {
-    if (isStarted && !transitionStarted && video.duration && isFinite(video.duration) && video.currentTime >= Math.max(0.5, video.duration - 0.5)) {
-      triggerWhiteFlashTransition();
+    if (isStarted && !transitionStarted && video.duration && isFinite(video.duration)) {
+      var rem = video.duration - video.currentTime;
+      if (rem <= 0.45 && rem > 0) {
+        try { video.volume = Math.max(0.05, rem / 0.45); } catch (e) {}
+      }
     }
   });
 
@@ -1053,7 +1068,7 @@ window.inviteutsavSiyaramData = {
       groom_parents: "Granddaughter: Late Smt. Laxmi Devi &amp; Late Shri Narsi Ram<br>Daughter: Smt. Kamlesh Agrawal &amp; Shri Shyamlal Agrawal",
       connector: "with",
       bride_name: "Dr. Sandesh",
-      bride_parents: "Grandson: Late Smt. Chandramati &amp; Late Shri Dayakishan<br>Son: Smt. Sharda Devi &amp; Late Subhash Chandra",
+      bride_parents: "Grandson: Late Smt. Chandrapati &amp; Late Shri Dayakishan<br>Son: Smt. Sharda Devi Agrawal &amp; Late Subhash Chandra Agrawal",
       invite_msg: "cordially invite you with your family to bless the couple on the auspicious occasion of their wedding at S.N. Palace, Serikhedi, Near Lalit Mahal, Raipur (C.G.) 492015 on 17th &amp; 18th January 2027.",
       date_eyebrow: "Auspicious Wedding",
       lbl_day: "DAY",
@@ -1138,7 +1153,7 @@ window.inviteutsavSiyaramData = {
       groom_parents: "सुपौत्री - स्व. श्रीमती लक्ष्मी देवी - स्व. श्री नरसी राम<br>सुपुत्री - श्रीमती कमलेश अग्रवाल - श्री श्यामलाल अग्रवाल",
       connector: "संग",
       bride_name: "डॉ. संदेश",
-      bride_parents: "सुपौत्र - स्व. श्रीमती चन्द्रामति - स्व. श्री दयाकिशन<br>सुपुत्र - श्रीमती शारदा देवी - स्व. सुभाष चन्द्रा",
+      bride_parents: "सुपौत्र - स्व. श्रीमती चन्द्रापति - स्व. श्री दयाकिशन<br>सुपुत्र - श्रीमती शारदा देवी अग्रवाल - स्व. श्री सुभाष चन्द्र अग्रवाल",
       invite_msg: "के मंगल परिणयोत्सव की मधुर बेला पर आपको सादर आमंत्रित करते हैं, आप सपरिवार पधारकर वर-वधू को आशीर्वाद प्रदान कर हमें अनुगृहीत करें।<br><br><strong>स्थान:</strong> S.N. Palace, सेरीखेड़ी, ललित महल के सामने, रायपुर (छ.ग.) 492015 · दिनांक 17 व 18 जनवरी 2027",
       date_eyebrow: "शुभ विवाहोत्सव",
       lbl_day: "दिन",

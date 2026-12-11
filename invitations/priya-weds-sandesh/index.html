@@ -56,8 +56,8 @@
 			font-family: "Cinzel", "Playfair Display", Georgia, serif !important;
 			font-weight: 700;
 			font-size: clamp(22px, 5.8vw, 42px) !important;
-			letter-spacing: 0.05em;
-			text-transform: uppercase;
+			letter-spacing: 0.04em;
+			text-transform: none !important;
 			white-space: nowrap;
 		}
 		html[lang="en"] .siyaram-hero__connector {
@@ -78,8 +78,8 @@
 		html[lang="en"] .siyaram-details__name {
 			font-family: "Cinzel", "Playfair Display", Georgia, serif !important;
 			font-weight: 700;
-			letter-spacing: 0.04em;
-			text-transform: uppercase;
+			letter-spacing: 0.03em;
+			text-transform: none !important;
 		}
 		html[lang="en"] .siyaram-details__connector {
 			font-family: "Alex Brush", "Allura", cursive !important;
@@ -137,12 +137,12 @@
 		html[lang="en"] .siyaram-event__title {
 			font-family: "Cinzel", "Playfair Display", Georgia, serif !important;
 			font-weight: 700;
-			font-size: clamp(13px, 1.35vw, 16px) !important;
-			letter-spacing: 0.04em;
-			line-height: 1.2;
-			max-width: 90% !important;
+			font-size: clamp(11.5px, 1.2vw, 13.5px) !important;
+			letter-spacing: 0.03em;
+			line-height: 1.25 !important;
+			max-width: 88% !important;
 			margin: 0 auto !important;
-			text-align: center;
+			text-align: center !important;
 		}
 		html[lang="en"] .siyaram-family__role {
 			font-family: "Cinzel", "Playfair Display", Georgia, serif !important;
@@ -524,6 +524,41 @@
 		}
 		.siyaram-rsvp__wishes { margin-bottom: 4px !important; }
 
+		/* Title-case preservation, centered Sangeet Sandhya & prominent scroll-down arrow */
+		.siyaram-details__parents,
+		.siyaram-details__parents small,
+		.siyaram-details__vandana,
+		.siyaram-details__line,
+		.siyaram-details__intro,
+		.siyaram-family__people,
+		.siyaram-family__role,
+		.siyaram-event__place,
+		.siyaram-event__address,
+		.siyaram-countdown__text,
+		.siyaram-footer__text {
+			text-transform: none !important;
+		}
+		.siyaram-event__body:not(.siyaram-event__body--combo) {
+			justify-content: center !important;
+			padding-top: calc(var(--siyaram-u) * 18 * var(--siyaram-card-k, 1)) !important;
+			padding-bottom: calc(var(--siyaram-u) * 18 * var(--siyaram-card-k, 1)) !important;
+		}
+		.siyaram-event__body .siyaram-event__title {
+			font-size: clamp(11.5px, 2.7vw, 14px) !important;
+			line-height: 1.25 !important;
+			margin: calc(var(--siyaram-u) * 4 * var(--siyaram-card-k, 1)) auto !important;
+			text-align: center !important;
+		}
+		.siyaram-invitation .siyaram-scrollcue {
+			z-index: 9998 !important;
+		}
+		.siyaram-invitation .siyaram-scrollcue__arrow {
+			width: 30px !important;
+			height: 36px !important;
+			stroke-width: 2.8 !important;
+			color: #5f250f !important;
+		}
+
 		/* Business & Residence structured layout */
 		.biz-list {
 			display: flex;
@@ -822,6 +857,6 @@
 		<div class="siyaram-page siyaram-page--b"><section class="siyaram-location" id="siyaram-location" aria-label="Countdown to Celebrations"><picture class="siyaram-pos siyaram-location__scene"><source media="(min-width:1024px)" srcset="./assets/siyaram/images/backgrounds/countdown-scene-desktop.webp"><img src="./assets/siyaram/images/backgrounds/countdown-scene-mobile.webp" alt="" draggable="false"></picture><h2 class="siyaram-pos siyaram-countdown__heading siyaram-reveal" data-siyaram-reveal="zoom" data-i18n="cd_heading">Wedding Countdown</h2><p class="siyaram-pos siyaram-countdown__text siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="100" data-i18n="cd_text">Panigrahan • Monday, 18th January 2027 • S.N. Palace, Raipur</p><img class="siyaram-pos siyaram-countdown__divider siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="160" src="./assets/siyaram/images/decorations/divider-mobile.webp" alt="" draggable="false" data-siyaram-desktop-src="./assets/siyaram/images/decorations/divider-desktop.webp"><div class="siyaram-pos siyaram-countdown siyaram-reveal" data-siyaram-reveal="pop" data-siyaram-delay="220" role="timer" aria-live="off" data-siyaram-date="2027-01-18T20:00:00+05:30"><div class="siyaram-countdown__cell"><span class="siyaram-countdown__value" data-siyaram-unit="days">00</span><span class="siyaram-countdown__label" data-i18n="cd_days">DAYS</span></div><div class="siyaram-countdown__cell"><span class="siyaram-countdown__value" data-siyaram-unit="hours">00</span><span class="siyaram-countdown__label" data-i18n="cd_hours">HOURS</span></div><div class="siyaram-countdown__cell"><span class="siyaram-countdown__value" data-siyaram-unit="minutes">00</span><span class="siyaram-countdown__label" data-i18n="cd_mins">MINS</span></div><div class="siyaram-countdown__cell"><span class="siyaram-countdown__value" data-siyaram-unit="seconds">00</span><span class="siyaram-countdown__label" data-i18n="cd_secs">SECS</span></div></div><footer class="siyaram-pos siyaram-footer siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="300"><p class="siyaram-footer__text" data-i18n="footer_text1">Dr. Priya &amp; Dr. Sandesh • 17–18 January 2027</p><p class="siyaram-footer__text siyaram-footer__sub" data-i18n="footer_text2">Agrawal &amp; Sahji Families • S.N. Palace, Raipur</p></footer></section></div>
 	</div>
 	<script src="./assets/siyaram/jquery.min.js"></script>
-	<script src="./script.js?v=7"></script>
+	<script src="./script.js?v=8"></script>
 </body>
 </html>

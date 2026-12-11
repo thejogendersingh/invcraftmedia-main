@@ -151,6 +151,23 @@
   margin: 0;
 }
 
+/* Wardrobe Function Titles (Replacing baked Aisha-Rithik title PNGs) */
+.ia-wardrobe-title {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 9.8%;
+  margin: 0;
+  text-align: center;
+  font-family: "Tempting", "Edwardian Script ITC", Georgia, cursive;
+  font-size: clamp(26px, 7.6cqw, 35px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #780f32;
+  pointer-events: none;
+  z-index: 4;
+}
+
 /* 4. Family Section — Seamless Top Blend Over Wardrobe (z-index 7 > wardrobe 6, location 8 > 7) */
 .ia-families {
   position: relative;
@@ -163,7 +180,7 @@
     url("assets/optimized/branding/watermark.webp");
   background-size: 100% 100%, 100% 100%, 240px auto;
   margin-top: -64px;
-  padding: 96px 24px 72px;
+  padding: 108px 11% 84px;
   -webkit-mask-image: linear-gradient(transparent, #000 64px);
   mask-image: linear-gradient(transparent, #000 64px);
   color: #4b2429;
@@ -178,17 +195,71 @@
   inset: 0;
   pointer-events: none;
   z-index: 1;
+  overflow: hidden;
 }
 .ia-fl {
   position: absolute;
   pointer-events: none;
   user-select: none;
 }
-.ia-fl--flowerL { top: 8%; left: -13%; width: 22%; opacity: 0.72; }
-.ia-fl--flowerR { top: 44%; right: -13%; width: 22%; opacity: 0.72; }
-.ia-fl--flowerL2 { top: 74%; left: -13%; width: 20%; opacity: 0.65; }
-.ia-fl--treeL { bottom: 1%; left: -9%; width: 20%; opacity: 0.72; }
-.ia-fl--treeR { bottom: 1%; right: -9%; width: 20%; opacity: 0.72; }
+/* Top corners: matching Wardrobe orange lily & bluebell sprays */
+.ia-fl--lilyL {
+  top: 44px;
+  left: -4%;
+  width: 24%;
+  opacity: 0.88;
+}
+.ia-fl--lilyR {
+  top: 44px;
+  right: -4%;
+  width: 24%;
+  opacity: 0.88;
+}
+/* Top hanging marigold brass bells */
+.ia-fl--bell1,
+.ia-fl--bell2,
+.ia-fl--bell3 {
+  top: 14px;
+  transform-origin: 50% 0%;
+  animation: iaBellSway 5.4s ease-in-out infinite alternate;
+  filter: drop-shadow(0 4px 8px rgba(92, 54, 18, 0.22));
+}
+.ia-fl--bell1 { right: 5%; width: 7.5%; animation-delay: 0s; }
+.ia-fl--bell2 { right: 12.5%; width: 6.2%; animation-delay: -1.6s; }
+.ia-fl--bell3 { left: 6%; width: 6.8%; animation-delay: -3.1s; }
+@keyframes iaBellSway {
+  from { transform: rotate(-2.4deg); }
+  to { transform: rotate(2.4deg); }
+}
+
+/* Middle side botanicals tucked cleanly in outer 11% margin */
+.ia-fl--flowerL { top: 34%; left: -12%; width: 20%; opacity: 0.72; }
+.ia-fl--flowerR { top: 53%; right: -12%; width: 20%; opacity: 0.72; }
+.ia-fl--flowerL2 { top: 75%; left: -12%; width: 19%; opacity: 0.68; }
+
+/* Bottom garden cypress foliage merging into #map-location */
+.ia-fl--treeL { bottom: 0%; left: -8%; width: 20%; opacity: 0.78; }
+.ia-fl--treeR { bottom: 0%; right: -8%; width: 20%; opacity: 0.78; }
+
+.ia-section-bridge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 72%;
+  margin: -8px auto;
+  color: #b6814c;
+}
+.ia-bridge-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(182, 129, 76, 0.55), transparent);
+}
+.ia-bridge-gem {
+  font-size: 16px;
+  line-height: 1;
+  color: #bb541d;
+}
 
 .ia-fam-stack {
   position: relative;
