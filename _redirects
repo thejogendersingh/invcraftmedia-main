@@ -29,6 +29,11 @@
 /sandesh-weds-priya                            /priya-weds-sandesh/                                                302
 /sandesh-weds-priya/                           /priya-weds-sandesh/                                                302
 
+# Client: Vishesh weds Anika (Groom Side)
+/vishesh-weds-anika                            /vishesh-weds-anika/                                                302
+/vishesh-weds-anika/                           /invitations/vishesh-weds-anika/index.html                          200
+/vishesh-weds-anika/*                          /invitations/vishesh-weds-anika/:splat                              200
+
 # Client: Shirali weds Uditanshu (Bride Side)
 /shirali-weds-uditanshu                        /shirali-weds-uditanshu/                                            302
 /shirali-weds-uditanshu/                       /invitations/shirali-weds-uditanshu/index.html                      200
