@@ -21,7 +21,7 @@ const CONFIG = {
     native: "Sethi (Ranka) Family, Jaipur",
     tagline: "Sethi (Ranka) Family",
     bio: "Her joyful grace, brightest laughter, and the soul behind every cherished moment.",
-    photo: "./Assets/photo2.webp"
+    photo: "./Assets/bride-shirali.jpeg"
   },
   groom: {
     name: "Uditanshu",
@@ -31,7 +31,7 @@ const CONFIG = {
     native: "Kawad Family, Madanganj-Kishangarh",
     tagline: "Kawad Family",
     bio: "His steadfast anchor, warmest smile, and constant support in every walk of life.",
-    photo: "./Assets/photo3.webp"
+    photo: "./Assets/groom-uditanshu.jpeg"
   },
 
   // Wedding Date & Time (Main Wedding — 11 Jan 2027, 2:30 PM IST)
@@ -41,11 +41,11 @@ const CONFIG = {
   venueName: "Mahesh Vihar, Ajmer Road",
   venueAddress: "Mahesh Vihar, Ajmer Road, Madanganj-Kishangarh",
   venueMapUrl: "https://www.google.com/maps/search/?api=1&query=Mahesh+Vihar+Ajmer+Road+Madanganj+Kishangarh",
-  hashtag: "#ShiraliWedsUditanshu",
+  hashtag: "#Udishi-ekatutbhandan",
   websiteUrl: "https://invcraftmedia.com/shirali-weds-uditanshu/",
 
-  // Assets Mapping (New Intro Video + Chirag Music)
-  entranceVideo: "./Assets/intro-video-final.mp4",
+  // Assets Mapping (New 4s Intro Video + Chirag Music)
+  entranceVideo: "./Assets/final-video-intro-use-only-4-sec.mp4",
   entrancePoster: "",
   backgroundMusic: "./Assets/wedding-song.mp3",
 
@@ -1570,72 +1570,122 @@ window.addEventListener('beforeunload', resetScrollToTop);
 window.addEventListener('load', resetScrollToTop);
 
 /* -----------------------------------------------------------------------------
-   MODULE 15: BACKGROUND MUSIC SYSTEM & FLOATING TOGGLE
+   MODULE 15: BACKGROUND MUSIC SYSTEM (YouTube IFrame API: 3qpxJEp4Ec4 @ 19s)
    ----------------------------------------------------------------------------- */
-function playBackgroundMusic() {
-  const audio = document.getElementById('bgMusicAudio');
+const YT_VIDEO_ID = '3qpxJEp4Ec4';
+const YT_START_SEC = 19;
+let ytPlayer = null;
+let ytReady = false;
+let ytWantPlay = false;
+
+function setMusicButtonUI(playing) {
   const btn = document.getElementById('musicToggleBtn');
-  if (!audio) return Promise.reject(new Error("Audio element not found"));
+  AppState.isMusicPlaying = playing;
+  if (!btn) return;
+  btn.classList.toggle('is-playing', playing);
+  btn.classList.toggle('is-muted', !playing);
+  btn.setAttribute('aria-pressed', String(playing));
+}
 
-  // Ensure volume is fully unmuted and ready for iOS WebKit & Android Chrome
-  audio.muted = false;
-  audio.volume = 1.0;
+function loadYouTubePlayer() {
+  if (document.getElementById('yt-bg-host')) return;
+  const host = document.createElement('div');
+  host.id = 'yt-bg-host';
+  host.setAttribute('aria-hidden', 'true');
+  Object.assign(host.style, {
+    position: 'fixed', width: '1px', height: '1px',
+    opacity: '0.001', pointerEvents: 'none', bottom: '0', left: '0', overflow: 'hidden'
+  });
+  const inner = document.createElement('div');
+  inner.id = 'yt-bg-player';
+  host.appendChild(inner);
+  document.body.appendChild(host);
 
-  const playPromise = audio.play();
-  if (playPromise !== undefined) {
-    return playPromise
-      .then(() => {
-        AppState.isMusicPlaying = true;
-        if (btn) {
-          btn.classList.add('is-playing');
-          btn.classList.remove('is-muted');
-          btn.setAttribute('aria-pressed', 'true');
+  const prevReady = window.onYouTubeIframeAPIReady;
+  window.onYouTubeIframeAPIReady = () => {
+    if (typeof prevReady === 'function') prevReady();
+    ytPlayer = new window.YT.Player('yt-bg-player', {
+      videoId: YT_VIDEO_ID,
+      playerVars: {
+        autoplay: 0,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        modestbranding: 1,
+        playsinline: 1,
+        rel: 0,
+        start: YT_START_SEC
+      },
+      events: {
+        onReady: () => {
+          ytReady = true;
+          if (ytWantPlay) {
+            try {
+              ytPlayer.seekTo(YT_START_SEC, true);
+              ytPlayer.unMute();
+              ytPlayer.setVolume(100);
+              ytPlayer.playVideo();
+            } catch (e) { }
+          }
+        },
+        onStateChange: (ev) => {
+          if (!window.YT || !window.YT.PlayerState) return;
+          if (ev.data === window.YT.PlayerState.PLAYING) {
+            setMusicButtonUI(true);
+          } else if (ev.data === window.YT.PlayerState.PAUSED) {
+            setMusicButtonUI(false);
+          } else if (ev.data === window.YT.PlayerState.ENDED) {
+            try {
+              ytPlayer.seekTo(YT_START_SEC, true);
+              ytPlayer.playVideo();
+            } catch (e) { }
+          }
         }
-      })
-      .catch((err) => {
-        console.warn("Background music play attempt deferred until user interaction:", err);
-        throw err;
-      });
+      }
+    });
+  };
+
+  const s = document.createElement('script');
+  s.src = 'https://www.youtube.com/iframe_api';
+  s.async = true;
+  document.head.appendChild(s);
+}
+
+function playBackgroundMusic() {
+  ytWantPlay = true;
+  loadYouTubePlayer();
+  if (ytReady && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+    try {
+      const cur = typeof ytPlayer.getCurrentTime === 'function' ? ytPlayer.getCurrentTime() : 0;
+      if (cur < YT_START_SEC - 1) ytPlayer.seekTo(YT_START_SEC, true);
+      ytPlayer.unMute();
+      ytPlayer.setVolume(100);
+      ytPlayer.playVideo();
+      setMusicButtonUI(true);
+    } catch (e) { }
+  } else {
+    setMusicButtonUI(true);
   }
   return Promise.resolve();
 }
 
 function pauseBackgroundMusic() {
-  const audio = document.getElementById('bgMusicAudio');
-  const btn = document.getElementById('musicToggleBtn');
-  if (!audio) return;
-
-  audio.pause();
-  AppState.isMusicPlaying = false;
-  if (btn) {
-    btn.classList.remove('is-playing');
-    btn.classList.add('is-muted');
-    btn.setAttribute('aria-pressed', 'false');
+  ytWantPlay = false;
+  if (ytReady && ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+    try { ytPlayer.pauseVideo(); } catch (e) { }
   }
+  setMusicButtonUI(false);
 }
 
 function initMusicPlayer() {
-  const audio = document.getElementById('bgMusicAudio');
   const btn = document.getElementById('musicToggleBtn');
-  if (!audio || !btn) return;
+  if (!btn) return;
+  loadYouTubePlayer();
 
-  // Set audio source from config if specified and different
-  if (CONFIG.backgroundMusic) {
-    const currentSrc = audio.getAttribute('src') || (audio.querySelector('source') ? audio.querySelector('source').getAttribute('src') : '');
-    if (currentSrc !== CONFIG.backgroundMusic) {
-      audio.src = CONFIG.backgroundMusic;
-      const source = audio.querySelector('source');
-      if (source) source.src = CONFIG.backgroundMusic;
-      audio.load();
-    }
-  }
-
-  // Toggle button click listener
   btn.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();
-
-    if (audio.paused) {
+    if (!AppState.isMusicPlaying) {
       playBackgroundMusic();
       showToast("Music Playing ♫");
     } else {
@@ -1644,22 +1694,6 @@ function initMusicPlayer() {
     }
   });
 
-  // Track playback state in case audio ends or pauses externally
-  audio.addEventListener('play', () => {
-    AppState.isMusicPlaying = true;
-    btn.classList.add('is-playing');
-    btn.classList.remove('is-muted');
-    btn.setAttribute('aria-pressed', 'true');
-  });
-
-  audio.addEventListener('pause', () => {
-    AppState.isMusicPlaying = false;
-    btn.classList.remove('is-playing');
-    btn.classList.add('is-muted');
-    btn.setAttribute('aria-pressed', 'false');
-  });
-
-  // Auto-pause when tab/window is hidden or minimized, and resume if previously playing
   let wasPlayingBeforeHidden = false;
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) {
@@ -1667,22 +1701,16 @@ function initMusicPlayer() {
         wasPlayingBeforeHidden = true;
         pauseBackgroundMusic();
       }
-    } else {
-      if (wasPlayingBeforeHidden && AppState.entrancePassed) {
-        wasPlayingBeforeHidden = false;
-        playBackgroundMusic();
-      }
+    } else if (wasPlayingBeforeHidden && AppState.entrancePassed) {
+      wasPlayingBeforeHidden = false;
+      playBackgroundMusic();
     }
   });
 
-  // Forcefully stop and unload audio when user closes page or navigates away
   const stopAudioOnExit = () => {
     try {
-      audio.pause();
-      audio.currentTime = 0;
-    } catch (e) {
-      // Ignored on teardown
-    }
+      if (ytPlayer && typeof ytPlayer.stopVideo === 'function') ytPlayer.stopVideo();
+    } catch (e) { }
   };
   window.addEventListener('pagehide', stopAudioOnExit);
   window.addEventListener('beforeunload', stopAudioOnExit);

@@ -63,7 +63,7 @@
   </script>
 
   <!-- Preload New Intro Video for Instant Loading -->
-  <link rel="preload" as="video" href="./Assets/intro-video-final.mp4" type="video/mp4">
+  <link rel="preload" as="video" href="./Assets/final-video-intro-use-only-4-sec.mp4" type="video/mp4">
 
   <!-- Preload Critical Hero Asset -->
   <link rel="preload" as="image" href="./Assets/bg_images/bg_hero_mobile.webp">
@@ -178,8 +178,9 @@
     .firm-item-addr { display: block; font-family: var(--font-serif); font-size: clamp(13.8px, 3.6vw, 15.2px) !important; font-weight: 600; color: #4A353B; line-height: 1.5; margin-top: 2px; }
     .contact-pills-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px; }
     .contact-call-pill { padding: 8px 16px; border-radius: 999px; background: rgba(91,18,48,0.09); border: 1.2px solid var(--gold-bright); color: var(--color-wine); font-weight: 700; font-size: 15px !important; text-decoration: none; }
-    /* Hero Highlight & Bottom Flower Clearance + Clean Event Cards */
-    .hero-safe { padding-bottom: 18% !important; }
+    /* Hero Highlight, Shloka & Flower Clearance + Message Box Fit + Clean Event Cards */
+    .hero-safe { padding-top: 12% !important; padding-bottom: 16% !important; }
+    .hero-shloka { margin-top: 18px !important; margin-bottom: 8px !important; }
     .hero-names .bride-name,
     .hero-names .groom-name {
       color: #6B0F2B !important;
@@ -190,6 +191,18 @@
     }
     .hero-invitation-text { margin-bottom: 6px !important; }
     .scroll-cue { margin-top: 4px !important; margin-bottom: 10px !important; }
+
+    /* Constrain #message text to exact bg_mobile.webp arch border (~14.5% side inset) with balanced readable sizes */
+    .message-safe { padding-left: 14.5% !important; padding-right: 14.5% !important; }
+    .message-content { max-width: 100% !important; margin: 0 auto !important; box-sizing: border-box !important; }
+    .message-shloka-subline { font-size: clamp(12.2px, 3.2vw, 14px) !important; line-height: 1.55 !important; }
+    .message-lead { font-size: clamp(13px, 3.45vw, 15px) !important; line-height: 1.55 !important; }
+    .message-person-name { font-size: clamp(21px, 5.5vw, 27px) !important; line-height: 1.25 !important; }
+    .message-person-grandparents,
+    .message-person-lineage { font-size: clamp(12.2px, 3.2vw, 14px) !important; line-height: 1.5 !important; }
+    .message-auspicious-date { font-size: clamp(13px, 3.5vw, 15.5px) !important; line-height: 1.48 !important; }
+    .message-closing-quote { font-size: clamp(12.5px, 3.3vw, 14.5px) !important; line-height: 1.55 !important; }
+
     .event-day-pill, .grand-crown-ribbon { display: none !important; }
     .event-art-frame {
       width: 100% !important;
@@ -219,7 +232,7 @@
   <div id="entranceOverlay" class="entrance-overlay" role="dialog" aria-modal="true"
     aria-label="Wedding Invitation Intro Video">
     <div class="entrance-video-stage" id="entranceVideoStage" style="background: #FDF8EC;">
-      <video id="entranceVideo" class="entrance-video-el" src="./Assets/intro-video-final.mp4#t=0.001"
+      <video id="entranceVideo" class="entrance-video-el" src="./Assets/final-video-intro-use-only-4-sec.mp4#t=0.001"
         playsinline webkit-playsinline preload="auto" muted></video>
       <div id="envelope-top-blessing" style="position:absolute;top:14%;left:0;right:0;z-index:3;text-align:center;pointer-events:none;padding:0 16px;">
         <p style="margin:0;font-family:'Noto Serif Devanagari',serif;font-weight:800;font-size:clamp(11px,3vw,13.5px);color:#5E222F;letter-spacing:0.12em;text-shadow:0 1px 4px rgba(255,255,255,0.95);">॥ श्री गणेशाय नमः ॥</p>
@@ -440,7 +453,7 @@
             <!-- BRIDE (Bride First) -->
             <div class="couple-person-block reveal stagger-2" id="brideCard">
               <div class="couple-arch-frame">
-                <img src="./Assets/photo2.webp" alt="आयुष्मती शिराली सेठी - वधू" class="couple-photo" loading="lazy" style="object-position: center 20%;">
+                <img src="./Assets/bride-shirali.jpeg" alt="आयुष्मती शिराली सेठी - वधू" class="couple-photo" loading="lazy" style="object-position: center 20%;">
                 <div class="arch-gold-trim"></div>
               </div>
               <div class="couple-details">
@@ -464,7 +477,7 @@
             <!-- GROOM -->
             <div class="couple-person-block reveal stagger-3" id="groomCard">
               <div class="couple-arch-frame">
-                <img src="./Assets/photo3.webp" alt="आयुष्मान उदितांशु कवाड़ - वर" class="couple-photo" loading="lazy" style="object-position: center 20%;">
+                <img src="./Assets/groom-uditanshu.jpeg" alt="आयुष्मान उदितांशु कवाड़ - वर" class="couple-photo" loading="lazy" style="object-position: center 20%;">
                 <div class="arch-gold-trim"></div>
               </div>
               <div class="couple-details">
@@ -1025,8 +1038,8 @@
 
             <p class="footer-names" data-i18n="footerNames">शिराली एवं उदितांशु</p>
 
-            <button class="hashtag-pill" id="hashtagPill" type="button" aria-label="Copy wedding hashtag #ShiraliWedsUditanshu">
-              <span class="hashtag-text">#ShiraliWedsUditanshu</span>
+            <button class="hashtag-pill" id="hashtagPill" type="button" aria-label="Copy wedding hashtag #Udishi-ekatutbhandan">
+              <span class="hashtag-text">#Udishi-ekatutbhandan</span>
               <span class="hashtag-copy-icon">📋</span>
             </button>
 
@@ -1114,7 +1127,7 @@
   <div id="toastNotification" class="toast-notification" role="status" aria-live="polite"></div>
 
   <!-- Main Vanilla JavaScript with Cache-Buster -->
-  <script src="script.js?v=2.9"></script>
+  <script src="script.js?v=3.0"></script>
 </body>
 
 </html>
