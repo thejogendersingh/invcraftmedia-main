@@ -1021,31 +1021,151 @@
             letter-spacing: 0.18em !important;
         }
 
+        /* V&A Monogram Logo Placement */
+        .va-monogram-logo {
+            display: block;
+            margin: 0 auto;
+            height: auto;
+            object-fit: contain;
+            pointer-events: none;
+            user-select: none;
+        }
+        .recipient-card {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 6px !important;
+            padding: 1.4rem 1.2rem !important;
+        }
+        .recipient-card > * {
+            position: static !important;
+            margin: 0 !important;
+            transform: none !important;
+        }
+        .recipient-kicker,
+        .recipient-dear,
+        .recipient-message {
+            font-family: 'Noto Serif Devanagari', 'Gotu', serif !important;
+            line-height: 1.45 !important;
+        }
+        .recipient-name {
+            font-family: 'Noto Serif Devanagari', 'Gotu', serif !important;
+            font-size: clamp(1.1rem, 3.8vw, 1.4rem) !important;
+            font-weight: 700 !important;
+            line-height: 1.35 !important;
+            color: #7A4B1A !important;
+            margin: 2px 0 !important;
+        }
+        .recipient-couple {
+            display: block !important;
+            margin-top: 6px !important;
+            font-family: 'Yatra One', 'Noto Serif Devanagari', serif !important;
+            font-size: clamp(1.75rem, 6.4vw, 2.35rem) !important;
+            font-weight: 400 !important;
+            color: #6B1226 !important;
+            line-height: 1.28 !important;
+        }
+        .va-monogram-gate {
+            width: clamp(84px, 22vw, 112px);
+            margin-bottom: 6px !important;
+            filter: drop-shadow(0 3px 10px rgba(94, 22, 36, 0.22));
+        }
+        .va-monogram-section {
+            width: clamp(68px, 18vw, 92px);
+            margin-bottom: 10px;
+            opacity: 0.94;
+        }
+        .va-monogram-footer {
+            width: clamp(86px, 22vw, 112px);
+            margin: 0 auto 22px !important;
+            filter: drop-shadow(0 3px 12px rgba(248, 223, 184, 0.28));
+        }
+        #footer-section .footer-couple-names {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 6px !important;
+            margin: 8px 0 14px !important;
+        }
+        #footer-section .footer-name {
+            position: static !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            transform: none !important;
+            font-family: 'Yatra One', 'Noto Serif Devanagari', serif !important;
+            font-size: clamp(1.9rem, 6.5vw, 2.5rem) !important;
+            font-weight: 400 !important;
+            line-height: 1.25 !important;
+        }
+        #footer-section .footer-ampersand {
+            position: static !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            transform: none !important;
+            font-size: clamp(1.1rem, 3.6vw, 1.45rem) !important;
+            line-height: 1.2 !important;
+        }
+        #footer-section .footer-story,
+        #footer-section .footer-details,
+        .open-invitation,
+        .v2-nav-links a {
+            font-family: 'Noto Serif Devanagari', 'Gotu', serif !important;
+        }
+        .lang-switch-btn {
+            width: auto !important;
+            min-width: 44px;
+            padding: 0 10px !important;
+            font-family: 'Noto Serif Devanagari', 'Montserrat', sans-serif !important;
+            font-size: 0.78rem !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.03em;
+        }
+
         /* Vishesh & Anika — Royal Devanagari Fonts & Clean Single-Card Family Layout */
         #hero .hero-card {
             padding: 1.8rem 1.15rem !important;
         }
 
         #hero .couple-name {
-            font-family: 'Yatra One', 'Rozha One', 'Noto Serif Devanagari', serif !important;
-            font-size: clamp(1.5rem, 5.5vw, 2.2rem) !important;
-            font-weight: 400 !important;
-            line-height: 1.25 !important;
-            letter-spacing: 0.02em !important;
+            font-family: 'Noto Serif Devanagari', 'Yatra One', serif !important;
+            font-size: clamp(1.75rem, 6.2vw, 2.4rem) !important;
+            font-weight: 700 !important;
+            line-height: 1.28 !important;
+            letter-spacing: 0.01em !important;
+            color: #6B1226 !important;
+            -webkit-text-fill-color: #6B1226 !important;
+            background: none !important;
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+            filter: none !important;
+            opacity: 1 !important;
             white-space: nowrap;
             display: block;
         }
 
         #hero .blessings-text {
-            font-family: 'Tiro Devanagari Hindi', 'Gotu', serif !important;
-            font-size: clamp(0.78rem, 2.3vw, 0.9rem) !important;
+            font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', serif !important;
+            font-size: clamp(0.84rem, 2.45vw, 0.96rem) !important;
+            font-weight: 600 !important;
+            color: #2E1118 !important;
+            opacity: 1 !important;
+            text-shadow: none !important;
             line-height: 1.6 !important;
         }
 
         #hero .family-line {
-            font-family: 'Tiro Devanagari Hindi', 'Gotu', serif !important;
-            font-size: clamp(0.7rem, 2.05vw, 0.8rem) !important;
-            line-height: 1.5 !important;
+            font-family: 'Noto Serif Devanagari', serif !important;
+            font-size: clamp(0.82rem, 2.4vw, 0.94rem) !important;
+            font-weight: 600 !important;
+            color: #2E1118 !important;
+            -webkit-text-fill-color: #2E1118 !important;
+            background: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            opacity: 1 !important;
+            line-height: 1.55 !important;
         }
 
         #hero .ampersand-wrap {
@@ -1142,13 +1262,12 @@
     <canvas id="lanterns-canvas"></canvas>
     <canvas id="petals-canvas"></canvas>
 
-    <!-- Background Audio -->
-    <audio id="bg-audio" loop preload="none">
-        <source src="assets/wedding-song.mp3" type="audio/mpeg">
-    </audio>
+    <!-- Background Audio (YouTube Shehnai Instrumental: EnUhpH1aL1w) -->
+    <div id="yt-bg-player" style="position:fixed;right:0;bottom:0;width:200px;height:200px;opacity:0.001;pointer-events:none;z-index:-1;" aria-hidden="true"></div>
 
     <!-- Controls -->
     <div class="fixed-controls">
+        <button id="lang-btn" class="ctrl-btn lang-switch-btn" type="button" title="Switch to English" aria-label="Switch language">EN</button>
         <button id="theme-btn" class="ctrl-btn" title="Toggle theme" aria-label="Toggle theme" aria-pressed="true">
             <svg id="theme-icon-moon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"
                 style="display:none">
@@ -1184,14 +1303,14 @@
         </video>
         <div id="play-overlay">
             <div class="recipient-card" aria-labelledby="recipient-name">
-                <p class="recipient-kicker">You are cordially invited</p>
+                <img class="va-monogram-logo va-monogram-gate" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram">
+                <p class="recipient-kicker" data-i18n="gateKicker">सादर आमंत्रण</p>
                 <div class="recipient-flourish" aria-hidden="true">&#10022;</div>
-                <p class="recipient-dear">Especially for</p>
-                <strong class="recipient-name" id="recipient-name">Our Dear Family &amp; Friends</strong>
-                <p class="recipient-message">to celebrate the wedding of<span class="recipient-couple">Vishesh &amp;
-                        Anika</span></p>
+                <p class="recipient-dear" data-i18n="gateDear">सपरिवार पधारने हेतु</p>
+                <strong class="recipient-name" id="recipient-name" data-i18n="gateFamily">हमारे प्रिय परिजन एवं मित्रगण</strong>
+                <p class="recipient-message"><span data-i18n="gateMsg">शुभ परिणय उत्सव</span><span class="recipient-couple" data-i18n="gateCouple">विशेष एवं अनिका</span></p>
             </div>
-            <button class="open-invitation" id="open-invitation" type="button">Tap to open</button>
+            <button class="open-invitation" id="open-invitation" type="button" data-i18n="gateOpen">खोलने के लिए टैप करें</button>
         </div>
     </div>
 
@@ -1229,9 +1348,8 @@
 
                 <!-- Groom FIRST on Top -->
                 <div class="couple-block" data-person="groom">
-                    <span class="couple-name">हृदयांश विशेष</span>
-                    <p class="family-line" lang="hi"
-                        style="font-family:'Noto Serif Devanagari',serif;font-size:0.78rem;line-height:1.45;margin-top:0.25rem;">
+                    <span class="couple-name" data-i18n="heroGroomName">हृदयांश विशेष</span>
+                    <p class="family-line" lang="hi" data-i18n="heroGroomFamily">
                         सुपौत्र : स्मृतिशेष श्रीमती शकुंतला देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>
                         सुपुत्र : प्रमोदनी–विधानचंद अग्रवाल, केवलारी, जिला-सिवनी (म.प्र.)
                     </p>
@@ -1240,7 +1358,7 @@
                 <div class="ampersand-wrap">
                     <div class="ampersand-line"></div>
                     <span class="ampersand" aria-label="संग">
-                        <span class="ampersand-glyph" aria-hidden="true"
+                        <span class="ampersand-glyph" aria-hidden="true" data-i18n="heroSang"
                             style="font-family:'Noto Serif Devanagari',serif;font-size:0.95rem;">संग</span>
                     </span>
                     <div class="ampersand-line"></div>
@@ -1248,9 +1366,8 @@
 
                 <!-- Bride below -->
                 <div class="couple-block" data-person="bride">
-                    <span class="couple-name">हृदयांशी अनिका</span>
-                    <p class="family-line" lang="hi"
-                        style="font-family:'Noto Serif Devanagari',serif;font-size:0.78rem;line-height:1.45;margin-top:0.25rem;">
+                    <span class="couple-name" data-i18n="heroBrideName">हृदयांशी अनिका</span>
+                    <p class="family-line" lang="hi" data-i18n="heroBrideFamily">
                         सुपौत्री : स्मृतिशेष श्रीमती शकुंतला देवी–शाहजी श्री अमरचंद जी अग्रवाल (एडवोकेट)<br>
                         सुपुत्री : श्रीमती अनीता–शाहजी श्री अविनाश जी अग्रवाल, सिरोंज, जिला-विदिशा (म.प्र.)
                     </p>
@@ -1258,7 +1375,7 @@
             </div>
 
             <div class="scroll-cue">
-                <p>Scroll</p>
+                <p data-i18n="scrollCue">नीचे स्क्रॉल करें</p>
                 <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
                 </svg>
@@ -1270,18 +1387,19 @@
         ═══════════════════════════════════════════ -->
         <section id="scratch-reveal-section">
             <div class="text-center reveal">
-                <span class="section-label">Save The Date</span>
-                <h2 class="section-heading" style="color:var(--terracotta)">Reveal Our<br>Big Day</h2>
-                <p class="reveal reveal-delay-2 mt-4"
+                <img class="va-monogram-logo va-monogram-section" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram" loading="lazy">
+                <span class="section-label" data-i18n="saveDateLabel">पावन शुभ तिथि</span>
+                <h2 class="section-heading" style="color:var(--terracotta)" data-i18n="saveDateHeading">शुभ विवाह<br>तिथि जानें</h2>
+                <p class="reveal reveal-delay-2 mt-4" data-i18n="saveDateSub"
                     style="font-style:italic;color:var(--text-light);font-size:1.1rem;margin-bottom:1.5rem;">
-                    Scratch all 3 hearts to reveal
+                    तिथि जानने के लिए तीनों दिल स्क्रैच करें
                 </p>
             </div>
 
             <div class="hearts-row reveal reveal-delay-2" id="heartsRow">
                 <div class="heart-container" id="heartContainer1">
                     <div class="hidden-content">
-                        <span class="label">DAY</span>
+                        <span class="label" data-i18n="lblDay">दिन</span>
                         <span class="value">19</span>
                     </div>
                     <canvas id="scratchCanvas1" class="scratch-canvas"></canvas>
@@ -1289,15 +1407,15 @@
 
                 <div class="heart-container" id="heartContainer2">
                     <div class="hidden-content">
-                        <span class="label">MONTH</span>
-                        <span class="value">Jan</span>
+                        <span class="label" data-i18n="lblMonth">माह</span>
+                        <span class="value" data-i18n="valMonth">जनवरी</span>
                     </div>
                     <canvas id="scratchCanvas2" class="scratch-canvas"></canvas>
                 </div>
 
                 <div class="heart-container" id="heartContainer3">
                     <div class="hidden-content">
-                        <span class="label">YEAR</span>
+                        <span class="label" data-i18n="lblYear">वर्ष</span>
                         <span class="value">2027</span>
                     </div>
                     <canvas id="scratchCanvas3" class="scratch-canvas"></canvas>
@@ -1305,19 +1423,19 @@
             </div>
 
             <div class="text-center" style="margin-top:2rem;">
-                <div id="surpriseMessage" class="surprise-message">
-                    Vishesh weds Anika
+                <div id="surpriseMessage" class="surprise-message" data-i18n="surpriseMsg">
+                    विशेष संग अनिका
                 </div>
 
                 <div id="countdown-container" class="countdown-container" role="timer" aria-label="Time until wedding">
-                    <div class="cd-item"><span id="cd-days">00</span><small>Days</small></div>
-                    <div class="cd-item"><span id="cd-hours">00</span><small>Hours</small></div>
-                    <div class="cd-item"><span id="cd-mins">00</span><small>Minutes</small></div>
-                    <div class="cd-item"><span id="cd-secs">00</span><small>Seconds</small></div>
-                    <p class="countdown-complete" id="countdown-complete" hidden>We're celebrating!</p>
+                    <div class="cd-item"><span id="cd-days">00</span><small data-i18n="cdDays">दिन</small></div>
+                    <div class="cd-item"><span id="cd-hours">00</span><small data-i18n="cdHours">घंटे</small></div>
+                    <div class="cd-item"><span id="cd-mins">00</span><small data-i18n="cdMins">मिनट</small></div>
+                    <div class="cd-item"><span id="cd-secs">00</span><small data-i18n="cdSecs">सेकंड</small></div>
+                    <p class="countdown-complete" id="countdown-complete" hidden data-i18n="cdDone">शुभ उत्सव प्रारंभ!</p>
                 </div>
                 <a id="add-to-calendar" class="calendar-button" href="#" target="_blank" rel="noopener noreferrer">
-                    Add to Calendar <span aria-hidden="true">↗</span>
+                    <span data-i18n="addCal">कैलेंडर में जोड़ें</span> <span aria-hidden="true">↗</span>
                 </a>
             </div>
         </section>
@@ -1459,8 +1577,8 @@
         ═══════════════════════════════════════════ -->
         <section id="family-section">
             <div class="text-center reveal" style="margin-bottom: 2.2rem;">
-                <span class="family-kicker">॥ सप्रेम निमंत्रण ॥</span>
-                <h2 class="section-heading" style="color:var(--terracotta)">Our Family</h2>
+                <span class="family-kicker" data-i18n="famKicker">॥ सप्रेम निमंत्रण ॥</span>
+                <h2 class="section-heading" style="color:var(--terracotta)" data-i18n="famHeading">हमारा परिवार</h2>
                 <div class="ornament mt-4">
                     <div class="ornament-line rev"></div>
                     <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" style="color:var(--gold)">
@@ -1644,8 +1762,8 @@
         ═══════════════════════════════════════════ -->
         <section id="venue-section">
             <div class="text-center reveal" style="margin-bottom: 2.2rem;">
-                <span class="family-kicker">Wedding Destination</span>
-                <h2 class="section-heading" style="color:var(--terracotta)">Venue &amp; Location</h2>
+                <span class="family-kicker" data-i18n="venueKicker">विवाह स्थल</span>
+                <h2 class="section-heading" style="color:var(--terracotta)" data-i18n="venueHeading">शुभ स्थल एवं दिशा</h2>
                 <div class="ornament mt-4">
                     <div class="ornament-line rev"></div>
                     <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24" style="color:var(--gold)">
@@ -1698,7 +1816,7 @@
                             viewBox="0 0 24 24">
                             <path stroke-linecap="round" d="M3 12h18M12 3l9 9-9 9" />
                         </svg>
-                        <span>Get Directions</span>
+                        <span data-i18n="getDir">दिशा देखें (Google Maps)</span>
                     </a>
                 </div>
             </div>
@@ -1709,21 +1827,22 @@
         ═══════════════════════════════════════════ -->
         <section id="footer-section">
             <div class="footer-content reveal">
+                <img class="va-monogram-logo va-monogram-footer" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram" loading="lazy">
                 <div class="footer-couple-names">
-                    <span class="footer-name">Vishesh</span>
+                    <span class="footer-name" data-i18n="footerGroom">विशेष</span>
                     <span class="footer-ampersand">&amp;</span>
-                    <span class="footer-name">Anika</span>
+                    <span class="footer-name" data-i18n="footerBride">अनिका</span>
                 </div>
                 <div class="footer-divider-ornament">
                     <span class="footer-line"></span>
                     <span class="footer-gem">&#9660;</span>
                     <span class="footer-line right"></span>
                 </div>
-                <p class="footer-story">
-                    Two families, one love story.<br>Thank you for being part of ours.
+                <p class="footer-story" data-i18n="footerStory">
+                    दो परिवारों का पावन मिलन, दो हृदयों का शुभ संगम।<br>आपकी स्नेहिल उपस्थिति के लिए हृदय से आभार।
                 </p>
-                <p class="footer-details">
-                    <span>19 JANUARY 2027</span> &bull; <span>HOTEL PASRICHA, JABALPUR (M.P.)</span>
+                <p class="footer-details" data-i18n="footerDetails">
+                    <span>19 जनवरी 2027</span> &bull; <span>होटल पसरीचा, जबलपुर (म.प्र.)</span>
                 </p>
                 <p class="footer-hashtag">
                     #VisheshWedsAnika
@@ -2190,12 +2309,90 @@
         const playOverlay = document.getElementById('play-overlay');
         const openInvitation = document.getElementById('open-invitation');
         const recipientName = document.getElementById('recipient-name');
-        const bgAudio = document.getElementById('bg-audio');
         const mainEl = document.getElementById('main-content');
         const lanternCanvas = document.getElementById('lanterns-canvas');
         const petalCanvas = document.getElementById('petals-canvas');
 
         let audioPlaying = false;
+        let ytPlayer = null;
+        let ytReady = false;
+        let pendingYtPlay = false;
+
+        function ensureYtPlayer() {
+            if (ytPlayer) return;
+            const create = () => {
+                if (ytPlayer || !window.YT || !window.YT.Player) return;
+                ytPlayer = new window.YT.Player('yt-bg-player', {
+                    height: '200',
+                    width: '200',
+                    videoId: 'EnUhpH1aL1w',
+                    playerVars: {
+                        autoplay: 0,
+                        controls: 0,
+                        playsinline: 1,
+                        rel: 0,
+                        loop: 1,
+                        playlist: 'EnUhpH1aL1w',
+                        origin: window.location.origin
+                    },
+                    events: {
+                        onReady: (e) => {
+                            ytReady = true;
+                            if (pendingYtPlay) {
+                                e.target.unMute();
+                                e.target.setVolume(80);
+                                e.target.playVideo();
+                                audioPlaying = true;
+                                updateAudioIcon();
+                            }
+                        },
+                        onStateChange: (e) => {
+                            if (window.YT && e.data === window.YT.PlayerState.ENDED) {
+                                e.target.seekTo(0, true);
+                                e.target.playVideo();
+                            }
+                        }
+                    }
+                });
+            };
+            if (window.YT && window.YT.Player) {
+                create();
+            } else {
+                const prev = window.onYouTubeIframeAPIReady;
+                window.onYouTubeIframeAPIReady = () => {
+                    if (typeof prev === 'function') prev();
+                    create();
+                };
+                if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
+                    const tag = document.createElement('script');
+                    tag.src = 'https://www.youtube.com/iframe_api';
+                    document.head.appendChild(tag);
+                }
+            }
+        }
+        ensureYtPlayer();
+
+        function startBgMusic() {
+            pendingYtPlay = true;
+            ensureYtPlayer();
+            if (ytPlayer && ytReady && typeof ytPlayer.playVideo === 'function') {
+                try {
+                    ytPlayer.unMute();
+                    ytPlayer.setVolume(80);
+                    ytPlayer.playVideo();
+                    audioPlaying = true;
+                    updateAudioIcon();
+                } catch (_) { }
+            }
+        }
+        function pauseBgMusic() {
+            pendingYtPlay = false;
+            if (ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+                try { ytPlayer.pauseVideo(); } catch (_) { }
+            }
+            audioPlaying = false;
+            updateAudioIcon();
+        }
         let mainRevealed = false;
         let scratchInitialized = false;
 
@@ -2249,12 +2446,7 @@
                 entryVideo.muted = true;
                 try { entryVideo.play().catch(() => revealMain()); } catch (e2) { revealMain(); }
             }
-            try {
-                bgAudio.play().then(() => {
-                    audioPlaying = true;
-                    updateAudioIcon();
-                }).catch(() => { });
-            } catch (_) { }
+            startBgMusic();
         }
 
         gate.addEventListener('click', handleGateOpen);
@@ -2304,19 +2496,13 @@
         updateAudioIcon();
 
         if (audioBtn) {
-            audioBtn.addEventListener('click', async (e) => {
+            audioBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 if (audioPlaying) {
-                    bgAudio.pause();
-
-                    audioPlaying = false;
+                    pauseBgMusic();
                 } else {
-                    try {
-                        await bgAudio.play();
-                        audioPlaying = true;
-                    } catch (err) { }
+                    startBgMusic();
                 }
-                updateAudioIcon();
             });
         }
 
@@ -2336,6 +2522,101 @@
             els.forEach(el => io.observe(el));
         }
 
+        /* ═══════════════════════════════════════════
+           HINDI / ENGLISH LANGUAGE TOGGLE (Hindi Default)
+        ═══════════════════════════════════════════ */
+        (function initLangToggle() {
+            const langBtn = document.getElementById('lang-btn');
+            const dict = {
+                hi: {
+                    gateKicker: 'सादर आमंत्रण',
+                    gateDear: 'सपरिवार पधारने हेतु',
+                    gateFamily: 'हमारे प्रिय परिजन एवं मित्रगण',
+                    gateMsg: 'शुभ परिणय उत्सव',
+                    gateCouple: 'विशेष एवं अनिका',
+                    gateOpen: 'खोलने के लिए टैप करें',
+                    heroGroomName: 'हृदयांश विशेष',
+                    heroGroomFamily: 'सुपौत्र : स्मृतिशेष श्रीमती शकुंतला देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>सुपुत्र : प्रमोदनी–विधानचंद अग्रवाल, केवलारी, जिला-सिवनी (म.प्र.)',
+                    heroSang: 'संग',
+                    heroBrideName: 'हृदयांशी अनिका',
+                    heroBrideFamily: 'सुपौत्री : स्मृतिशेष श्रीमती शकुंतला देवी–शाहजी श्री अमरचंद जी अग्रवाल (एडवोकेट)<br>सुपुत्री : श्रीमती अनीता–शाहजी श्री अविनाश जी अग्रवाल, सिरोंज, जिला-विदिशा (म.प्र.)',
+                    scrollCue: 'नीचे स्क्रॉल करें',
+                    saveDateLabel: 'पावन शुभ तिथि',
+                    saveDateHeading: 'शुभ विवाह<br>तिथि जानें',
+                    saveDateSub: 'तिथि जानने के लिए तीनों दिल स्क्रैच करें',
+                    lblDay: 'दिन', lblMonth: 'माह', valMonth: 'जनवरी', lblYear: 'वर्ष',
+                    surpriseMsg: 'विशेष संग अनिका',
+                    cdDays: 'दिन', cdHours: 'घंटे', cdMins: 'मिनट', cdSecs: 'सेकंड',
+                    cdDone: 'शुभ उत्सव प्रारंभ!',
+                    addCal: 'कैलेंडर में जोड़ें',
+                    famKicker: '॥ सप्रेम निमंत्रण ॥',
+                    famHeading: 'हमारा परिवार',
+                    venueKicker: 'विवाह स्थल',
+                    venueHeading: 'शुभ स्थल एवं दिशा',
+                    getDir: 'दिशा देखें (Google Maps)',
+                    footerGroom: 'विशेष', footerBride: 'अनिका',
+                    footerStory: 'दो परिवारों का पावन मिलन, दो हृदयों का शुभ संगम।<br>आपकी स्नेहिल उपस्थिति के लिए हृदय से आभार।',
+                    footerDetails: '<span>19 जनवरी 2027</span> &bull; <span>होटल पसरीचा, जबलपुर (म.प्र.)</span>',
+                    nav: { hero: 'मुख्य', 'scratch-reveal-section': 'तिथि', 'events-section': 'कार्यक्रम', 'family-section': 'परिवार', 'venue-section': 'स्थल' }
+                },
+                en: {
+                    gateKicker: 'You are cordially invited',
+                    gateDear: 'Especially for',
+                    gateFamily: 'Our Dear Family & Friends',
+                    gateMsg: 'to celebrate the wedding of',
+                    gateCouple: 'Vishesh & Anika',
+                    gateOpen: 'Tap to open',
+                    heroGroomName: 'Hridyansh Vishesh',
+                    heroGroomFamily: 'Grandson of Late Smt. Shakuntala Devi – Late Shri Satyaprakash Ji Agrawal<br>Son of Pramodani – Vidhanchand Agrawal, Keolari, Dist. Seoni (M.P.)',
+                    heroSang: 'With',
+                    heroBrideName: 'Hridyanshi Anika',
+                    heroBrideFamily: 'Granddaughter of Late Smt. Shakuntala Devi – Shahji Shri Amarchand Ji Agrawal (Advocate)<br>Daughter of Smt. Anita – Shahji Shri Avinash Ji Agrawal, Sironj, Dist. Vidisha (M.P.)',
+                    scrollCue: 'Scroll',
+                    saveDateLabel: 'Save The Date',
+                    saveDateHeading: 'Reveal Our<br>Big Day',
+                    saveDateSub: 'Scratch all 3 hearts to reveal',
+                    lblDay: 'DAY', lblMonth: 'MONTH', valMonth: 'Jan', lblYear: 'YEAR',
+                    surpriseMsg: 'Vishesh weds Anika',
+                    cdDays: 'Days', cdHours: 'Hours', cdMins: 'Minutes', cdSecs: 'Seconds',
+                    cdDone: "We're celebrating!",
+                    addCal: 'Add to Calendar',
+                    famKicker: 'With Love & Blessings',
+                    famHeading: 'Our Family',
+                    venueKicker: 'Wedding Destination',
+                    venueHeading: 'Venue & Location',
+                    getDir: 'Get Directions',
+                    footerGroom: 'Vishesh', footerBride: 'Anika',
+                    footerStory: 'Two families, one love story.<br>Thank you for being part of ours.',
+                    footerDetails: '<span>19 JANUARY 2027</span> &bull; <span>HOTEL PASRICHA, JABALPUR (M.P.)</span>',
+                    nav: { hero: 'Home', 'scratch-reveal-section': 'Date', 'events-section': 'Events', 'family-section': 'Family', 'venue-section': 'Venue' }
+                }
+            };
+            let current = 'hi';
+            function applyLang(lang) {
+                current = lang;
+                const d = dict[lang];
+                document.documentElement.lang = lang;
+                document.querySelectorAll('[data-i18n]').forEach(el => {
+                    const key = el.dataset.i18n;
+                    if (d[key] !== undefined) el.innerHTML = d[key];
+                });
+                document.querySelectorAll('.v2-nav-links a[data-nav-id]').forEach(a => {
+                    const id = a.dataset.navId;
+                    if (d.nav[id]) a.textContent = d.nav[id];
+                });
+                if (langBtn) {
+                    langBtn.textContent = lang === 'hi' ? 'EN' : 'हिं';
+                    langBtn.title = lang === 'hi' ? 'Switch to English' : 'हिंदी में देखें';
+                }
+            }
+            if (langBtn) {
+                langBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    applyLang(current === 'hi' ? 'en' : 'hi');
+                });
+            }
+            applyLang('hi');
+        })();
     </script>
 </body>
 

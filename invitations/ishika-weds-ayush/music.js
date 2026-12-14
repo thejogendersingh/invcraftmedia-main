@@ -4,8 +4,8 @@
   const petals = document.querySelector('.wedding-petals');
   const reduced = document.documentElement.classList.contains('reduce-motion');
 
-  const YT_ID = 'nDjloeIB3Pc';
-  const START_SEC = 13;
+  const YT_ID = '4tsYxAtHo0w';
+  const START_SEC = 8;
 
   let ytPlayer = null;
   let ytReady = false;

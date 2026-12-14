@@ -130,9 +130,9 @@
 
   function initAnimatedNavAndAutoScroll() {
     const sections = [
-      ['hero', 'Home'], ['scratch-reveal-section', 'Date'],
-      ['memories-section', 'Photos'], ['events-section', 'Events'],
-      ['family-section', 'Family'], ['rsvp-section', 'RSVP']
+      ['hero', 'मुख्य'], ['scratch-reveal-section', 'तिथि'],
+      ['events-section', 'कार्यक्रम'], ['family-section', 'परिवार'],
+      ['venue-section', 'स्थल']
     ];
     const main = $('#main-content');
     const nav = document.createElement('nav');
@@ -144,6 +144,7 @@
     for (const [id, label] of sections) {
       const link = document.createElement('a');
       link.href = `#${id}`;
+      link.dataset.navId = id;
       link.textContent = label;
       link.addEventListener('click', event => {
         event.preventDefault();

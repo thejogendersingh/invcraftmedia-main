@@ -3,10 +3,10 @@
  const reduced=document.documentElement.classList.contains('reduce-motion');
  const target=Date.parse('2027-01-27T18:30:00+05:30');let ticker=0,inView=false;
  const cards=[
-  {unit:'days',box:[303,195,884,1055],photo:'assets/couple (1).jpeg'},
-  {unit:'hours',box:[1348,952,1929,1812],photo:'assets/couple (2).jpeg'},
-  {unit:'minutes',box:[256,1763,837,2623],photo:'assets/couple (3).jpeg'},
-  {unit:'seconds',box:[1337,2310,1918,3172],photo:'assets/couple (4).jpeg'}
+  {unit:'days',box:[303,195,884,1055],photo:'assets/countdown-images/WhatsApp Image 2026-12-13 at 11.37.04 PM.jpeg'},
+  {unit:'hours',box:[1348,952,1929,1812],photo:'assets/countdown-images/WhatsApp Image 2026-12-13 at 11.37.05 PM.jpeg'},
+  {unit:'minutes',box:[256,1763,837,2623],photo:'assets/countdown-images/WhatsApp Image 2026-12-13 at 11.37.08 PM.jpeg'},
+  {unit:'seconds',box:[1337,2310,1918,3172],photo:'assets/countdown-images/WhatsApp Image 2026-12-14 at 9.59.45 PM.jpeg'}
  ];
  function tick(){let s=Math.max(0,Math.floor((target-Date.now())/1000));const values={days:Math.floor(s/86400),hours:Math.floor(s/3600)%24,minutes:Math.floor(s/60)%60,seconds:s%60};for(const [key,value] of Object.entries(values)){const el=section.querySelector(`[data-count='${key}']`);if(el)el.textContent=String(value).padStart(2,'0')}if(!s&&ticker){clearInterval(ticker);ticker=0;section.dataset.finished='true'}}
  function sync(){clearInterval(ticker);ticker=0;if(inView&&!document.hidden){tick();if(Date.now()<target)ticker=setInterval(tick,1000)}}

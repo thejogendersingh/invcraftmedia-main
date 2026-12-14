@@ -1,4 +1,28 @@
 /* Ishika & Ayush Ji (#JashnEIshqa) — Exact Aisha-Rithik Hero Proportions, Seamless Blend & Creative Family Layout */
+html, body {
+  overflow-x: hidden;
+  touch-action: pan-y;
+}
+#design.opened #envelope-screen {
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+.ia-god-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 14px;
+  max-width: 82%;
+  margin: 0 auto 18px;
+  padding: 10px 6px 14px;
+  border-bottom: 1px dashed rgba(182, 129, 76, 0.4);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(9.5px, 2.55cqw, 11.5px);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: #780f32;
+  text-align: center;
+}
 
 /* 1. Envelope Seal A&I Monogram */
 .seal {

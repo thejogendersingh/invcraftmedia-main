@@ -73,7 +73,7 @@ function birdFrame(now=0){if(!opened||reduced||!birdVisible)return;if(now-lastBi
 function startParrot(){if(reduced){video.currentTime=.1;return}video.play().then(()=>{birdFrame();video.addEventListener('ended',()=>{drawBird()},{once:true})}).catch(()=>{video.currentTime=.1;video.addEventListener('seeked',drawBird,{once:true})})}
 video.addEventListener('seeked',()=>{videoDrawPending=false;drawBird()});
 let scrollScheduled=false;
-window.addEventListener('scroll',()=>{if(!opened||reduced||!birdVisible||scrollScheduled)return;scrollScheduled=true;requestAnimationFrame(()=>{scrollScheduled=false;const rect=$('.invitation').getBoundingClientRect(),distance=Math.max(1,rect.height-innerHeight),progress=Math.max(0,Math.min(1,-rect.top/distance));$('#parrot').style.setProperty('--parrot-scroll',`${progress*-14}px`);if(video.duration&&!videoDrawPending&&Math.abs(video.currentTime-Math.min(video.duration-.04,progress*video.duration))>.08){video.pause();videoDrawPending=true;video.currentTime=Math.min(video.duration-.04,progress*video.duration)}})},{passive:true});
+window.addEventListener('scroll',()=>{if(!opened||reduced||!birdVisible||scrollScheduled)return;scrollScheduled=true;requestAnimationFrame(()=>{scrollScheduled=false;const rect=$('.invitation').getBoundingClientRect(),distance=Math.max(1,rect.height-innerHeight),progress=Math.max(0,Math.min(1,-rect.top/distance));$('#parrot').style.setProperty('--parrot-scroll',`${progress*-14}px`)})},{passive:true});
 
 
 
