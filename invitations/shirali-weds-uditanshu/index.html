@@ -62,7 +62,8 @@
     }
   </script>
 
-  <!-- Preload New Intro Video for Instant Loading -->
+  <!-- Preload New Intro Video & Poster for Instant Loading -->
+  <link rel="preload" as="image" href="./Assets/intro-poster.webp">
   <link rel="preload" as="video" href="./Assets/final-video-intro-use-only-4-sec.mp4" type="video/mp4">
 
   <!-- Preload Critical Hero Asset -->
@@ -179,7 +180,8 @@
     .contact-pills-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 6px; }
     .contact-call-pill { padding: 8px 16px; border-radius: 999px; background: rgba(91,18,48,0.09); border: 1.2px solid var(--gold-bright); color: var(--color-wine); font-weight: 700; font-size: 15px !important; text-decoration: none; }
     /* Hero Highlight, Shloka & Flower Clearance + Message Box Fit + Clean Event Cards */
-    .hero-safe { padding-top: 12% !important; padding-bottom: 16% !important; }
+    .hero-safe { padding-top: 12% !important; padding-bottom: 16% !important; padding-left: 13% !important; padding-right: 13% !important; }
+    .hero-invite-tag { font-size: clamp(12px, 3.1vw, 15px) !important; line-height: 1.45 !important; max-width: 96%; margin: 0 auto; }
     .hero-shloka { margin-top: 18px !important; margin-bottom: 8px !important; }
     .hero-names .bride-name,
     .hero-names .groom-name {
@@ -190,7 +192,32 @@
       font-weight: 800 !important;
     }
     .hero-invitation-text { margin-bottom: 6px !important; }
-    .scroll-cue { margin-top: 4px !important; margin-bottom: 10px !important; }
+    .scroll-cue {
+      position: absolute !important;
+      bottom: 2.6% !important;
+      left: 50% !important;
+      margin: 0 !important;
+      z-index: 12 !important;
+      width: max-content !important;
+      max-width: 88% !important;
+      padding: 6px 14px !important;
+      border-radius: 999px !important;
+      background: rgba(255, 250, 240, 0.9) !important;
+      border: 1px solid rgba(212, 168, 83, 0.45) !important;
+      box-shadow: 0 3px 12px rgba(74, 46, 53, 0.1) !important;
+      transform: translate(-50%, 22px) !important;
+      transition-delay: 2.65s !important;
+    }
+    #hero.hero-revealed .hero-line-8,
+    .hero-line-8.in-view {
+      transform: translate(-50%, 0) !important;
+    }
+    .message-auspicious-date,
+    .reveal-date-big,
+    .datetime-row {
+      font-family: 'Noto Serif Devanagari', 'Lora', Georgia, serif !important;
+      font-variant-numeric: lining-nums !important;
+    }
 
     /* Constrain #message text to exact bg_mobile.webp arch border (~14.5% side inset) with balanced readable sizes */
     .message-safe { padding-left: 14.5% !important; padding-right: 14.5% !important; }
@@ -203,7 +230,12 @@
     .message-auspicious-date { font-size: clamp(13px, 3.5vw, 15.5px) !important; line-height: 1.48 !important; }
     .message-closing-quote { font-size: clamp(12.5px, 3.3vw, 14.5px) !important; line-height: 1.55 !important; }
 
-    .event-day-pill, .grand-crown-ribbon { display: none !important; }
+    .event-day-pill, .grand-crown-ribbon, .story-ca-badge { display: none !important; }
+    .reveal-date-big {
+      color: #6B0F2B !important;
+      -webkit-text-fill-color: #6B0F2B !important;
+      background: none !important;
+    }
     .event-art-frame {
       width: 100% !important;
       height: clamp(190px, 50vw, 235px) !important;
@@ -232,12 +264,8 @@
   <div id="entranceOverlay" class="entrance-overlay" role="dialog" aria-modal="true"
     aria-label="Wedding Invitation Intro Video">
     <div class="entrance-video-stage" id="entranceVideoStage" style="background: #FDF8EC;">
-      <video id="entranceVideo" class="entrance-video-el" src="./Assets/final-video-intro-use-only-4-sec.mp4#t=0.001"
-        playsinline webkit-playsinline preload="auto" muted></video>
-      <div id="envelope-top-blessing" style="position:absolute;top:14%;left:0;right:0;z-index:3;text-align:center;pointer-events:none;padding:0 16px;">
-        <p style="margin:0;font-family:'Noto Serif Devanagari',serif;font-weight:800;font-size:clamp(11px,3vw,13.5px);color:#5E222F;letter-spacing:0.12em;text-shadow:0 1px 4px rgba(255,255,255,0.95);">॥ श्री गणेशाय नमः ॥</p>
-        <p style="margin:3px 0 0;font-family:'Noto Serif Devanagari',serif;font-weight:700;font-size:clamp(10.5px,2.8vw,12.5px);color:#7A4B1A;letter-spacing:0.1em;text-shadow:0 1px 4px rgba(255,255,255,0.95);">॥ श्री महावीराय नमः ॥</p>
-      </div>
+      <video id="entranceVideo" class="entrance-video-el" src="./Assets/final-video-intro-use-only-4-sec.mp4"
+        poster="./Assets/intro-poster.webp" playsinline webkit-playsinline preload="auto" muted></video>
       <div class="entrance-tap-wrap" id="entranceTapWrap" style="align-items:flex-end;padding-bottom:14%;">
         <div class="entrance-tap-pill" data-i18n="entrancePrompt">Tap to open</div>
       </div>
@@ -286,16 +314,16 @@
             <p class="hero-invitation-text hero-line hero-line-7" data-i18n="heroFamiliesText">
               Together with their families
             </p>
-
-            <a href="#message" class="scroll-cue hero-line hero-line-8" aria-label="Scroll down to invitation message">
-              <span class="scroll-cue-text" data-i18n="scrollCueText">Scroll To Celebrate</span>
-              <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </a>
           </div>
         </div>
+
+        <a href="#message" class="scroll-cue hero-line hero-line-8" aria-label="Scroll down to invitation message">
+          <span class="scroll-cue-text" data-i18n="scrollCueText">Scroll To Celebrate</span>
+          <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </a>
       </div>
     </section>
 
@@ -349,7 +377,7 @@
             </div>
 
             <!-- Auspicious Muhurat Line & Closing Quote -->
-            <p class="message-auspicious-date" data-i18n="messageAuspiciousDate" style="font-family: var(--font-serif); font-size: clamp(11.5px, 2.6cqw, 13.5px); color: var(--color-wine); font-weight: 600; margin: 4px 0 6px;">
+            <p class="message-auspicious-date" data-i18n="messageAuspiciousDate" style="font-size: clamp(11.5px, 2.6cqw, 13.5px); color: var(--color-wine); font-weight: 700; margin: 4px 0 6px;">
               सोमवार, 11 जनवरी 2027
             </p>
 
@@ -624,7 +652,7 @@
                     </div>
                   </div>
                   <div class="event-cta-row">
-                    <a href="https://www.google.com/maps/search/?api=1&amp;query=35+Sachiwalaya+Colony+Barkat+Nagar+Tonk+Phatak+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-event btn-map">
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=35+Sachivalaya+Colony+Gali+No+9+Barkat+Nagar+Tonk+Phatak+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-event btn-map">
                       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                       <span data-i18n="btnViewLocation">लोकेशन देखें</span>
                     </a>
@@ -664,7 +692,7 @@
                     </div>
                   </div>
                   <div class="event-cta-row">
-                    <a href="https://www.google.com/maps/search/?api=1&amp;query=35+Sachiwalaya+Colony+Barkat+Nagar+Tonk+Phatak+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-event btn-map">
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=35+Sachivalaya+Colony+Gali+No+9+Barkat+Nagar+Tonk+Phatak+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-event btn-map">
                       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                       <span data-i18n="btnViewLocation">लोकेशन देखें</span>
                     </a>
@@ -994,7 +1022,7 @@
 
               <div class="fam-box">
                 <span class="fam-box-title" data-i18n="uttarTitle">✦ उत्तराकांक्षी ✦</span>
-                <p class="fam-box-names" data-i18n="uttarNames">सुमन – अजीत<br>रेखा – राजेश सेठी</p>
+                <p class="fam-box-names" data-i18n="uttarNames">सुमन – अजीत सेठी<br>रेखा – राजेश सेठी</p>
               </div>
 
               <div class="fam-box">
@@ -1010,7 +1038,7 @@
               <div class="fam-box">
                 <span class="fam-box-title" data-i18n="brideFirmsHeader">✦ प्रतिष्ठान ✦</span>
                 <div class="firm-cards-grid">
-                  <div class="firm-item-card"><span class="firm-item-name">चक्षन ज्वेल्स</span></div>
+                  <div class="firm-item-card"><span class="firm-item-name" data-i18n="firmName">चक्षन ज्वेल्स</span></div>
                 </div>
               </div>
 
@@ -1069,13 +1097,6 @@
           </div>
         </div>
 
-        <!-- Lower Centre Zone -->
-        <div class="lower-center-zone reveal stagger-3">
-          <p class="shubhsites-credit">
-            Crafted with Love by <a href="https://invcraftmedia.com/" target="_blank" rel="noopener noreferrer"
-              class="shubhsites-link">InvCraft Media</a>
-          </p>
-        </div>
       </div>
     </section>
 
