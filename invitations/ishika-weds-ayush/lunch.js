@@ -56,7 +56,11 @@
  }
  const sectionObserver=new IntersectionObserver(entries=>{for(const entry of entries){inView=entry.isIntersecting;section.classList.toggle('in-view',inView);if(ready)startButterflies()}},{threshold:.05});sectionObserver.observe(section);
  document.addEventListener('visibilitychange',startButterflies);
- load().catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
+ if (typeof window.whenSectionNear==='function' && section.id!=='welcome-lunch') {
+  window.whenSectionNear(section).then(()=>load()).catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
+ } else {
+  load().catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
+ }
  }
  ['welcome-lunch','ev-mayra-bride'].forEach(id=>initLunchSection(document.getElementById(id)));
 })();

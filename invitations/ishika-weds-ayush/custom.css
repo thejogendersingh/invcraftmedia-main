@@ -1,7 +1,18 @@
 /* Ishika & Ayush Ji (#JashnEIshqa) — Exact Aisha-Rithik Hero Proportions, Seamless Blend & Creative Family Layout */
 html, body {
-  overflow-x: hidden;
+  overflow-x: clip;
   touch-action: pan-y;
+}
+.welcome-lunch,
+.carnival,
+.curtain-sequence,
+.varmala,
+.ia-ev-page,
+.countdown-section,
+.ia-families,
+.location-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }
 #design.opened #envelope-screen {
   pointer-events: none !important;

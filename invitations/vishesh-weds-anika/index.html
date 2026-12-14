@@ -2428,23 +2428,22 @@
             }
         }
 
+        let gateOpening = false;
         function handleGateOpen(e) {
-            if (mainRevealed) return;
+            if (mainRevealed || gateOpening) return;
+            gateOpening = true;
             gate.classList.add('is-opening');
             playOverlay.classList.add('hidden');
-            window.setTimeout(revealMain, 7500);
+            window.setTimeout(revealMain, 9500);
             try {
-                entryVideo.muted = false;
+                entryVideo.muted = true;
+                entryVideo.currentTime = 0;
                 const p = entryVideo.play();
                 if (p && p.catch) {
-                    p.catch(() => {
-                        entryVideo.muted = true;
-                        entryVideo.play().catch(() => revealMain());
-                    });
+                    p.catch(() => revealMain());
                 }
             } catch (err) {
-                entryVideo.muted = true;
-                try { entryVideo.play().catch(() => revealMain()); } catch (e2) { revealMain(); }
+                revealMain();
             }
             startBgMusic();
         }

@@ -15,6 +15,7 @@
   let resumeAfterHidden = false;
   let flipTimer = 0;
   let returnTimer = 0;
+  let didInitialSeek = false;
 
   function ensurePlayer() {
     if (ytPlayer) return;
@@ -52,7 +53,16 @@
             }
           },
           onStateChange: (e) => {
-            if (window.YT && e.data === window.YT.PlayerState.ENDED) {
+            if (!window.YT) return;
+            if (e.data === window.YT.PlayerState.PLAYING && !didInitialSeek) {
+              didInitialSeek = true;
+              try {
+                if (e.target.getCurrentTime() < START_SEC - 0.5) {
+                  e.target.seekTo(START_SEC, true);
+                }
+              } catch (_) {}
+            }
+            if (e.data === window.YT.PlayerState.ENDED) {
               e.target.seekTo(START_SEC, true);
               e.target.playVideo();
             }

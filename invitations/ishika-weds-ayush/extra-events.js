@@ -117,17 +117,27 @@
     if (!section) continue;
     const container = section.querySelector('.ia-ev-bg-layers');
     if (!container) continue;
-    container.innerHTML = '';
 
-    for (const [src, box, z, kind, delay, extra] of layers) {
-      const el = makeLayer(src, box, z, kind, delay, extra);
-      container.appendChild(el);
-      if (kind === 'fixed' || reduced) {
-        el.classList.add('arrived');
-      } else {
-        revealObserver.observe(el);
+    const mount = () => {
+      if (container.dataset.mounted === '1') return;
+      container.dataset.mounted = '1';
+      container.innerHTML = '';
+      for (const [src, box, z, kind, delay, extra] of layers) {
+        const el = makeLayer(src, box, z, kind, delay, extra);
+        container.appendChild(el);
+        if (kind === 'fixed' || reduced) {
+          el.classList.add('arrived');
+        } else {
+          revealObserver.observe(el);
+        }
       }
+      sectionObserver.observe(section);
+    };
+
+    if (typeof window.whenSectionNear === 'function') {
+      window.whenSectionNear(section).then(mount);
+    } else {
+      mount();
     }
-    sectionObserver.observe(section);
   }
 })();
