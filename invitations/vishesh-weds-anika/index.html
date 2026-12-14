@@ -1297,10 +1297,8 @@
          1. INTRO ENTRY GATE (Peacock Royal Video Gate)
     ═══════════════════════════════════════════ -->
     <div id="entry-gate">
-        <video id="entry-video" playsinline webkit-playsinline muted preload="auto" poster="assets/intro-poster.jpg"
-            disablePictureInPicture>
-            <source src="assets/intro-video.mp4#t=0.001" type="video/mp4">
-        </video>
+        <video id="entry-video" src="assets/intro-video.mp4" playsinline webkit-playsinline muted preload="auto"
+            poster="assets/intro-poster.jpg" disablePictureInPicture></video>
         <div id="play-overlay">
             <div class="recipient-card" aria-labelledby="recipient-name">
                 <img class="va-monogram-logo va-monogram-gate" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram">
@@ -2434,10 +2432,9 @@
             gateOpening = true;
             gate.classList.add('is-opening');
             playOverlay.classList.add('hidden');
-            window.setTimeout(revealMain, 9500);
+            window.setTimeout(revealMain, 7500);
             try {
                 entryVideo.muted = true;
-                entryVideo.currentTime = 0;
                 const p = entryVideo.play();
                 if (p && p.catch) {
                     p.catch(() => revealMain());
@@ -2449,6 +2446,10 @@
         }
 
         gate.addEventListener('click', handleGateOpen);
+        if (openInvitation) openInvitation.addEventListener('click', handleGateOpen);
+        entryVideo.addEventListener('timeupdate', () => {
+            if (!mainRevealed && entryVideo.currentTime >= 4.8) revealMain();
+        });
         entryVideo.addEventListener('ended', revealMain);
         document.body.style.overflow = 'hidden';
 
