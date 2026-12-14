@@ -10,14 +10,14 @@
   <link rel="stylesheet" href="styles.css?v=watermark-outfits-20261014">
   <link rel="stylesheet" href="lunch.css?v=watermark-outfits-20261014">
   <script src="app.js?v=watermark-outfits-20261014" defer></script>
-  <script src="lunch.js?v=watermark-outfits-20261014" defer></script><link rel="stylesheet" href="carnival.css?v=watermark-outfits-20261014"><script src="carnival.js?v=watermark-outfits-20261014" defer></script>
+  <script src="lunch.js?v=20261214e" defer></script><link rel="stylesheet" href="carnival.css?v=watermark-outfits-20261014"><script src="carnival.js?v=watermark-outfits-20261014" defer></script>
 <link rel="stylesheet" href="sangeet.css?v=watermark-outfits-20261014"><script src="sangeet.js?v=watermark-outfits-20261014" defer></script>
 <link rel="stylesheet" href="curtains.css?v=watermark-outfits-20261014"><script src="curtains.js?v=watermark-outfits-20261014" defer></script>
 <link rel="stylesheet" href="varmala.css?v=watermark-outfits-20261014"><script src="varmala.js?v=watermark-outfits-20261014" defer></script>
 <link rel="stylesheet" href="intro.css?v=watermark-outfits-20261014"><script src="intro.js?v=20261210h" defer></script>
-<link rel="stylesheet" href="countdown.css?v=watermark-outfits-20261014"><script src="countdown.js?v=watermark-outfits-20261014" defer></script>
-<link rel="stylesheet" href="wardrobe.css?v=watermark-outfits-20261014"><script src="wardrobe.js?v=20261211b" defer></script>
-<link rel="stylesheet" href="location.css?v=watermark-outfits-20261014"><script src="location.js?v=watermark-outfits-20261014" defer></script>
+<link rel="stylesheet" href="countdown.css?v=20261214b"><script src="countdown.js?v=20261214b" defer></script>
+<link rel="stylesheet" href="location.css?v=watermark-outfits-20261014"><script src="location.js?v=20261214b" defer></script>
+<script src="extra-events.js?v=20261214e" defer></script>
 <link rel="stylesheet" href="music.css?v=watermark-outfits-20261014"><script src="music.js?v=watermark-outfits-20261014" defer></script>
 <link rel="stylesheet" href="watermark.css?v=watermark-outfits-20261014">
 <link rel="stylesheet" href="watermark.css?v=watermark-outfits-20261014"><link rel="stylesheet" href="custom.css?v=20261211b"><script src="watermark.js?v=watermark-outfits-20261014" defer></script></head>
@@ -51,7 +51,7 @@
         <div id="parrot" class="parrot" aria-hidden="true"><canvas width="270" height="303"></canvas></div>
         <button id="venue" class="venue" aria-label="Reveal the venue. Shake your phone or tap here.">
           <img src="assets/text.png" alt="" class="venue-art">
-          <span class="venue-result" aria-hidden="true">Tileshra Nivas, Kerava Vaas, Ahore</span>
+          <span class="venue-result" aria-hidden="true">Nainchand Kothari Marg, Keravaas Lane, Nohra, Ahore</span>
         </button>
         <p id="venue-status" class="sr-only" role="status" aria-live="polite"></p>
       </section>
@@ -65,56 +65,100 @@
         </div>
       </section>
     </div>
-    <section id="welcome-lunch" class="welcome-lunch" aria-label="Mayra" hidden>
+    <!-- Event 1: Mayra (Groom Side) — 25 Jan -->
+    <section id="welcome-lunch" class="welcome-lunch" aria-label="Mayra Groom Side on 25 January" hidden>
       <div class="lunch-art" aria-hidden="true"></div>
       <div class="ia-event-overlay ia-event-overlay--lunch">
-        <h2 class="ia-ev-title">Mayra Ceremony</h2>
-        <p class="ia-ev-date">JAN 25 &amp; 26, 2027</p>
-        <p class="ia-ev-meta">Time: 10:00 AM onwards<br>Venue: Sanghvi Nohra, Ahore</p>
+        <h2 class="ia-ev-title">Mayra (Groom Side)</h2>
+        <p class="ia-ev-date">SOMVAR · 25 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 10:00 AM onwards<br>Venue: Sanghvi Nohra, Ahore, Rajasthan</p>
       </div>
       <div class="lunch-butterflies" aria-hidden="true"></div>
     </section>
-    <section id="carnival" class="carnival" aria-label="Haldi Carnival" hidden>
+
+    <!-- Event 2: Bandoli — 25 Jan (Multi-Layer Animated Scene) -->
+    <section id="ev-bandoli" class="ia-ev-page ia-ev-page--bandoli" aria-label="Bandoli on 25 January" hidden>
+      <div class="ia-ev-bg-layers" aria-hidden="true"></div>
+      <div class="ia-event-overlay ia-event-overlay--themed">
+        <span class="ia-ev-kicker">Shubh Bandoli</span>
+        <h2 class="ia-ev-title">Bandoli</h2>
+        <p class="ia-ev-date">SOMVAR · 25 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 8:00 PM onwards<br>Venue: Moti Nivas, Dera ki Seri, Ahore, Rajasthan</p>
+      </div>
+    </section>
+
+    <!-- Event 3: Mayra (Bride Side) — 26 Jan (Exact Same Garden Theme as Mayra Groom Side) -->
+    <section id="ev-mayra-bride" class="welcome-lunch ia-mayra-bride" aria-label="Mayra Bride Side on 26 January" hidden>
+      <div class="lunch-art" aria-hidden="true"></div>
+      <div class="ia-event-overlay ia-event-overlay--lunch">
+        <h2 class="ia-ev-title">Mayra (Bride Side)</h2>
+        <p class="ia-ev-date">MANGALVAR · 26 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 10:00 AM onwards<br>Venue: Sanghvi Nohra, Ahore, Rajasthan</p>
+      </div>
+      <div class="lunch-butterflies" aria-hidden="true"></div>
+    </section>
+
+    <!-- Event 4: Haldi Carnival — 26 Jan -->
+    <section id="carnival" class="carnival" aria-label="Haldi Carnival on 26 January" hidden>
       <div class="carnival-art" aria-hidden="true"></div><div class="carnival-clouds" aria-hidden="true"></div>
       <div class="ia-event-overlay ia-event-overlay--carnival">
         <h2 class="ia-ev-title">Haldi Carnival</h2>
-        <p class="ia-ev-date">JAN 26, 2027</p>
-        <p class="ia-ev-meta">Time: 1:00 PM onwards<br>Venue: Sanghvi Nohra, Ahore</p>
+        <p class="ia-ev-date">MANGALVAR · 26 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 1:00 PM onwards<br>Venue: Sanghvi Nohra, Ahore, Rajasthan</p>
       </div>
       <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="carnival-wave" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".008 .035" numOctaves="1" seed="8" result="wave"/><feDisplacementMap in="SourceGraphic" in2="wave" scale="3" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter></defs></svg>
     </section>
+
+    <!-- Event 5: Sangeet Sandhya — 26 Jan -->
     <div id="curtain-sequence" class="curtain-sequence" hidden>
       <div class="curtain-stage">
-    <section id="masquerade" class="masquerade" aria-label="Bandoli and Sangeet Sandhya" hidden>
+    <section id="masquerade" class="masquerade" aria-label="Sangeet Sandhya on 26 January" hidden>
       <div class="sangeet-art" aria-hidden="true"></div>
       <div class="ia-event-overlay ia-event-overlay--sangeet">
-        <h2 class="ia-ev-title">Bandoli &amp; Sangeet</h2>
-        <p class="ia-ev-date">JAN 25 &amp; 26, 2027</p>
-        <p class="ia-ev-meta">Time: 8:00 PM onwards<br>Venue: Moti Nivas &amp; Sanghvi Nohra</p>
+        <h2 class="ia-ev-title">Sangeet Sandhya</h2>
+        <p class="ia-ev-date">MANGALVAR · 26 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 8:00 PM onwards<br>Venue: Sanghvi Nohra, Ahore, Rajasthan</p>
       </div>
     </section>
         <div id="curtain-overlay" class="curtain-overlay" aria-hidden="true"></div>
-        <button class="curtain-skip" type="button">Open curtains and view Bandoli &amp; Sangeet</button>
+        <button class="curtain-skip" type="button">Open curtains and view Sangeet Sandhya</button>
       </div>
     </div>
-    <section id="varmala" class="varmala" aria-label="Baraat, Varmala and Hast Milaap" hidden>
+
+    <!-- Event 6: Baraat Prasthan — 27 Jan (Multi-Layer Animated Scene) -->
+    <section id="ev-baraat" class="ia-ev-page ia-ev-page--baraat" aria-label="Baraat Prasthan on 27 January" hidden>
+      <div class="ia-ev-bg-layers" aria-hidden="true"></div>
+      <div class="ia-event-overlay ia-event-overlay--themed">
+        <span class="ia-ev-kicker">Royal Procession</span>
+        <h2 class="ia-ev-title">Baraat Prasthan</h2>
+        <p class="ia-ev-date">BUDHWAR · 27 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 3:00 PM onwards<br>Venue: Moti Nivas, Dera ki Seri, Ahore, Rajasthan</p>
+      </div>
+    </section>
+
+    <!-- Event 7: Varmala — 27 Jan (Multi-Layer Animated Scene) -->
+    <section id="ev-varmala-ceremony" class="ia-ev-page ia-ev-page--varmala" aria-label="Varmala Ceremony on 27 January" hidden>
+      <div class="ia-ev-bg-layers" aria-hidden="true"></div>
+      <div class="ia-event-overlay ia-event-overlay--themed">
+        <span class="ia-ev-kicker">Jaimala Ceremony</span>
+        <h2 class="ia-ev-title">Varmala</h2>
+        <p class="ia-ev-date">BUDHWAR · 27 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 5:00 PM onwards<br>Venue: Sanghvi Nohra, Ahore, Rajasthan</p>
+      </div>
+    </section>
+
+    <!-- Event 8: Hast Milaap & Phere — 27 Jan -->
+    <section id="varmala" class="varmala" aria-label="Hast Milaap and Phere on 27 January" hidden>
       <div class="varmala-art" aria-hidden="true"><div class="varmala-fireworks-window"><video class="varmala-fireworks" muted loop playsinline preload="none" aria-hidden="true"></video></div></div>
       <div class="ia-event-overlay ia-event-overlay--varmala">
-        <h2 class="ia-ev-title">Wedding Vows</h2>
-        <p class="ia-ev-date">JAN 27, 2027</p>
-        <p class="ia-ev-meta">Baraat Aagman: 3:00 PM · Varmala: 5:00 PM · Phere: 6:30 PM<br>Venue: Tileshra Nivas, Kerava Vaas, Ahore</p>
+        <h2 class="ia-ev-title">Hast Milaap &amp; Phere</h2>
+        <p class="ia-ev-date">BUDHWAR · 27 JAN 2027</p>
+        <p class="ia-ev-meta">Time: 6:30 PM onwards<br>Venue: Nainchand Kothari Marg, Keravaas Lane, Nohra, Ahore</p>
       </div>
     </section>
     <section id="countdown" class="countdown-section" aria-label="Countdown to our wedding" hidden>
       <div class="countdown-art" role="timer" aria-live="off" aria-label="Time remaining until January 27, 2027 at 6:30 PM India time"></div>
       <div class="sr-only"><h2>We cannot wait to celebrate with you</h2><p>Hast Milaap &amp; Phere: January 27, 2027, 6:30 PM India time.</p></div>
-    </section>
-    <section id="wardrobe" class="wardrobe" aria-label="Wardrobe planner" hidden>
-      <div class="wardrobe-background" aria-hidden="true"></div>
-      <div class="wardrobe-decor" aria-hidden="true"></div>
-      <div class="wardrobe-carousel" aria-roledescription="carousel" aria-label="Outfits for our celebrations" tabindex="0"></div>
-      <nav class="wardrobe-controls" aria-label="Choose an outfit"><button type="button" class="wardrobe-prev" aria-label="Previous outfit">&lsaquo;</button><div class="wardrobe-dots"></div><button type="button" class="wardrobe-next" aria-label="Next outfit">&rsaquo;</button></nav>
-      <p class="wardrobe-status sr-only" aria-live="polite"></p>
     </section>
 
     <!-- Extra Family & Blessings Sections (Subtle Textured Background & Creative Editorial Layout) -->
@@ -139,7 +183,7 @@
 
           <div class="ia-fam-block">
             <p class="ia-fam-kicker">Samdhi Parivar</p>
-            <p class="ia-fam-text ia-fam-text--lead">Sha Kirthiji Kantilalji Kothari ke yahan se baarat aayegi</p>
+            <p class="ia-fam-text ia-fam-text--lead">Kothari Kirtikumarji Kantilalji Bagrecha Solanki ke yahan se baarat aayegi</p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
@@ -151,7 +195,7 @@
 
           <div class="ia-fam-block">
             <p class="ia-fam-kicker">With Blessings From</p>
-            <p class="ia-fam-text">Smt. Par Dadi, Sati Bai</p>
+            <p class="ia-fam-text">Smt. Sukhi Devi – Shri Vimalchandji Gatmalji Tileshra Mutha</p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
@@ -170,13 +214,13 @@
 
           <div class="ia-fam-block">
             <p class="ia-fam-kicker">Mayra Paksh</p>
-            <p class="ia-fam-text">Sha. Sumermalji, Futarmalji, Ambalalji, Jithendra Kumar, Rajendra Kumar, Naman, Pakshal, Jainam</p>
-            <p class="ia-name-footer">evam samast Kalujiwala Parivar, Mysore (Ahore, Rajasthan)</p>
+            <p class="ia-fam-text">Sha. Sumermalji, Futarmalji, Ambalalji, Jitendra Kumar, Rajendra Kumar, Naman, Pakshal, Jainam</p>
+            <p class="ia-name-footer">evam samast Kalujiwal Parivar (Fola Mutha), Mysore (Ahore, Rajasthan)</p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
           <div class="ia-fam-block">
-            <p class="ia-fam-kicker">Mayra Paksh (Groom Side)</p>
+            <p class="ia-fam-kicker">Nanihal Paksh</p>
             <p class="ia-fam-text">Shriman Sha. Shripalji, Mahavirji, Gautamji, Manishji, Kumarpalji, Shrenikji, Rishabji, Adarshji, Jaishikar</p>
             <p class="ia-name-footer">evam samast Jugrajji Phoolchandji Kothari (Talawat) Parivar, Ahore</p>
           </div>
@@ -195,40 +239,27 @@
 
           <div class="ia-fam-block">
             <p class="ia-fam-kicker">Awaiting Your Gracious Presence</p>
-            <div class="ia-name-grid ia-name-grid--3">
-              <span>Shantilalji</span><span>Sureshji</span><span>Parasmalji</span>
-              <span>Amratlalji</span><span>Vimalji</span><span>Mahendraji</span>
-              <span>Parasmalji</span><span>Mahendraji</span><span>Rameshji</span>
-              <span>Rajkumarji</span><span>Sanjay</span><span>Mahaveer</span>
-              <span>Vikram</span><span>Dinesh</span><span>Sripal</span>
-              <span>Raju</span><span>Nikin</span><span>Ashik</span>
-              <span>Chintu</span><span>Kunal</span><span>Naman</span>
-              <span>Tushar</span><span>Daksh</span><span>Kanish</span>
-              <span>Rajveer</span><span>Aarav</span><span>Tubhyam</span>
-            </div>
+            <p class="ia-fam-text">
+              Shantilalji, Sureshji, Parasmalji, Amratlalji, Vimalji, Mahendraji, Parasmalji, Mahendraji, Rameshji, Rajkumarji, Sanjay, Mahaveer, Vikram, Dinesh, Sripal, Raju, Nikin, Ashik, Chintu, Kunal, Naman, Tushar, Daksh, Kanish, Rajveer, Aarav, Tubhyam
+            </p>
             <p class="ia-name-footer">evam samast Tileshra Mutha Parivar (Ahore)</p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
           <div class="ia-fam-block">
             <p class="ia-fam-kicker">Warm Welcome</p>
-            <div class="ia-name-grid ia-name-grid--3">
-              <span>Sukhi Devi</span><span>Trishla Devi</span><span>Nirmala Devi</span>
-              <span>Samta</span><span>Mamta</span><span>Dolly</span>
-              <span>Neelam</span><span>Monica</span><span>Diksha</span>
-            </div>
+            <p class="ia-fam-text">
+              Sukhi Devi, Trishla Devi, Nirmala Devi, Samta, Mamta, Dolly, Neelam, Monica, Diksha
+            </p>
             <p class="ia-name-footer">&amp; Tileshra Mutha Gruhini Family</p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
           <div class="ia-fam-block">
-            <p class="ia-fam-kicker">Choco Invites</p>
-            <div class="ia-name-grid ia-name-grid--3">
-              <span>Kunal</span><span>Dolly</span><span>Naman</span>
-              <span>Driti</span><span>Kashvi</span><span>Kanish</span>
-              <span>Aditi</span><span>Daksh</span><span>Rajveer</span>
-              <span>Aarav</span><span>Hitvi</span><span>Tubhyam</span>
-            </div>
+            <p class="ia-fam-kicker">Meethi Manuhar</p>
+            <p class="ia-fam-text">
+              Kunal, Dolly, Naman, Driti, Kashvi, Kanish, Aditi, Daksh, Rajveer, Aarav, Hitvi, Tubhyam
+            </p>
           </div>
           <div class="ia-divider" aria-hidden="true">✦</div>
 
@@ -247,16 +278,17 @@
 
     <section id="map-location" class="location-section" aria-label="Wedding venue and map location" hidden>
       <div class="location-art" aria-hidden="true"></div>
-      <a class="location-map-card location-fade" href="https://www.google.com/maps/search/?api=1&query=Ahore+Jalore+Rajasthan" target="_blank" rel="noopener noreferrer" aria-label="Open Tileshra Nivas, Ahore in Google Maps">
+      <p class="ia-location-families location-fade">Mutha's &amp; Kothari's</p>
+      <a class="location-map-card location-fade" href="https://www.google.com/maps/search/?api=1&query=Nainchand+Kothari+Marg+Keravaas+Lane+Nohra+Ahore+Rajasthan" target="_blank" rel="noopener noreferrer" aria-label="Open Nainchand Kothari Marg, Keravaas Lane, Nohra, Ahore in Google Maps">
         <div class="location-card-header">
           <span class="location-faces" aria-hidden="true"><img src="assets/optimized/location/guy-face.webp" alt=""><img src="assets/optimized/location/girl-face.webp" alt=""></span>
-          <span class="location-card-title"><small>Meet us here</small><strong>Tileshra Nivas, Ahore</strong></span>
+          <span class="location-card-title"><small>Meet us here</small><strong>Nainchand Kothari Marg - Keravaas Lane, Nohra</strong></span>
           <img class="location-building-sticker" src="assets/optimized/location/building-sticker.webp" alt="" aria-hidden="true">
         </div>
-        <img class="location-map-image" src="assets/optimized/location/resort-map.webp" alt="Illustrated map of Ahore, Rajasthan">
+        <img class="location-map-image" src="assets/optimized/location/resort-map.webp" alt="Illustrated map of Nainchand Kothari Marg, Keravaas Lane, Nohra, Ahore">
       </a>
-      <a class="location-link location-fade" href="https://www.google.com/maps/search/?api=1&query=Ahore+Jalore+Rajasthan" target="_blank" rel="noopener noreferrer">Click here for Location <span aria-hidden="true">↗</span></a>
-      <div class="sr-only"><h2>Warm Regards</h2><p>Tileshra Mutha &amp; Kothari Families · Ahore, Rajasthan.</p></div>
+      <a class="location-link location-fade" href="https://www.google.com/maps/search/?api=1&query=Nainchand+Kothari+Marg+Keravaas+Lane+Nohra+Ahore+Rajasthan" target="_blank" rel="noopener noreferrer">Click here for Location <span aria-hidden="true">↗</span></a>
+      <div class="sr-only"><h2>Warm Regards</h2><p>Tileshra Mutha &amp; Kothari Families · Nainchand Kothari Marg, Keravaas Lane, Nohra, Ahore, Rajasthan.</p></div>
     </section>
   </main>
   <video id="parrot-video" src="assets/parrot.mp4" muted playsinline preload="metadata" aria-hidden="true" style="position:fixed;width:1px;height:1px;opacity:.001;pointer-events:none;bottom:0;left:0"></video>

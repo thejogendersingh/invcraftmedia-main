@@ -31,7 +31,7 @@ const CONFIG = {
     native: "Kawad Family, Madanganj-Kishangarh",
     tagline: "Kawad Family",
     bio: "His steadfast anchor, warmest smile, and constant support in every walk of life.",
-    photo: "./Assets/groom-uditanshu.jpeg"
+    photo: "./Assets/groom-single.webp"
   },
 
   // Wedding Date & Time (Main Wedding — 11 Jan 2027, 2:30 PM IST)
@@ -70,7 +70,7 @@ const CONFIG = {
       venue: "35, Sachivalaya Colony, Gali No. 9, Barkat Nagar, Tonk Phatak, Jaipur",
       dressCode: "Traditional Festive Ethnic",
       desc: "Auspicious Ganpati Sthapana at residence.",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=35+Sachivalaya+Colony+Gali+No+9+Barkat+Nagar+Tonk+Phatak+Jaipur",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=26.8798807,75.7922561",
       image: "./Assets/Events/ganpati-event.png"
     },
     {
@@ -81,7 +81,7 @@ const CONFIG = {
       venue: "35, Sachivalaya Colony, Gali No. 9, Barkat Nagar, Tonk Phatak, Jaipur",
       dressCode: "Traditional Festive Ethnic",
       desc: "Traditional Chaak & Kalash ceremony at residence.",
-      mapUrl: "https://www.google.com/maps/search/?api=1&query=35+Sachivalaya+Colony+Gali+No+9+Barkat+Nagar+Tonk+Phatak+Jaipur",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=26.8798807,75.7922561",
       image: "./Assets/Events/mayra-event.webp"
     },
     {
@@ -344,11 +344,11 @@ const TRANSLATIONS = {
     brideNative: "",
     messageConnector: "संग",
     groomFullName: "आयुष्मान उदितांशु",
-    groomGrandparents: "(सुपौत्र: स्व. श्रीमती बिदामदेवी एवं स्व. श्री प्रेमचन्द जी सा. कवाड़)",
+    groomGrandparents: "(सुपौत्र: स्व. श्रीमती बिदामदेवी जी एवं स्व. श्री प्रेमचन्द जी सा. कवाड़)",
     groomLineage: "(सुपुत्र: श्रीमती बीना जी एवं श्री प्रदीप जी सा. कवाड़)",
     groomNative: "",
     messageAuspiciousDate: "सोमवार, 11 जनवरी 2027",
-    messageClosingQuote: "के शुभ विवाहोत्सव की सुमधुर बेला पर आपको सादर आमन्त्रित करते हैं।<br>कृपया पधारकर वर-वधू को अपना स्नेहाशीष प्रदान कर अनुग्रहित करें।",
+    messageClosingQuote: "के शुभ विवाहोत्सव की सुमधुर बेला पर आपको सादर आमन्त्रित करते हैं।<br>कृपया पधारकर वर-वधू को अपना स्नेहाशीष प्रदान कर हमें अनुग्रहित करें।",
 
     saveTheDateTag: "शुभ तिथि",
     countdownTitle: "पावन शुभ तिथि",
@@ -401,7 +401,7 @@ const TRANSLATIONS = {
     ev2Pill: "9 जनवरी 2027 • मेहंदी एवं गीत संगीत",
     ev2Title: "मेहंदी एवं गीत संगीत",
     ev2Date: "शनिवार, 9 जनवरी 2027",
-    ev2Time: "प्रातः 11:00 बजे · स्वरुचि भोज: दोपहर 12:30 बजे",
+    ev2Time: "प्रातः 11:00 बजे से · स्वरुचि भोज: दोपहर 12:30 बजे",
     ev2Venue: "D-15A, वर्धमान भवन, ज्योति नगर, विधानसभा के पास, लालकोठी, जयपुर",
     ev3Title: "हल्दी एवं कार्निवल",
     ev3Date: "रविवार, 10 जनवरी 2027",
@@ -417,7 +417,7 @@ const TRANSLATIONS = {
     ev5Venue: "महेश विहार, अजमेर रोड, मदनगंज-किशनगढ़",
     ev6Title: "संगीत संध्या",
     ev6Date: "रविवार, 10 जनवरी 2027",
-    ev6Time: "सायं 7:00 बजे<br>स्वरुचि भोज: सायं 6:15 बजे",
+    ev6Time: "सायं 7:00 बजे से<br>स्वरुचि भोज: सायं 6:15 बजे",
     ev6Venue: "महेश विहार, अजमेर रोड, मदनगंज-किशनगढ़",
     ev7Title: "बारात स्वागत",
     ev7Date: "सोमवार, 11 जनवरी 2027",

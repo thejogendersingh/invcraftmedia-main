@@ -1,6 +1,7 @@
 /* Native Welcome Lunch PSD layers, kept in their original stacking order. */
 (() => {
- const section=document.getElementById('welcome-lunch');
+ function initLunchSection(section) {
+ if (!section) return;
  const art=section.querySelector('.lunch-art');
  const reducedMotion=document.documentElement.classList.contains('reduce-motion');
  const trees=new Set([4,5,6,7,8,9,10,11,12,13]);
@@ -55,7 +56,9 @@
  }
  const sectionObserver=new IntersectionObserver(entries=>{for(const entry of entries){inView=entry.isIntersecting;section.classList.toggle('in-view',inView);if(ready)startButterflies()}},{threshold:.05});sectionObserver.observe(section);
  document.addEventListener('visibilitychange',startButterflies);
- load().catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable').classList.remove('sr-only')});
+ load().catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
+ }
+ ['welcome-lunch','ev-mayra-bride'].forEach(id=>initLunchSection(document.getElementById(id)));
 })();
 
 

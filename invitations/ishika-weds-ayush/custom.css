@@ -29,42 +29,45 @@
   position: absolute;
   left: 9%;
   right: 9%;
-  top: 15.5%;
+  top: 14.5%;
   z-index: 9;
   text-align: center;
   pointer-events: none;
 }
+.venue {
+  top: 55.4% !important;
+}
 .ia-bless-kicker {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 3cqw;
+  font-size: 3.35cqw;
   color: #bb541d;
   margin: 0 0 1.2cqw;
 }
 .ia-grandparents {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.05cqw;
+  font-size: 3.35cqw;
+  color: #427b30;
+  line-height: 1.32;
+  margin: 0 0 2.1cqw;
+}
+.ia-host-top {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 3.45cqw;
+  font-weight: 400;
+  letter-spacing: 0.045em;
+  color: #bb541d;
+  margin: 0 0 1.9cqw;
+}
+.ia-invite-sub {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 3.35cqw;
   color: #427b30;
   line-height: 1.32;
   margin: 0 0 2.3cqw;
 }
-.ia-host-top {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.1cqw;
-  font-weight: 400;
-  letter-spacing: 0.045em;
-  color: #bb541d;
-  margin: 0 0 2cqw;
-}
-.ia-invite-sub {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 3cqw;
-  color: #427b30;
-  line-height: 1.32;
-  margin: 0 0 2.6cqw;
-}
 .ia-couple-name {
   font-family: "Tempting", "Edwardian Script ITC", Georgia, cursive;
-  font-size: 5.2cqw;
+  font-size: 6cqw;
   font-weight: 400;
   line-height: 1.1;
   color: #bb541d;
@@ -72,7 +75,7 @@
 }
 .ia-weds {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 2.95cqw;
+  font-size: 3.25cqw;
   color: #427b30;
   margin: 0.9cqw 0;
 }
@@ -101,32 +104,49 @@
   pointer-events: none;
 }
 .ia-event-overlay--lunch {
-  top: 19.5%;
+  top: 25%;
   color: #780f32;
 }
 .ia-event-overlay--carnival {
-  top: 17.5%;
+  top: 23.5%;
   color: #780f32;
 }
 .ia-event-overlay--sangeet {
-  top: 34%;
+  top: 36%;
   color: #fff5de;
 }
 .ia-event-overlay--varmala {
-  top: 18.5%;
+  top: 24%;
   color: #780f32;
+}
+.ia-event-overlay--themed {
+  top: 19%;
+  left: 12%;
+  right: 12%;
+  color: #780f32;
+}
+.ia-ev-kicker {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(11.5px, 3.1cqw, 14px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #bb541d;
+  margin: 0 0 8px;
 }
 .ia-ev-title {
   font-family: "Tempting", "Edwardian Script ITC", Georgia, cursive;
-  font-size: clamp(27px, 7.6cqw, 35px);
+  font-size: clamp(23px, 6.4cqw, 30px);
   font-weight: 400;
-  line-height: 1.06;
-  margin: 0 0 5px;
+  line-height: 1.08;
+  margin: 0 0 8px;
 }
 .ia-event-overlay--lunch .ia-ev-title,
 .ia-event-overlay--carnival .ia-ev-title,
-.ia-event-overlay--varmala .ia-ev-title {
-  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.88);
+.ia-event-overlay--varmala .ia-ev-title,
+.ia-event-overlay--themed .ia-ev-title {
+  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.92);
 }
 .ia-event-overlay--sangeet .ia-ev-title {
   color: #fbe7bf;
@@ -134,22 +154,134 @@
 }
 .ia-ev-date {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(11.5px, 3cqw, 14px);
+  font-size: clamp(13px, 3.6cqw, 16px);
   font-weight: 700;
   letter-spacing: 0.08em;
   color: #bb541d;
-  margin: 0 0 3px;
+  margin: 0 0 6px;
 }
 .ia-event-overlay--sangeet .ia-ev-date {
   color: #f8dfb8;
 }
 .ia-ev-meta {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(10px, 2.5cqw, 12px);
+  font-size: clamp(12px, 3.2cqw, 14.5px);
   font-weight: 600;
-  line-height: 1.38;
+  line-height: 1.48;
   margin: 0;
 }
+
+/* Custom Mixed-Asset Standalone Event Pages (9:16) */
+.ia-ev-page {
+  position: relative;
+  z-index: 5;
+  aspect-ratio: 9 / 16;
+  width: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+  background-color: #f7f4e8;
+  --join: clamp(28px, 8vw, 40px);
+  margin-top: calc(-1 * var(--join));
+  mask-image: linear-gradient(transparent, #000 var(--join), #000 calc(100% - 34px), transparent);
+  -webkit-mask-image: linear-gradient(transparent, #000 var(--join), #000 calc(100% - 34px), transparent);
+}
+.ia-mayra-caricature {
+  position: absolute;
+  left: 50%;
+  bottom: 10%;
+  transform: translateX(-50%);
+  width: 68%;
+  max-width: 68%;
+  height: auto;
+  z-index: 55;
+  pointer-events: none;
+}
+.ia-ev-page[hidden] {
+  display: none !important;
+}
+.ia-ev-bg-layers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.ia-ev-base {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.96;
+}
+.ia-ml-layer {
+  position: absolute;
+  pointer-events: none;
+}
+.ia-ml-enter,
+.ia-ml-motion {
+  width: 100%;
+  height: 100%;
+}
+.ia-ml-layer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ia-ml-caricature img {
+  object-fit: contain;
+}
+.ia-ml-layer[data-enter="grow"] .ia-ml-enter {
+  opacity: 0;
+  transform: scale(0);
+  transform-origin: 50% 100%;
+}
+.ia-ml-layer[data-enter="fade"] .ia-ml-enter {
+  opacity: 0;
+}
+.ia-ml-layer[data-enter="bell"] .ia-ml-enter {
+  opacity: 0;
+  transform: translateY(-115%);
+  transform-origin: 50% 0%;
+}
+.ia-ml-layer[data-enter="grow"].arrived .ia-ml-enter {
+  animation: grow 1.35s cubic-bezier(0.2, 0.72, 0.25, 1) var(--delay, 0s) both;
+}
+.ia-ml-layer[data-enter="fade"].arrived .ia-ml-enter {
+  animation: fadeIn 1s ease var(--delay, 0s) both;
+}
+.ia-ml-layer[data-enter="bell"].arrived .ia-ml-enter {
+  animation: bellDrop 1.4s cubic-bezier(0.2, 0.75, 0.3, 1) var(--delay, 0s) both;
+}
+.ia-ml-sway .ia-ml-motion {
+  transform-origin: 50% 100%;
+  animation: iaCornerSway var(--period, 6s) ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.ia-ml-sway-top .ia-ml-motion {
+  transform-origin: 50% 0%;
+  animation: iaCornerSway var(--period, 6s) ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.ia-ml-bell .ia-ml-motion {
+  transform-origin: 50% 0%;
+  animation: iaBellSway 4.8s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.ia-ml-cloud-l .ia-ml-motion {
+  animation: iaCloudDriftR 22s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.ia-ml-cloud-r .ia-ml-motion {
+  animation: iaCloudDriftL 18s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.ia-ev-page.in-view .ia-ml-motion {
+  animation-play-state: running;
+}
+@keyframes iaCloudDriftL { from { transform: translateX(0); } to { transform: translateX(10%); } }
+@keyframes iaCloudDriftR { from { transform: translateX(0); } to { transform: translateX(-10%); } }
+@keyframes iaCornerSway { from { transform: rotate(-1.8deg); } to { transform: rotate(1.8deg); } }
 
 /* Wardrobe Function Titles (Replacing baked Aisha-Rithik title PNGs) */
 .ia-wardrobe-title {
@@ -188,6 +320,28 @@
 }
 .location-section {
   z-index: 8 !important;
+}
+.location-card-header {
+  flex-basis: 28% !important;
+}
+.location-card-title strong {
+  font-size: 2.15cqw !important;
+  line-height: 1.18 !important;
+}
+.ia-location-families {
+  position: absolute;
+  top: 25.5%;
+  left: 8%;
+  right: 8%;
+  z-index: 20;
+  margin: 0;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(16px, 4.4cqw, 21px);
+  font-weight: 500;
+  color: #bb541d;
+  letter-spacing: 0.02em;
+  pointer-events: none;
 }
 
 .ia-fam-layers {
@@ -285,17 +439,16 @@
 }
 .ia-fam-heading {
   font-family: "Tempting", Georgia, cursive;
-  font-size: clamp(23px, 6.7cqw, 31px);
+  font-size: clamp(22px, 6.1cqw, 29px);
   font-weight: 400;
   color: #780f32;
   margin: 0 0 6px;
-  line-height: 1.12;
-  white-space: nowrap;
+  line-height: 1.15;
 }
 .ia-fam-sub {
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
-  font-size: 11px;
+  font-size: 13.5px;
   color: #427b30;
   margin: 0 0 22px;
   letter-spacing: 0.02em;
@@ -326,7 +479,7 @@
 
 .ia-fam-kicker {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -335,7 +488,7 @@
 }
 .ia-fam-text {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.65;
   color: #3d1d22;
   margin: 0;
@@ -343,7 +496,7 @@
 .ia-fam-text--lead {
   font-style: italic;
   color: #427b30;
-  font-size: 12.5px;
+  font-size: 14.5px;
 }
 
 .ia-couple-list {
@@ -351,7 +504,7 @@
   flex-direction: column;
   gap: 8px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   color: #3d1d22;
 }
@@ -402,7 +555,7 @@
 }
 .ia-biz-name {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 600;
   color: #780f32;
   line-height: 1.3;
@@ -410,14 +563,14 @@
 .ia-biz-city {
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
-  font-size: 10.5px;
+  font-size: 12px;
   color: #427b30;
 }
 
 .ia-name-footer {
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
-  font-size: 11.5px;
+  font-size: 13px;
   color: #427b30;
   margin: 12px 0 0;
 }
