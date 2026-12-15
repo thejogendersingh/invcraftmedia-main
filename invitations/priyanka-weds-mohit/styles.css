@@ -456,36 +456,14 @@ body.gate-locked .paper-body {
 }
 
 .hero-names-block {
-  position: relative;
-  z-index: 1;
   text-align: center;
   margin-top: 6px;
-  padding: 18px 22px;
-}
-
-.hero-names-block::before {
-  content: "";
-  position: absolute;
-  inset: -14px -18px;
-  z-index: -1;
-  border-radius: 50%;
-  background: radial-gradient(
-    ellipse at center,
-    rgba(255, 249, 242, 0.78) 0%,
-    rgba(255, 249, 242, 0.56) 44%,
-    rgba(255, 249, 242, 0) 76%
-  );
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  -webkit-mask-image: radial-gradient(ellipse at center, #000 42%, transparent 78%);
-  mask-image: radial-gradient(ellipse at center, #000 42%, transparent 78%);
-  pointer-events: none;
 }
 
 .hero-welcome {
   font-size: 0.94rem;
   line-height: 1.5;
-  color: #6B1D30;
+  color: var(--ink);
   font-weight: 500;
   letter-spacing: 0.03em;
   margin-bottom: 12px;
@@ -1989,7 +1967,17 @@ html[lang="hi"] .swatch-hindi {
   gap: 4px;
 }
 
+.footer-studio-logo {
+  display: block;
+  width: 138px;
+  max-width: 60%;
+  height: auto;
+  margin: 18px auto 0;
+  opacity: 0.92;
+}
+
 .firm-card-full {
+
   grid-column: 1 / -1;
 }
 
