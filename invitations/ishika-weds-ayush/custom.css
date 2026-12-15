@@ -103,12 +103,13 @@ html, body {
   color: #427b30;
   margin: 0.9cqw 0;
 }
+.ia-bride-parents,
 .ia-groom-parents {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 2.85cqw;
   color: #427b30;
   line-height: 1.3;
-  margin: 1.4cqw 0 2cqw;
+  margin: 1cqw 0 1.6cqw;
 }
 .ia-hero-date-place {
   font-family: Georgia, "Times New Roman", serif;
@@ -354,7 +355,7 @@ html, body {
 }
 .ia-location-families {
   position: absolute;
-  top: 25.5%;
+  top: 24.4%;
   left: 8%;
   right: 8%;
   z-index: 20;
@@ -365,6 +366,21 @@ html, body {
   font-weight: 500;
   color: #bb541d;
   letter-spacing: 0.02em;
+  pointer-events: none;
+}
+.ia-location-hashtag {
+  position: absolute;
+  top: 29.4%;
+  left: 8%;
+  right: 8%;
+  z-index: 20;
+  margin: 0;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(12px, 3.2cqw, 15px);
+  font-weight: 600;
+  color: #780f32;
+  letter-spacing: 0.06em;
   pointer-events: none;
 }
 
