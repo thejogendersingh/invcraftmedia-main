@@ -1483,7 +1483,7 @@
                 </article>
 
                 <!-- 3. हलदातबान -->
-                <article class="wardrobe-card wardrobe-card--haldi reveal">
+                <article class="wardrobe-card wardrobe-card--haldi reveal" data-event-date="18">
                     <img src="assets/haldi-final.png" alt="हलदातबान" decoding="async">
                     <div class="wardrobe-card-copy">
                         <p class="wardrobe-day">सोमवार, 18 जनवरी 2027</p>
@@ -1495,7 +1495,7 @@
                 </article>
 
                 <!-- 4. तिलक समारोह -->
-                <article class="wardrobe-card wardrobe-card--wedding reveal">
+                <article class="wardrobe-card wardrobe-card--wedding reveal" data-event-date="18">
                     <img src="assets/funcation/tilak.png" alt="तिलक समारोह" decoding="async">
                     <div class="wardrobe-card-copy">
                         <p class="wardrobe-day">सोमवार, 18 जनवरी 2027</p>
@@ -1507,7 +1507,7 @@
                 </article>
 
                 <!-- 5. संगीत संध्या -->
-                <article class="wardrobe-card wardrobe-card--sangeet reveal">
+                <article class="wardrobe-card wardrobe-card--sangeet reveal" data-event-date="18">
                     <img src="assets/sangeet-wardrobe-bg.png" alt="संगीत संध्या" decoding="async">
                     <div class="wardrobe-card-copy">
                         <p class="wardrobe-day">सोमवार, 18 जनवरी 2027</p>
@@ -2616,6 +2616,14 @@
                 });
             }
             applyLang('hi');
+        })();
+
+        /* Alias Route Variant (/vishesh-weds-anika-2/ -> 14 & 19 Jan Functions Only) */
+        (function initAliasVariantFilter() {
+            const p = window.location.pathname.toLowerCase();
+            if (p.startsWith('/vishesh-weds-anika-2')) {
+                document.querySelectorAll('#events-section [data-event-date="18"]').forEach(el => el.remove());
+            }
         })();
     </script>
 </body>
