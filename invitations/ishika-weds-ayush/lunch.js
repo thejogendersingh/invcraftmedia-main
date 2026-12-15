@@ -39,9 +39,11 @@
   if(kind==='fixed')element.classList.add('arrived');else observer.observe(element);
  }
 
+ let loading=false;
  async function load(){
-  const response=await fetch('assets/optimized/lunch/manifest.json');if(!response.ok)throw new Error('Lunch artwork could not load');
-  const layers=await response.json();layers.forEach(addLayer);await Promise.all([...art.querySelectorAll('img')].map(im=>im.decode()));ready=true;section.dataset.ready='true';
+  if(ready||loading)return;loading=true;
+  const response=await fetch('assets/optimized/lunch/manifest.json');if(!response.ok){loading=false;throw new Error('Lunch artwork could not load');}
+  const layers=await response.json();art.replaceChildren();layers.forEach(addLayer);await Promise.all([...art.querySelectorAll('img')].map(im=>im.decode().catch(()=>{})));ready=true;loading=false;section.dataset.ready='true';
   prepareButterflies().catch(error=>console.error('Butterfly frames:',error));
  }
 
@@ -56,8 +58,13 @@
  }
  const sectionObserver=new IntersectionObserver(entries=>{for(const entry of entries){inView=entry.isIntersecting;section.classList.toggle('in-view',inView);if(ready)startButterflies()}},{threshold:.05});sectionObserver.observe(section);
  document.addEventListener('visibilitychange',startButterflies);
- if (typeof window.whenSectionNear==='function' && section.id!=='welcome-lunch') {
-  window.whenSectionNear(section).then(()=>load()).catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
+ if (section.id!=='welcome-lunch') {
+  new IntersectionObserver(entries=>{
+   for(const entry of entries){
+    if(entry.isIntersecting){load().catch(error=>console.error(error));}
+    else if(ready){art.replaceChildren();ready=false;loading=false;butterflyImage.removeAttribute('src');}
+   }
+  },{rootMargin:'1200px 0px'}).observe(section);
  } else {
   load().catch(error=>{console.error(error);section.dataset.error='true';section.querySelector('.lunch-readable')?.classList.remove('sr-only')});
  }

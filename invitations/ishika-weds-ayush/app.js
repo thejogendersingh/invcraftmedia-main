@@ -50,30 +50,10 @@ $('#venue').addEventListener('click',revealVenue);
 let lastMotion=null,lastShake=0,shakeCount=0;
 function onMotion(e){const a=e.accelerationIncludingGravity;if(!a||a.x===null)return;const now=performance.now();if(lastMotion){const delta=Math.abs(a.x-lastMotion.x)+Math.abs(a.y-lastMotion.y)+Math.abs(a.z-lastMotion.z);if(delta>24&&now-lastShake>180){shakeCount=now-lastShake<1300?shakeCount+1:1;lastShake=now;if(shakeCount>=2)revealVenue()}}lastMotion={x:a.x,y:a.y,z:a.z}}
 async function setupMotion(){try{if(typeof DeviceMotionEvent==='undefined')return;if(typeof DeviceMotionEvent.requestPermission==='function'){const granted=await DeviceMotionEvent.requestPermission();if(granted!=='granted')return}window.addEventListener('devicemotion',onMotion,{passive:true})}catch{/* The venue button remains available if the browser denies motion access. */}}
-const video=$('#parrot-video'),bird=$('#parrot canvas'),bc=bird.getContext('2d',{willReadFrequently:true});let videoDrawPending=false;
-function drawBird(){
- if(video.readyState<2)return;
- const w=bird.width,h=bird.height;
- bc.clearRect(0,0,w,h);bc.drawImage(video,500,45,900,1010,0,0,w,h);
- const frame=bc.getImageData(0,0,w,h),d=frame.data;
- // Remove only neutral background pixels connected to the border. This handles
- // both white footage and black decoder padding without cutting out the eye.
- const seen=new Uint8Array(w*h),queue=new Int32Array(w*h);let head=0,tail=0;
- function visit(n){if(n<0||n>=w*h||seen[n])return;seen[n]=1;const i=n*4,lo=Math.min(d[i],d[i+1],d[i+2]),hi=Math.max(d[i],d[i+1],d[i+2]);if(d[i+3]===0||(lo>200&&hi-lo<48)||(hi<48&&hi-lo<20)){queue[tail++]=n;d[i+3]=0}}
- for(let x=0;x<w;x++){visit(x);visit((h-1)*w+x)}for(let y=0;y<h;y++){visit(y*w);visit(y*w+w-1)}
- while(head<tail){const n=queue[head++],x=n%w;if(x)visit(n-1);if(x<w-1)visit(n+1);visit(n-w);visit(n+w)}
- // Do not replace the original transparent parrot with a blank decoded frame.
- let visible=0;for(let i=3;i<d.length;i+=4)if(d[i]>0)visible++;
- if(visible<w*h*.02){bc.clearRect(0,0,w,h);return}
- bc.putImageData(frame,0,0);$('#parrot').classList.add('ready');$('#static-parrot')?.classList.add('video-replaced');
-}
-let birdVisible=true,lastBirdFrame=0;
-new IntersectionObserver(entries=>{birdVisible=entries[0].isIntersecting;document.getElementById('design').classList.toggle('offscreen',!birdVisible);if(!birdVisible)video.pause()}).observe(document.getElementById('design'));
-function birdFrame(now=0){if(!opened||reduced||!birdVisible)return;if(now-lastBirdFrame>=50){drawBird();lastBirdFrame=now}if(!video.paused)requestAnimationFrame(birdFrame)}
-function startParrot(){if(reduced){video.currentTime=.1;return}video.play().then(()=>{birdFrame();video.addEventListener('ended',()=>{drawBird()},{once:true})}).catch(()=>{video.currentTime=.1;video.addEventListener('seeked',drawBird,{once:true})})}
-video.addEventListener('seeked',()=>{videoDrawPending=false;drawBird()});
+const video=$('#parrot-video');
+function startParrot(){$('#parrot')?.classList.add('ready')}
 let scrollScheduled=false;
-window.addEventListener('scroll',()=>{if(!opened||reduced||!birdVisible||scrollScheduled)return;scrollScheduled=true;requestAnimationFrame(()=>{scrollScheduled=false;const rect=$('.invitation').getBoundingClientRect(),distance=Math.max(1,rect.height-innerHeight),progress=Math.max(0,Math.min(1,-rect.top/distance));$('#parrot').style.setProperty('--parrot-scroll',`${progress*-14}px`)})},{passive:true});
+window.addEventListener('scroll',()=>{if(!opened||reduced||scrollScheduled)return;scrollScheduled=true;requestAnimationFrame(()=>{scrollScheduled=false;const rect=$('.invitation').getBoundingClientRect(),distance=Math.max(1,rect.height-innerHeight),progress=Math.max(0,Math.min(1,-rect.top/distance));$('#parrot')?.style.setProperty('--parrot-scroll',`${progress*-14}px`)})},{passive:true});
 
 
 

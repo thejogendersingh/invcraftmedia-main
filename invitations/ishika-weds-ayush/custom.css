@@ -3,17 +3,6 @@ html, body {
   overflow-x: clip;
   touch-action: pan-y;
 }
-.welcome-lunch,
-.carnival,
-.curtain-sequence,
-.varmala,
-.ia-ev-page,
-.countdown-section,
-.ia-families,
-.location-section {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 720px;
-}
 #design.opened #envelope-screen {
   pointer-events: none !important;
   visibility: hidden !important;

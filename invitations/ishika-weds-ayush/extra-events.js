@@ -134,10 +134,17 @@
       sectionObserver.observe(section);
     };
 
-    if (typeof window.whenSectionNear === 'function') {
-      window.whenSectionNear(section).then(mount);
-    } else {
-      mount();
-    }
+    const unmount = () => {
+      if (container.dataset.mounted !== '1') return;
+      container.dataset.mounted = '0';
+      container.replaceChildren();
+    };
+
+    new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) mount();
+        else unmount();
+      }
+    }, { rootMargin: '1200px 0px' }).observe(section);
   }
 })();
