@@ -1030,13 +1030,19 @@
             pointer-events: none;
             user-select: none;
         }
+        #play-overlay {
+            padding: max(1rem, env(safe-area-inset-top)) 1rem max(1.6rem, env(safe-area-inset-bottom)) !important;
+            justify-content: space-between !important;
+        }
         .recipient-card {
             display: flex !important;
             flex-direction: column !important;
             align-items: center !important;
             justify-content: center !important;
-            gap: 6px !important;
-            padding: 1.4rem 1.2rem !important;
+            gap: 3px !important;
+            padding: 0.65rem 1rem !important;
+            max-width: 84vw !important;
+            margin-top: 0.25rem !important;
         }
         .recipient-card > * {
             position: static !important;
@@ -1047,29 +1053,29 @@
         .recipient-dear,
         .recipient-message {
             font-family: 'Noto Serif Devanagari', 'Gotu', serif !important;
-            line-height: 1.45 !important;
+            font-size: clamp(0.76rem, 2.3vw, 0.88rem) !important;
+            line-height: 1.35 !important;
         }
         .recipient-name {
             font-family: 'Noto Serif Devanagari', 'Gotu', serif !important;
-            font-size: clamp(1.1rem, 3.8vw, 1.4rem) !important;
+            font-size: clamp(0.95rem, 3.2vw, 1.2rem) !important;
             font-weight: 700 !important;
-            line-height: 1.35 !important;
+            line-height: 1.3 !important;
             color: #7A4B1A !important;
-            margin: 2px 0 !important;
+            margin: 1px 0 !important;
         }
         .recipient-couple {
             display: block !important;
-            margin-top: 6px !important;
+            margin-top: 3px !important;
             font-family: 'Yatra One', 'Noto Serif Devanagari', serif !important;
-            font-size: clamp(1.75rem, 6.4vw, 2.35rem) !important;
+            font-size: clamp(1.4rem, 5.2vw, 1.9rem) !important;
             font-weight: 400 !important;
             color: #6B1226 !important;
-            line-height: 1.28 !important;
+            line-height: 1.22 !important;
         }
-        .va-monogram-gate {
-            width: clamp(84px, 22vw, 112px);
-            margin-bottom: 6px !important;
-            filter: drop-shadow(0 3px 10px rgba(94, 22, 36, 0.22));
+        .va-monogram-hero {
+            width: clamp(86px, 23vw, 114px);
+            margin: 12px auto 0 !important;
         }
         .va-monogram-section {
             width: clamp(68px, 18vw, 92px);
@@ -1156,16 +1162,19 @@
         }
 
         #hero .family-line {
-            font-family: 'Noto Serif Devanagari', serif !important;
-            font-size: clamp(0.82rem, 2.4vw, 0.94rem) !important;
-            font-weight: 600 !important;
+            font-family: 'Noto Serif Devanagari', Georgia, serif !important;
+            font-size: clamp(0.76rem, 2.2vw, 0.88rem) !important;
+            font-weight: 500 !important;
+            text-transform: none !important;
+            font-variant: normal !important;
+            letter-spacing: 0.01em !important;
             color: #2E1118 !important;
             -webkit-text-fill-color: #2E1118 !important;
             background: none !important;
             text-shadow: none !important;
             filter: none !important;
             opacity: 1 !important;
-            line-height: 1.55 !important;
+            line-height: 1.5 !important;
         }
 
         #hero .ampersand-wrap {
@@ -1301,12 +1310,11 @@
             poster="assets/intro-poster.jpg" disablePictureInPicture></video>
         <div id="play-overlay">
             <div class="recipient-card" aria-labelledby="recipient-name">
-                <img class="va-monogram-logo va-monogram-gate" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram">
                 <p class="recipient-kicker" data-i18n="gateKicker">सादर आमंत्रण</p>
                 <div class="recipient-flourish" aria-hidden="true">&#10022;</div>
                 <p class="recipient-dear" data-i18n="gateDear">सपरिवार पधारने हेतु</p>
                 <strong class="recipient-name" id="recipient-name" data-i18n="gateFamily">हमारे प्रिय परिजन एवं मित्रगण</strong>
-                <p class="recipient-message"><span data-i18n="gateMsg">शुभ परिणय उत्सव</span><span class="recipient-couple" data-i18n="gateCouple">विशेष एवं अनिका</span></p>
+                <p class="recipient-message"><span data-i18n="gateMsg">शुभ परिणय उत्सव</span><span class="recipient-couple" data-i18n="gateCouple">विशेष संग अनिका</span></p>
             </div>
             <button class="open-invitation" id="open-invitation" type="button" data-i18n="gateOpen">खोलने के लिए टैप करें</button>
         </div>
@@ -1337,9 +1345,9 @@
                 <div class="card-corner br"></div>
 
                 <img class="ganesh-icon" src="assets/vinayak.png" alt="Shri Vinayak" loading="eager">
-                <p class="ganesh-invocation" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+                <p class="ganesh-invocation" lang="hi" data-i18n="heroGanesh">॥ श्री गणेशाय नमः ॥</p>
 
-                <p class="blessings-text" lang="hi" style="font-family:'Noto Serif Devanagari',serif;line-height:1.55;">
+                <p class="blessings-text" lang="hi" data-i18n="heroBlessing" style="font-family:'Noto Serif Devanagari',serif;line-height:1.55;">
                     स्नेही स्वजन,<br>
                     परमपिता परमेश्वर एवं गुरूदेव जी महाराज के आशीर्वाद से हमारे लाड़ले...
                 </p>
@@ -1348,7 +1356,7 @@
                 <div class="couple-block" data-person="groom">
                     <span class="couple-name" data-i18n="heroGroomName">हृदयांश विशेष</span>
                     <p class="family-line" lang="hi" data-i18n="heroGroomFamily">
-                        सुपौत्र : स्मृतिशेष श्रीमती शकुंतला देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>
+                        सुपौत्र : स्मृतिशेष श्रीमती आशा देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>
                         सुपुत्र : प्रमोदनी–विधानचंद अग्रवाल, केवलारी, जिला-सिवनी (म.प्र.)
                     </p>
                 </div>
@@ -1370,6 +1378,7 @@
                         सुपुत्री : श्रीमती अनीता–शाहजी श्री अविनाश जी अग्रवाल, सिरोंज, जिला-विदिशा (म.प्र.)
                     </p>
                 </div>
+                <img class="va-monogram-logo va-monogram-hero" src="assets/va-monogram-logo.webp" alt="V &amp; A Monogram">
             </div>
 
             <div class="scroll-cue">
@@ -1444,8 +1453,8 @@
         <section id="events-section" aria-labelledby="events-heading">
             <div class="section-texture section-texture--events" aria-hidden="true"></div>
             <div class="text-center reveal" style="margin-bottom:3rem;">
-                <span class="section-label">संस्कार बेलाएँ</span>
-                <h2 id="events-heading" class="section-heading" style="color:var(--terracotta)">शुभ परिणय<br>कार्यक्रम
+                <span class="section-label" data-i18n="eventsLabel">संस्कार बेलाएँ</span>
+                <h2 id="events-heading" class="section-heading" style="color:var(--terracotta)" data-i18n="eventsHeading">शुभ परिणय<br>कार्यक्रम
                 </h2>
                 <div class="ornament mt-4">
                     <div class="ornament-line rev"></div>
@@ -1779,8 +1788,8 @@
 
                 <div class="royal-family-header" lang="hi" style="font-family:'Noto Serif Devanagari',serif;">
                     <span class="royal-family-crest" aria-hidden="true">✦</span>
-                    <h3 class="family-title">होटल पसरीचा - बैंक्वेट्स एंड लॉन्स</h3>
-                    <p class="family-subtitle">
+                    <h3 class="family-title" data-i18n="venueName">होटल पसरीचा - बैंक्वेट्स एंड लॉन्स</h3>
+                    <p class="family-subtitle" data-i18n="venueSub">
                         एकता मार्केट के पास, न्यू बायपास रोड,<br>
                         तिलहरी, जबलपुर (म.प्र.) · मो.: 70240-35577
                     </p>
@@ -2533,10 +2542,12 @@
                     gateDear: 'सपरिवार पधारने हेतु',
                     gateFamily: 'हमारे प्रिय परिजन एवं मित्रगण',
                     gateMsg: 'शुभ परिणय उत्सव',
-                    gateCouple: 'विशेष एवं अनिका',
+                    gateCouple: 'विशेष संग अनिका',
                     gateOpen: 'खोलने के लिए टैप करें',
+                    heroGanesh: '॥ श्री गणेशाय नमः ॥',
+                    heroBlessing: 'स्नेही स्वजन,<br>परमपिता परमेश्वर एवं गुरूदेव जी महाराज के आशीर्वाद से हमारे लाड़ले...',
                     heroGroomName: 'हृदयांश विशेष',
-                    heroGroomFamily: 'सुपौत्र : स्मृतिशेष श्रीमती शकुंतला देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>सुपुत्र : प्रमोदनी–विधानचंद अग्रवाल, केवलारी, जिला-सिवनी (म.प्र.)',
+                    heroGroomFamily: 'सुपौत्र : स्मृतिशेष श्रीमती आशा देवी–स्मृतिशेष श्री सत्यप्रकाश जी अग्रवाल<br>सुपुत्र : प्रमोदनी–विधानचंद अग्रवाल, केवलारी, जिला-सिवनी (म.प्र.)',
                     heroSang: 'संग',
                     heroBrideName: 'हृदयांशी अनिका',
                     heroBrideFamily: 'सुपौत्री : स्मृतिशेष श्रीमती शकुंतला देवी–शाहजी श्री अमरचंद जी अग्रवाल (एडवोकेट)<br>सुपुत्री : श्रीमती अनीता–शाहजी श्री अविनाश जी अग्रवाल, सिरोंज, जिला-विदिशा (म.प्र.)',
@@ -2549,10 +2560,14 @@
                     cdDays: 'दिन', cdHours: 'घंटे', cdMins: 'मिनट', cdSecs: 'सेकंड',
                     cdDone: 'शुभ उत्सव प्रारंभ!',
                     addCal: 'कैलेंडर में जोड़ें',
+                    eventsLabel: 'संस्कार बेलाएँ',
+                    eventsHeading: 'शुभ परिणय<br>कार्यक्रम',
                     famKicker: '॥ सप्रेम निमंत्रण ॥',
                     famHeading: 'हमारा परिवार',
                     venueKicker: 'विवाह स्थल',
                     venueHeading: 'शुभ स्थल एवं दिशा',
+                    venueName: 'होटल पसरीचा - बैंक्वेट्स एंड लॉन्स',
+                    venueSub: 'एकता मार्केट के पास, न्यू बायपास रोड,<br>तिलहरी, जबलपुर (म.प्र.) · मो.: 70240-35577',
                     getDir: 'दिशा देखें (Google Maps)',
                     footerGroom: 'विशेष', footerBride: 'अनिका',
                     footerStory: 'दो परिवारों का पावन मिलन, दो हृदयों का शुभ संगम।<br>आपकी स्नेहिल उपस्थिति के लिए हृदय से आभार।',
@@ -2564,10 +2579,12 @@
                     gateDear: 'Especially for',
                     gateFamily: 'Our Dear Family & Friends',
                     gateMsg: 'to celebrate the wedding of',
-                    gateCouple: 'Vishesh & Anika',
+                    gateCouple: 'Vishesh weds Anika',
                     gateOpen: 'Tap to open',
+                    heroGanesh: '|| Shri Ganeshay Namah ||',
+                    heroBlessing: 'Dear Loved Ones,<br>With the blessings of Almighty God &amp; Gurudev Ji Maharaj, we invite you to the wedding of our beloved...',
                     heroGroomName: 'Hridyansh Vishesh',
-                    heroGroomFamily: 'Grandson of Late Smt. Shakuntala Devi – Late Shri Satyaprakash Ji Agrawal<br>Son of Pramodani – Vidhanchand Agrawal, Keolari, Dist. Seoni (M.P.)',
+                    heroGroomFamily: 'Grandson of Late Smt. Asha Devi – Late Shri Satyaprakash Ji Agrawal<br>Son of Pramodani – Vidhanchand Agrawal, Keolari, Dist. Seoni (M.P.)',
                     heroSang: 'With',
                     heroBrideName: 'Hridyanshi Anika',
                     heroBrideFamily: 'Granddaughter of Late Smt. Shakuntala Devi – Shahji Shri Amarchand Ji Agrawal (Advocate)<br>Daughter of Smt. Anita – Shahji Shri Avinash Ji Agrawal, Sironj, Dist. Vidisha (M.P.)',
@@ -2580,10 +2597,14 @@
                     cdDays: 'Days', cdHours: 'Hours', cdMins: 'Minutes', cdSecs: 'Seconds',
                     cdDone: "We're celebrating!",
                     addCal: 'Add to Calendar',
+                    eventsLabel: 'Auspicious Ceremonies',
+                    eventsHeading: 'Wedding<br>Celebrations',
                     famKicker: 'With Love & Blessings',
                     famHeading: 'Our Family',
                     venueKicker: 'Wedding Destination',
                     venueHeading: 'Venue & Location',
+                    venueName: 'Hotel Pasricha - Banquets & Lawns',
+                    venueSub: 'Near Ekta Market, New Bypass Road,<br>Tilhari, Jabalpur (M.P.) · Mob.: 70240-35577',
                     getDir: 'Get Directions',
                     footerGroom: 'Vishesh', footerBride: 'Anika',
                     footerStory: 'Two families, one love story.<br>Thank you for being part of ours.',
@@ -2591,6 +2612,55 @@
                     nav: { hero: 'Home', 'scratch-reveal-section': 'Date', 'events-section': 'Events', 'family-section': 'Family', 'venue-section': 'Venue' }
                 }
             };
+            const eventListEl = document.querySelector('#events-section .event-list');
+            const familyCardEl = document.querySelector('#family-section .royal-family-card');
+            const isAlias2 = window.location.pathname.toLowerCase().startsWith('/vishesh-weds-anika-2');
+            if (isAlias2 && eventListEl) {
+                eventListEl.querySelectorAll('[data-event-date="18"]').forEach(el => el.remove());
+            }
+            const hiEventsHtml = eventListEl ? eventListEl.innerHTML : '';
+            const hiFamilyHtml = familyCardEl ? familyCardEl.innerHTML : '';
+
+            const enEventDefs = [
+                ['14', 'wardrobe-card--mehendi', 'assets/ganesh-sthpana.png', 'Thursday, 14 January 2027', 'Ganesh Pujan', '10:00 AM · Keolari', 'Keolari, Dist. Seoni (M.P.)'],
+                ['14', 'wardrobe-card--mehendi', 'assets/funcation/Blue-White Vyah Haath Ceremony Arch.png', 'Thursday, 14 January 2027', 'Vyav Haath', '03:00 PM · Keolari', 'Keolari, Dist. Seoni (M.P.)'],
+                ['18', 'wardrobe-card--haldi', 'assets/haldi-final.png', 'Monday, 18 January 2027', 'Haldaatbaan', '03:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
+                ['18', 'wardrobe-card--wedding', 'assets/funcation/tilak.png', 'Monday, 18 January 2027', 'Tilak Ceremony', '07:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
+                ['18', 'wardrobe-card--sangeet', 'assets/sangeet-wardrobe-bg.png', 'Monday, 18 January 2027', 'Sangeet Evening', '08:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--sangeet', 'assets/funcation/Phoolon Ki Holi Celebration Frame.png', 'Tuesday, 19 January 2027', 'Phoolon Ki Holi<br>(Carnival)', '09:00 AM · Jabalpur', 'Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--wedding', 'assets/funcation/chakbhat.png', 'Tuesday, 19 January 2027', 'Chakbhat', '12:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--wedding', 'assets/nikashi.png', 'Tuesday, 19 January 2027', 'Var Nikasi & Samela', 'Var Nikasi: 05:30 PM<br>Samela: 06:30 PM', 'Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--reception', 'assets/vivah.png', 'Tuesday, 19 January 2027', 'Aashirwad Ceremony', '08:00 PM onwards', 'Hotel Pasricha - Banquets & Lawns,<br>Tilhari, Jabalpur (M.P.)']
+            ];
+            const enEventsHtml = enEventDefs
+                .filter(([d]) => !isAlias2 || d !== '18')
+                .map(([d, cls, img, day, title, time, place]) =>
+                    `<article class="wardrobe-card ${cls} reveal revealed" data-event-date="${d}"><img src="${img}" alt="" decoding="async"><div class="wardrobe-card-copy"><p class="wardrobe-day">${day}</p><h3>${title}</h3><p class="wardrobe-theme">${time}</p><span class="wardrobe-divider" aria-hidden="true">✦</span><p class="wardrobe-time-text">${place}</p></div></article>`
+                ).join('');
+
+            const enFamilyHtml = `
+                <div class="royal-card-corner tl"></div><div class="royal-card-corner tr"></div><div class="royal-card-corner bl"></div><div class="royal-card-corner br"></div>
+                <div class="royal-family-header"><span class="royal-family-crest" aria-hidden="true">✦</span><h3 class="family-title">Agrawal Family</h3><p class="family-subtitle">Request the honour of your gracious presence and blessings for the newlyweds on this auspicious occasion.</p></div>
+                <div class="family-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Hosts (Vineet) ✦</span><div class="family-names-grid"><span class="family-name-item main">Pramodani – Vidhanchand Agrawal</span><span class="family-name-item">Sonam – Sunil Kumar Agrawal</span><span class="family-name-item">Shraddha – Late Surendra Kumar</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Darshanabhilashi ✦</span><div class="family-names-grid"><span class="family-name-item">Sushma – Manoj Garg</span><span class="family-name-item">Surekha – Mukesh Agrawal</span><span class="family-name-item">Sunita – Deepak Agrawal</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Warm Welcome ✦</span><div class="family-names-grid"><span class="family-name-item">Pallavi – Shubham</span><span class="family-name-item">Mrinali – Shivam</span><span class="family-name-item">Shruti – Prashant</span><span class="family-name-item">Late Riya – Sanyam</span><span class="family-name-item">Nancy – Samay</span><span class="family-name-item">Saksham · Srijan</span><span class="family-name-item">Srishti · Samriddhi</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Maternal Family (Nanihal) ✦</span><div class="family-names-grid"><span class="family-name-item main">Smt. Girija Bai Agrawal (Naniji)</span><span class="family-name-item">Rajshri – Satyanarayan Agrawal</span><span class="family-name-item">Anushri – Sheshkumar Agrawal</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Little Inviters ✦</span><div class="family-names-grid"><span class="family-name-item main">Saumya · Samaksh · Mitansh</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Special Request ✦</span><div class="family-names-grid"><span class="family-name-item" style="font-style:italic;color:#6D2E1F;">I am little Shanvika with a sweet invitation,<br>Awaiting you all at my Mama's wedding celebration!</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Joining Hands ✦</span><div class="family-names-grid"><span class="family-name-item">Baraat will proceed to Hotel Pasricha, Jabalpur,</span><span class="family-name-item">to the family of Shahshri Amarchand Ji &amp; Avinash Ji Agrawal (Sironj).</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Gokul Side (Keolari) ✦</span><div class="family-names-grid"><span class="va-firm-line"><strong>M/s Satyaprakash Vidhanchand Agrawal</strong>, Keolari · Mob.: 9424681161</span><span class="va-firm-line"><strong>M/s Balaji Hardware</strong>, Keolari · Mob.: 7389291161</span><span class="va-firm-line"><strong>M/s Asha Maa Traders</strong>, Keolari · Mob.: 9826919761</span><span class="va-firm-line"><strong>M/s Bhaiya Ji Traders</strong>, Keolari · Mob.: 9340878720</span><span class="va-firm-line"><strong>M/s Bhaiya Ji Kirana Stores</strong>, Keolari · Mob.: 9039698621</span><span class="va-firm-line"><strong>M/s Suman Seth Warehouse</strong>, Keolari · Mob.: 9425833337</span><span class="va-firm-line"><strong>M/s Bhaiya Ji Krishi Farm</strong>, Keolari · Mob.: 7724077761</span></div></div>
+                <div class="family-divider small" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+                <div class="family-group"><span class="family-group-badge">✦ Barsana Side (Sironj) ✦</span><div class="family-names-grid"><span class="va-firm-line"><strong>Shri Amarchand Ji Agrawal (Advocate)</strong>, Sironj · Mob.: 9926534393</span><span class="va-firm-line"><strong>Shri Avinash Ji Agrawal</strong> (President VHP, Bajrang Dal Sironj) · Mob.: 9754755293</span><span class="va-firm-line"><strong>Aman Electronics</strong>, Sironj · Mob.: 9617014251</span></div></div>
+                <div class="family-contacts-block"><span class="family-contacts-title">✦ With Best Compliments ✦<br>Vidhanchand Sunil Kumar Agrawal<br>Bazar Chowk, Keolari, Dist. Seoni (M.P.)</span><div class="family-contacts" style="margin-top:0.8rem;"><a href="tel:+919424681161" class="contact-pill"><span>9424681161</span></a><a href="tel:+919826919761" class="contact-pill"><span>9826919761</span></a><a href="tel:+918084020961" class="contact-pill"><span>8084020961</span></a></div></div>`;
+
             let current = 'hi';
             function applyLang(lang) {
                 current = lang;
@@ -2600,6 +2670,11 @@
                     const key = el.dataset.i18n;
                     if (d[key] !== undefined) el.innerHTML = d[key];
                 });
+                if (eventListEl) eventListEl.innerHTML = lang === 'en' ? enEventsHtml : hiEventsHtml;
+                if (familyCardEl) {
+                    familyCardEl.innerHTML = lang === 'en' ? enFamilyHtml : hiFamilyHtml;
+                    familyCardEl.setAttribute('lang', lang);
+                }
                 document.querySelectorAll('.v2-nav-links a[data-nav-id]').forEach(a => {
                     const id = a.dataset.navId;
                     if (d.nav[id]) a.textContent = d.nav[id];
