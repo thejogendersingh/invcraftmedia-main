@@ -53,13 +53,13 @@ html, body {
   position: absolute;
   left: 9%;
   right: 9%;
-  top: 14.5%;
+  top: 13.8%;
   z-index: 9;
   text-align: center;
   pointer-events: none;
 }
 .venue {
-  top: 55.4% !important;
+  top: 56.2% !important;
 }
 .ia-bless-kicker {
   font-family: Georgia, "Times New Roman", serif;
@@ -69,10 +69,10 @@ html, body {
 }
 .ia-grandparents {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.35cqw;
+  font-size: 3.15cqw;
   color: #427b30;
-  line-height: 1.32;
-  margin: 0 0 2.1cqw;
+  line-height: 1.28;
+  margin: 0 0 1.4cqw;
 }
 .ia-host-top {
   font-family: Georgia, "Times New Roman", serif;
@@ -80,36 +80,36 @@ html, body {
   font-weight: 400;
   letter-spacing: 0.045em;
   color: #bb541d;
-  margin: 0 0 1.9cqw;
+  margin: 0 0 1.6cqw;
 }
 .ia-invite-sub {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.35cqw;
+  font-size: 3.15cqw;
   color: #427b30;
-  line-height: 1.32;
-  margin: 0 0 2.3cqw;
+  line-height: 1.28;
+  margin: 0 0 1.6cqw;
 }
 .ia-couple-name {
   font-family: "Tempting", "Edwardian Script ITC", Georgia, cursive;
-  font-size: 6cqw;
+  font-size: 5.8cqw;
   font-weight: 400;
-  line-height: 1.1;
+  line-height: 1.08;
   color: #bb541d;
   margin: 0;
 }
 .ia-weds {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 3.25cqw;
+  font-size: 3.1cqw;
   color: #427b30;
-  margin: 0.9cqw 0;
+  margin: 0.6cqw 0;
 }
 .ia-bride-parents,
 .ia-groom-parents {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 2.85cqw;
+  font-size: 2.75cqw;
   color: #427b30;
-  line-height: 1.3;
-  margin: 1cqw 0 1.6cqw;
+  line-height: 1.28;
+  margin: 0.7cqw 0 1.1cqw;
 }
 .ia-hero-date-place {
   font-family: Georgia, "Times New Roman", serif;
