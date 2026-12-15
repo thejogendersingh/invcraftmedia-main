@@ -15,6 +15,13 @@
 # ACTIVE PRIORITY CLIENTS
 # ==========================================
 
+# Client: Priyanka weds Mohit (Bride Side)
+/priyanka-weds-mohit                           /priyanka-weds-mohit/                                              302
+/priyanka-weds-mohit/                          /invitations/priyanka-weds-mohit/index.html                        200
+/priyanka-weds-mohit/*                         /invitations/priyanka-weds-mohit/:splat                            200
+/mohit-weds-priyanka                           /priyanka-weds-mohit/                                              302
+/mohit-weds-priyanka/                          /priyanka-weds-mohit/                                              302
+
 # Client: Priyanka weds Umesh
 /priyanka-weds-umesh                           /priyanka-weds-umesh/                                               302
 /priyanka-weds-umesh/                          /invitations/priyanka-weds-umesh/index.html                         200
