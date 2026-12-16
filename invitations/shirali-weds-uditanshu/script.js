@@ -308,7 +308,7 @@ const TRANSLATIONS = {
     nanihalTitle: "✦ Maternal Family ✦",
     nanihalNames: "Omprakash, Arvind, Arnav<br>&amp; Samast Shrimal Family (Viratnagar)",
     uttarTitle: "✦ With Warm Regards ✦",
-    uttarNames: "Suman – Ajit Sethi<br>Rekha – Rajesh Sethi",
+    uttarNames: "Suman – Ajit Sethi<br>Rekha – Rajesh Kumar Sethi",
     darshanTitle: "✦ Looking Forward To Your Presence ✦",
     darshanNames: "Rikhabchand · Prince · Anuj · Mehul · Chkshan · Arnav<br>&amp; Sethi Family",
     balTitle: "✦ Little Invites ✦",
@@ -316,14 +316,14 @@ const TRANSLATIONS = {
     brideFirmsHeader: "✦ Firms ✦",
     firmName: "Chkshan Jewels",
     baraatTitle: "✦ Baraat ✦",
-    baraatDesc: "Baraat &amp; Taja Toran will arrive at the wedding venue from Sardarsingh, Birdichand (Bauji), Labhchand, Bhagchand, Surendra Singh, Pradeep Kumar, Gaurav, and Rishabh Kawad (Madanganj-Kishangarh).",
+    baraatDesc: "Baraat &amp; Taja Toran will arrive at the wedding venue from Shahji Shriman Sardarsingh Ji Sa., Birdichand Ji Sa. (Bauji), Labhchand Ji Sa., Bhagchand Ji Sa., Surendra Singh Ji Sa., Pradeep Ji Sa., Gaurav Ji Sa., and Rishabh Ji Sa. Kawad (Madanganj-Kishangarh).",
     niwasTitle: "✦ Residence ✦",
     niwasAddr: "Ajit Rajesh Kumar Sethi<br>35, Sachivalaya Colony, Gali No. 9, Barkat Nagar, Tonk Phatak, Jaipur",
     contactHeader: "✦ Contact ✦",
 
     footerThankYou: "Thank You",
     footerNames: "Shirali & Uditanshu",
-    contactAjit: "📞 Ajeet Sethi: 83850-08428",
+    contactAjit: "📞 Ajit Sethi: 83850-08428",
     contactRajesh: "📞 Rajesh Kumar Sethi: 98295-45554",
     contactMehul: "📞 Mehul Sethi: 94139-66918",
     footerBlessingText: "Sethi & Kawad families warmly welcome you with love and blessings.",
@@ -446,7 +446,7 @@ const TRANSLATIONS = {
     nanihalTitle: "✦ ननिहाल पक्ष ✦",
     nanihalNames: "ओमप्रकाश जी, अरविन्द जी, अरनव<br>एवं समस्त श्रीमाल परिवार (विराटनगर वाले)",
     uttarTitle: "✦ उत्तराकांक्षी ✦",
-    uttarNames: "सुमन – अजीत सेठी<br>रेखा – राजेश सेठी",
+    uttarNames: "सुमन – अजीत सेठी<br>रेखा – राजेश कुमार सेठी",
     darshanTitle: "✦ दर्शनाभिलाषी ✦",
     darshanNames: "रिखबचंद · प्रिंस · अनुज · मेहुल · चक्षन · अरनव<br>एवं समस्त सेठी परिवार",
     balTitle: "✦ बाल मनुहार ✦",
@@ -454,7 +454,7 @@ const TRANSLATIONS = {
     brideFirmsHeader: "✦ प्रतिष्ठान ✦",
     firmName: "चक्षन ज्वेल्स",
     baraatTitle: "✦ बारात ✦",
-    baraatDesc: "साहजी श्रीमान सरदारसिंह जी सा., बिरदीचंद जी सा. (बाऊजी), लाभचन्द जी सा., भागचन्द जी सा., सुरेन्द्र सिंह जी सा., प्रदीपकुमार जी सा., गौरव जी सा., रिषभ जी सा. कवाड़, मदनगंज - किशनगढ़ वालों के यहाँ से ताजा तोरण विवाह स्थल आएगी।",
+    baraatDesc: "साहजी श्रीमान सरदारसिंह जी सा., बिरदीचंद जी सा. (बाऊजी), लाभचन्द जी सा., भागचन्द जी सा., सुरेन्द्र सिंह जी सा., प्रदीप जी सा., गौरव जी सा., रिषभ जी सा. कवाड़, मदनगंज - किशनगढ़ वालों के यहाँ से ताजा तोरण विवाह स्थल आएगी।",
     niwasTitle: "✦ निवास स्थान ✦",
     niwasAddr: "अजीत राजेश कुमार सेठी<br>35, सचिवालय कॉलोनी, गली नं. 9, बरकत नगर, टोंक फाटक, जयपुर",
     contactHeader: "✦ संपर्क सूत्र ✦",
@@ -1804,18 +1804,24 @@ function initLanguageSwitcher() {
   setLanguage(savedLang);
 }
 
-function initElevenJanAliasFilter() {
+function initDateAliasFilter() {
   const path = window.location.pathname.toLowerCase();
-  if (!path.startsWith('/shirali-weds-uditanshu-11jan') && !path.startsWith('/shirali-weds-uditanshu-2')) {
+  let minIdx = 0;
+  if (path.startsWith('/shirali-weds-uditanshu-11jan') || path.startsWith('/shirali-weds-uditanshu-2')) {
+    minIdx = 7; // Only 11 Jan events (ev7..ev9)
+  } else if (path.startsWith('/shirali-weds-uditanshu-10-11jan')) {
+    minIdx = 3; // Only 10 & 11 Jan events (ev3..ev9)
+  } else {
     return;
   }
+
   const container = document.querySelector('#events .events-vertical-stack') || document.querySelector('#events');
   if (!container) return;
 
   Array.from(container.querySelectorAll('.event-timeline-card')).forEach((card) => {
     const calBtn = card.querySelector('.btn-cal[data-event-idx]');
     const idx = calBtn ? Number(calBtn.getAttribute('data-event-idx')) : -1;
-    if (idx >= 0 && idx < 7) {
+    if (idx >= 0 && idx < minIdx) {
       const nextEl = card.nextElementSibling;
       if (nextEl && nextEl.classList.contains('event-floral-divider')) {
         nextEl.remove();
@@ -1841,7 +1847,7 @@ document.addEventListener('DOMContentLoaded', () => {
   try { initCoupleSwitcher(); } catch (e) { console.error(e); }
   try { initCoupleSparkButton(); } catch (e) { console.error(e); }
   try { initStoryCarousel(); } catch (e) { console.error(e); }
-  try { initElevenJanAliasFilter(); } catch (e) { console.error(e); }
+  try { initDateAliasFilter(); } catch (e) { console.error(e); }
   try { initWeddingEvents(); } catch (e) { console.error(e); }
   try { initShareAndHashtag(); } catch (e) { console.error(e); }
   try { initLanguageSwitcher(); } catch (e) { console.error(e); }

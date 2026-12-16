@@ -63,6 +63,11 @@
 /shirali-weds-uditanshu/                       /invitations/shirali-weds-uditanshu/index.html                      200
 /shirali-weds-uditanshu/*                      /invitations/shirali-weds-uditanshu/:splat                          200
 
+# Client: Shirali weds Uditanshu (10 & 11 Jan Only)
+/shirali-weds-uditanshu-10-11jan               /shirali-weds-uditanshu-10-11jan/                                   302
+/shirali-weds-uditanshu-10-11jan/              /invitations/shirali-weds-uditanshu/index.html                      200
+/shirali-weds-uditanshu-10-11jan/*             /invitations/shirali-weds-uditanshu/:splat                          200
+
 # Client: Shirali weds Uditanshu (11 Jan Wedding Day Only)
 /shirali-weds-uditanshu-11jan                  /shirali-weds-uditanshu-11jan/                                      302
 /shirali-weds-uditanshu-11jan/                 /invitations/shirali-weds-uditanshu/index.html                      200
