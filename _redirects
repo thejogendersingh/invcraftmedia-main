@@ -56,6 +56,13 @@
 /shirali-weds-uditanshu/                       /invitations/shirali-weds-uditanshu/index.html                      200
 /shirali-weds-uditanshu/*                      /invitations/shirali-weds-uditanshu/:splat                          200
 
+# Client: Shirali weds Uditanshu (11 Jan Wedding Day Only)
+/shirali-weds-uditanshu-11jan                  /shirali-weds-uditanshu-11jan/                                      302
+/shirali-weds-uditanshu-11jan/                 /invitations/shirali-weds-uditanshu/index.html                      200
+/shirali-weds-uditanshu-11jan/*                /invitations/shirali-weds-uditanshu/:splat                          200
+/shirali-weds-uditanshu-2                      /shirali-weds-uditanshu-11jan/                                      302
+/shirali-weds-uditanshu-2/                     /shirali-weds-uditanshu-11jan/                                      302
+
 # Client: Aditi Agrawal weds Sajal Khandelwal
 /aditi-weds-sajal                              /aditi-weds-sajal/                                                  302
 /aditi-weds-sajal/                             /invitations/aditi-weds-sajal/index.html                            200

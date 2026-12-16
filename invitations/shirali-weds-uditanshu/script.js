@@ -16,10 +16,10 @@ const CONFIG = {
   bride: {
     name: "Shirali",
     fullName: "Ayushmati Shirali Sethi",
-    parents: "Daughter of Smt. Sumanji & Shri Ajitji Sa. Sethi (Ranka)",
-    grandparents: "Granddaughter of Late Smt. Sampatdevi & Late Shri Dharmchandji Sa. Sethi (Ranka)",
-    native: "Sethi (Ranka) Family, Jaipur",
-    tagline: "Sethi (Ranka) Family",
+    parents: "Daughter of Smt. Sumanji & Ajitji Sa. Sethi",
+    grandparents: "Granddaughter of Late Smt. Sampatdevi & Late Shri Dharmchandji Sa. Sethi",
+    native: "Sethi Family, Jaipur",
+    tagline: "Sethi Family",
     bio: "Her joyful grace, brightest laughter, and the soul behind every cherished moment.",
     photo: "./Assets/bride-shirali.jpeg"
   },
@@ -199,14 +199,14 @@ const TRANSLATIONS = {
     brideFirstName: "Shirali",
     andConnector: "&",
     groomFirstName: "Uditanshu",
-    heroFamiliesText: "Sethi (Ranka) Family & Samast Parivar warmly welcome you",
+    heroFamiliesText: "Sethi Family & Samast Parivar warmly welcome you",
     scrollCueText: "Scroll To Celebrate",
 
-    messageLead: "With the divine grace of Almighty and eternal blessings of our ancestors, Smt. Suman & Shri Ajit Sethi (Ranka) cordially invite you with family to the auspicious wedding of",
+    messageLead: "With the divine grace of Almighty and eternal blessings of our ancestors, Smt. Suman & Ajit Sethi cordially invite you with family to the auspicious wedding of",
     brideFullName: "Ayushmati Shirali",
-    brideGrandparents: "Granddaughter of Late Smt. Sampatdevi & Late Shri Dharmchand Sethi (Ranka)",
-    brideLineage: "Daughter of Smt. Suman & Shri Ajit Sethi (Ranka)",
-    brideNative: "Sethi (Ranka) Family, Jaipur",
+    brideGrandparents: "Granddaughter of Late Smt. Sampatdevi & Late Shri Dharmchand Sethi",
+    brideLineage: "Daughter of Smt. Suman & Ajit Sethi",
+    brideNative: "Sethi Family, Jaipur",
     messageConnector: "&",
     groomFullName: "Ayushman Uditanshu",
     groomGrandparents: "Grandson of Late Smt. Bidamdevi & Late Shri Premchand Kawad",
@@ -231,7 +231,7 @@ const TRANSLATIONS = {
     couplePlaceholderTag: "Couple Image",
     brideRoleTag: "The Bride",
     brideCardName: "Shirali Sethi",
-    brideTagline: "Sethi (Ranka) Family",
+    brideTagline: "Sethi Family",
     brideTrait: "“Her joyful grace, brightest laughter, and the soul behind every happy moment.”",
     sparkHintTag: "✦ Tap to Celebrate ✦",
     groomRoleTag: "The Groom",
@@ -244,7 +244,7 @@ const TRANSLATIONS = {
     storyTagline: "“Two loving families united forever in blessings and celebration”",
     storyCh1Badge: "Destined Together • Chapter 1",
     storyCh1Title: "A Graceful Beginning",
-    storyCh1Text: "With the blessings of our elders and the warmth of cherished family traditions, the Sethi (Ranka) and Kawad families came together in a timeless bond of love, respect, and joy.",
+    storyCh1Text: "With the blessings of our elders and the warmth of cherished family traditions, the Sethi and Kawad families came together in a timeless bond of love, respect, and joy.",
     storyCh2Badge: "Forever Begins • Chapter 2",
     storyCh2Title: "United in Sacred Vows",
     storyCh2Quote: "“Surrounded by heartfelt blessings and the loving smiles of family, Shirali and Uditanshu step hand-in-hand into a beautiful lifetime together.”",
@@ -300,8 +300,8 @@ const TRANSLATIONS = {
     btnAddCalendar: "Add to Calendar",
 
     familySigLabel: "With Best Compliments & Warm Regards",
-    familySigTitle: "Sethi (Ranka) & Kawad Family",
-    chunariPaksh: "Bride Side: Sethi (Ranka) Family",
+    familySigTitle: "Sethi & Kawad Family",
+    chunariPaksh: "Bride Side: Sethi Family",
     sehraPaksh: "Groom Side: Kawad Family",
     visheshTitle: "✦ Special Request ✦",
     visheshNames: "Shashi – Subhash Chauradiya<br>Suhani, Mahak",
@@ -310,7 +310,7 @@ const TRANSLATIONS = {
     uttarTitle: "✦ With Warm Regards ✦",
     uttarNames: "Suman – Ajit Sethi<br>Rekha – Rajesh Sethi",
     darshanTitle: "✦ Looking Forward To Your Presence ✦",
-    darshanNames: "Rikhabchand · Prince · Anuj · Mehul · Chkshan · Arnav<br>&amp; Sethi (Ranka) Family",
+    darshanNames: "Rikhabchand · Prince · Anuj · Mehul · Chkshan · Arnav<br>&amp; Sethi Family",
     balTitle: "✦ Little Invites ✦",
     balNames: "Akshiv · Dhruvi",
     brideFirmsHeader: "✦ Firms ✦",
@@ -323,7 +323,10 @@ const TRANSLATIONS = {
 
     footerThankYou: "Thank You",
     footerNames: "Shirali & Uditanshu",
-    footerBlessingText: "Sethi (Ranka) & Kawad families warmly welcome you with love and blessings.",
+    contactAjit: "📞 Ajeet Sethi: 83850-08428",
+    contactRajesh: "📞 Rajesh Kumar Sethi: 98295-45554",
+    contactMehul: "📞 Mehul Sethi: 94139-66918",
+    footerBlessingText: "Sethi & Kawad families warmly welcome you with love and blessings.",
     btnShare: "Share Invitation",
     btnBackToTop: "Back to Top",
     footerCredit: "Handcrafted with love for our special day • January 2027"
@@ -334,10 +337,10 @@ const TRANSLATIONS = {
     brideFirstName: "शिराली",
     andConnector: "संग",
     groomFirstName: "उदितांशु",
-    heroFamiliesText: "सेठी (रांका) परिवार एवं समस्त परिजन आपका हार्दिक स्वागत करते हैं",
+    heroFamiliesText: "सेठी परिवार एवं समस्त परिजन आपका हार्दिक स्वागत करते हैं",
     scrollCueText: "उत्सव दर्शन हेतु नीचे स्क्रॉल करें",
 
-    messageLead: "श्रीमती सुमन एवं श्री अजीत सेठी (रांका)<br>अपनी सुपुत्री",
+    messageLead: "श्रीमती सुमन एवं अजीत सेठी<br>अपनी सुपुत्री",
     brideFullName: "आयुष्मती शिराली",
     brideGrandparents: "(सुपौत्री: स्व. श्रीमती सम्पत देवी एवं स्व. श्री धर्मचन्द जी सा. सेठी)",
     brideLineage: "",
@@ -366,7 +369,7 @@ const TRANSLATIONS = {
     couplePlaceholderTag: "कपल फोटो",
     brideRoleTag: "वधू",
     brideCardName: "शिराली सेठी",
-    brideTagline: "सेठी (रांका) परिवार",
+    brideTagline: "सेठी परिवार",
     brideTrait: "“उनकी मधुर मुस्कान, हर पल का उल्लास और अपनों के जीवन की सच्ची खुशी।”",
     sparkHintTag: "✦ उत्सव मनाएं ✦",
     groomRoleTag: "वर",
@@ -379,7 +382,7 @@ const TRANSLATIONS = {
     storyTagline: "“दो परिवारों का पावन मिलन, दो हृदयों का शुभ संगम”",
     storyCh1Badge: "ईश्वरीय संयोग • अध्याय १",
     storyCh1Title: "एक पावन शुरुआत",
-    storyCh1Text: "बड़ों के पावन आशीर्वाद और पारिवारिक परंपराओं के सानिध्य में सेठी (रांका) एवं कवाड़ परिवार का शुभ मिलन हुआ। आत्मीय बातचीत से शुरू हुआ यह सफर अटूट विश्वास, प्रेम और सम्मान के पावन बंधन में बंध गया।",
+    storyCh1Text: "बड़ों के पावन आशीर्वाद और पारिवारिक परंपराओं के सानिध्य में सेठी एवं कवाड़ परिवार का शुभ मिलन हुआ। आत्मीय बातचीत से शुरू हुआ यह सफर अटूट विश्वास, प्रेम और सम्मान के पावन बंधन में बंध गया।",
     storyCh2Badge: "सदा के लिए एक • अध्याय २",
     storyCh2Title: "नवजीवन का पावन आरंभ",
     storyCh2Quote: "“बड़ों का शुभाशीष और अपनों का स्नेह पाकर शिराली और उदितांशु ने एक-दूजे का हाथ थामकर जीवन के इस सुंदर नए सफर में कदम रखा है।”",
@@ -435,8 +438,8 @@ const TRANSLATIONS = {
     btnAddCalendar: "कैलेंडर में जोड़ें",
 
     familySigLabel: "सादर स्नेह एवं मंगलकामनाएं",
-    familySigTitle: "सेठी (रांका) एवं कवाड़ परिवार",
-    chunariPaksh: "वधू पक्ष: सेठी (रांका) परिवार",
+    familySigTitle: "सेठी एवं कवाड़ परिवार",
+    chunariPaksh: "वधू पक्ष: सेठी परिवार",
     sehraPaksh: "वर पक्ष: कवाड़ परिवार",
     visheshTitle: "✦ विशेष आग्रह ✦",
     visheshNames: "शशी – सुभाष चौरड़िया<br>सुहानी, महक",
@@ -445,7 +448,7 @@ const TRANSLATIONS = {
     uttarTitle: "✦ उत्तराकांक्षी ✦",
     uttarNames: "सुमन – अजीत सेठी<br>रेखा – राजेश सेठी",
     darshanTitle: "✦ दर्शनाभिलाषी ✦",
-    darshanNames: "रिखबचंद · प्रिंस · अनुज · मेहुल · चक्षन · अरनव<br>एवं समस्त सेठी (रांका) परिवार",
+    darshanNames: "रिखबचंद · प्रिंस · अनुज · मेहुल · चक्षन · अरनव<br>एवं समस्त सेठी परिवार",
     balTitle: "✦ बाल मनुहार ✦",
     balNames: "अक्षिव · ध्रुवी",
     brideFirmsHeader: "✦ प्रतिष्ठान ✦",
@@ -458,7 +461,10 @@ const TRANSLATIONS = {
 
     footerThankYou: "हार्दिक आभार",
     footerNames: "शिराली एवं उदितांशु",
-    footerBlessingText: "सेठी (रांका) एवं कवाड़ परिवार की ओर से सस्नेह सादर आमंत्रण।",
+    contactAjit: "📞 अजीत सेठी: 83850-08428",
+    contactRajesh: "📞 राजेश कुमार सेठी: 98295-45554",
+    contactMehul: "📞 मेहुल सेठी: 94139-66918",
+    footerBlessingText: "सेठी एवं कवाड़ परिवार की ओर से सस्नेह सादर आमंत्रण।",
     btnShare: "निमंत्रण शेयर करें",
     btnBackToTop: "शीर्ष पर जाएं",
     footerCredit: "हमारे इस पावन दिन के लिए सस्नेह समर्पित • जनवरी 2027"
@@ -1798,6 +1804,27 @@ function initLanguageSwitcher() {
   setLanguage(savedLang);
 }
 
+function initElevenJanAliasFilter() {
+  const path = window.location.pathname.toLowerCase();
+  if (!path.startsWith('/shirali-weds-uditanshu-11jan') && !path.startsWith('/shirali-weds-uditanshu-2')) {
+    return;
+  }
+  const container = document.querySelector('#events .events-vertical-stack') || document.querySelector('#events');
+  if (!container) return;
+
+  Array.from(container.querySelectorAll('.event-timeline-card')).forEach((card) => {
+    const calBtn = card.querySelector('.btn-cal[data-event-idx]');
+    const idx = calBtn ? Number(calBtn.getAttribute('data-event-idx')) : -1;
+    if (idx >= 0 && idx < 7) {
+      const nextEl = card.nextElementSibling;
+      if (nextEl && nextEl.classList.contains('event-floral-divider')) {
+        nextEl.remove();
+      }
+      card.remove();
+    }
+  });
+}
+
 /* -----------------------------------------------------------------------------
    INITIALIZATION LIFECYCLE
    ----------------------------------------------------------------------------- */
@@ -1814,6 +1841,7 @@ document.addEventListener('DOMContentLoaded', () => {
   try { initCoupleSwitcher(); } catch (e) { console.error(e); }
   try { initCoupleSparkButton(); } catch (e) { console.error(e); }
   try { initStoryCarousel(); } catch (e) { console.error(e); }
+  try { initElevenJanAliasFilter(); } catch (e) { console.error(e); }
   try { initWeddingEvents(); } catch (e) { console.error(e); }
   try { initShareAndHashtag(); } catch (e) { console.error(e); }
   try { initLanguageSwitcher(); } catch (e) { console.error(e); }
