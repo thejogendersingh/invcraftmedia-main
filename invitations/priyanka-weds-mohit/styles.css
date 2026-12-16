@@ -500,6 +500,7 @@ body.gate-locked .paper-body {
 
 .hero-city {
   font-size: 0.84rem;
+  line-height: 1.7;
   color: var(--ink-soft);
   letter-spacing: 0.3em;
 }
@@ -1973,7 +1974,8 @@ html[lang="hi"] .swatch-hindi {
   max-width: 60%;
   height: auto;
   margin: 18px auto 0;
-  opacity: 0.92;
+  opacity: 0.9;
+  filter: brightness(0.68) sepia(0.95) saturate(1.55) hue-rotate(-14deg);
 }
 
 .firm-card-full {

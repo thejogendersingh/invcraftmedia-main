@@ -199,7 +199,7 @@ const TRANSLATIONS = {
     brideFirstName: "Shirali",
     andConnector: "&",
     groomFirstName: "Uditanshu",
-    heroFamiliesText: "Sethi Family & Samast Parivar warmly welcome you",
+    heroFamiliesText: "Sethi (Ranka) Family & Samast Parivar warmly welcome you",
     scrollCueText: "Scroll To Celebrate",
 
     messageLead: "With the divine grace of Almighty and eternal blessings of our ancestors, Smt. Suman & Ajit Sethi cordially invite you with family to the auspicious wedding of",
@@ -337,7 +337,7 @@ const TRANSLATIONS = {
     brideFirstName: "शिराली",
     andConnector: "संग",
     groomFirstName: "उदितांशु",
-    heroFamiliesText: "सेठी परिवार एवं समस्त परिजन आपका हार्दिक स्वागत करते हैं",
+    heroFamiliesText: "सेठी (रांका) परिवार एवं समस्त परिजन आपका हार्दिक स्वागत करते हैं",
     scrollCueText: "उत्सव दर्शन हेतु नीचे स्क्रॉल करें",
 
     messageLead: "श्रीमती सुमन एवं अजीत सेठी<br>अपनी सुपुत्री",
