@@ -75,7 +75,7 @@
             right: 1.2rem;
             display: flex;
             gap: 0.6rem;
-            z-index: 999;
+            z-index: 10010;
         }
 
         .ctrl-btn {
@@ -1175,6 +1175,19 @@
             filter: none !important;
             opacity: 1 !important;
             line-height: 1.5 !important;
+        }
+
+        html[lang="en"] #hero .couple-name {
+            font-family: 'Cormorant Garamond', 'Cinzel', Georgia, serif !important;
+            font-size: clamp(1.65rem, 5.8vw, 2.3rem) !important;
+            white-space: normal;
+        }
+
+        html[lang="en"] #hero .blessings-text,
+        html[lang="en"] #hero .family-line,
+        html[lang="en"] #hero .ganesh-invocation,
+        html[lang="en"] #hero .ampersand-glyph {
+            font-family: 'Cormorant Garamond', Georgia, serif !important;
         }
 
         #hero .ampersand-wrap {
@@ -2614,7 +2627,10 @@
             };
             const eventListEl = document.querySelector('#events-section .event-list');
             const familyCardEl = document.querySelector('#family-section .royal-family-card');
-            const isAlias2 = window.location.pathname.toLowerCase().startsWith('/vishesh-weds-anika-2');
+            const pathLower = window.location.pathname.toLowerCase();
+            const isAlias2 = pathLower.startsWith('/vishesh-weds-anika-2');
+            const isEnglishOnly = pathLower.startsWith('/vishesh-weds-anika-en');
+            const wantsEnglish = isEnglishOnly || new URLSearchParams(window.location.search).get('lang') === 'en';
             if (isAlias2 && eventListEl) {
                 eventListEl.querySelectorAll('[data-event-date="18"]').forEach(el => el.remove());
             }
@@ -2670,10 +2686,14 @@
                     const key = el.dataset.i18n;
                     if (d[key] !== undefined) el.innerHTML = d[key];
                 });
-                if (eventListEl) eventListEl.innerHTML = lang === 'en' ? enEventsHtml : hiEventsHtml;
+                if (eventListEl) {
+                    eventListEl.innerHTML = lang === 'en' ? enEventsHtml : hiEventsHtml;
+                    eventListEl.querySelectorAll('.reveal').forEach(el => el.classList.add('revealed'));
+                }
                 if (familyCardEl) {
                     familyCardEl.innerHTML = lang === 'en' ? enFamilyHtml : hiFamilyHtml;
                     familyCardEl.setAttribute('lang', lang);
+                    familyCardEl.classList.add('revealed');
                 }
                 document.querySelectorAll('.v2-nav-links a[data-nav-id]').forEach(a => {
                     const id = a.dataset.navId;
@@ -2685,12 +2705,16 @@
                 }
             }
             if (langBtn) {
-                langBtn.addEventListener('click', e => {
-                    e.stopPropagation();
-                    applyLang(current === 'hi' ? 'en' : 'hi');
-                });
+                if (isEnglishOnly) {
+                    langBtn.style.display = 'none';
+                } else {
+                    langBtn.addEventListener('click', e => {
+                        e.stopPropagation();
+                        applyLang(current === 'hi' ? 'en' : 'hi');
+                    });
+                }
             }
-            applyLang('hi');
+            applyLang(wantsEnglish ? 'en' : 'hi');
         })();
 
         /* Alias Route Variant (/vishesh-weds-anika-2/ -> 14 & 19 Jan Functions Only) */
