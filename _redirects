@@ -15,6 +15,13 @@
 # ACTIVE PRIORITY CLIENTS
 # ==========================================
 
+# Client: Harsh weds Neha (Groom Side)
+/harsh-weds-neha                               /harsh-weds-neha/                                                  302
+/harsh-weds-neha/                              /invitations/harsh-weds-neha/index.html                            200
+/harsh-weds-neha/*                             /invitations/harsh-weds-neha/:splat                                200
+/neha-weds-harsh                               /harsh-weds-neha/                                                  302
+/neha-weds-harsh/                              /harsh-weds-neha/                                                  302
+
 # Client: Sachin weds Amrita (Groom Side)
 /sachin-weds-amrita                            /sachin-weds-amrita/                                                302
 /sachin-weds-amrita/                           /invitations/sachin-weds-amrita/index.html                          200
