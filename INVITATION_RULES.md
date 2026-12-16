@@ -109,6 +109,7 @@ Wedding invitations are overwhelmingly distributed via **WhatsApp, Instagram Dir
 2. **File Size Constraint:** The preview image (`og-preview.jpg`) must be **under 300 KB** (ideally 150–250 KB). WhatsApp drops previews if the image is too large.
 3. **Dimensions:** Recommended ratio is `1.91:1` (`1200x630px`) or square `1:1` (`800x800px` or `600x600px`). Ensure central framing so circular or rectangular crops both look clean.
 4. **Format:** Standard `.jpg` or `.png` (do not use `.webp` for `og:image` as older WhatsApp builds fail to parse WebP preview thumbnails).
+5. **NEVER Reuse Another Client's Thumbnail (Mandatory on Cloned Templates):** Whenever creating a new invitation by cloning an existing template, **immediately delete or replace** the old template's `og-preview.jpg` / `preview.jpg` / `Link_Image.jpg`. Always generate a fresh couple-specific `og-preview.jpg` (matching the new invitation's hero section and couple names/date) or remove the old thumbnail so another couple's preview image NEVER appears when sharing the new link on WhatsApp.
 
 ---
 
