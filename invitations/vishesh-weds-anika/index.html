@@ -1299,8 +1299,8 @@
     <canvas id="lanterns-canvas"></canvas>
     <canvas id="petals-canvas"></canvas>
 
-    <!-- Background Audio (YouTube Aaj Sajeya Ve Flute Instrumental: HBvG3pBIjp4) -->
-    <div id="yt-bg-player" style="position:fixed;right:0;bottom:0;width:200px;height:200px;opacity:0.001;pointer-events:none;z-index:-1;" aria-hidden="true"></div>
+    <!-- Background Audio (from Manisha & Jaysingh) -->
+    <audio id="bg-audio" loop preload="auto" src="./assets/wedding-song.mp3?v=3"></audio>
 
     <!-- Controls -->
     <div class="fixed-controls">
@@ -2349,81 +2349,25 @@
         const petalCanvas = document.getElementById('petals-canvas');
 
         let audioPlaying = false;
-        let ytPlayer = null;
-        let ytReady = false;
-        let pendingYtPlay = false;
-
-        function ensureYtPlayer() {
-            if (ytPlayer) return;
-            const create = () => {
-                if (ytPlayer || !window.YT || !window.YT.Player) return;
-                ytPlayer = new window.YT.Player('yt-bg-player', {
-                    height: '200',
-                    width: '200',
-                    videoId: 'HBvG3pBIjp4',
-                    playerVars: {
-                        autoplay: 0,
-                        controls: 0,
-                        playsinline: 1,
-                        rel: 0,
-                        loop: 1,
-                        playlist: 'HBvG3pBIjp4',
-                        origin: window.location.origin
-                    },
-                    events: {
-                        onReady: (e) => {
-                            ytReady = true;
-                            if (pendingYtPlay) {
-                                e.target.unMute();
-                                e.target.setVolume(80);
-                                e.target.playVideo();
-                                audioPlaying = true;
-                                updateAudioIcon();
-                            }
-                        },
-                        onStateChange: (e) => {
-                            if (window.YT && e.data === window.YT.PlayerState.ENDED) {
-                                e.target.seekTo(0, true);
-                                e.target.playVideo();
-                            }
-                        }
-                    }
-                });
-            };
-            if (window.YT && window.YT.Player) {
-                create();
-            } else {
-                const prev = window.onYouTubeIframeAPIReady;
-                window.onYouTubeIframeAPIReady = () => {
-                    if (typeof prev === 'function') prev();
-                    create();
-                };
-                if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
-                    const tag = document.createElement('script');
-                    tag.src = 'https://www.youtube.com/iframe_api';
-                    document.head.appendChild(tag);
-                }
-            }
-        }
-        ensureYtPlayer();
+        const bgAudio = document.getElementById('bg-audio');
 
         function startBgMusic() {
-            pendingYtPlay = true;
-            ensureYtPlayer();
-            if (ytPlayer && ytReady && typeof ytPlayer.playVideo === 'function') {
-                try {
-                    ytPlayer.unMute();
-                    ytPlayer.setVolume(80);
-                    ytPlayer.playVideo();
+            if (!bgAudio) return;
+            bgAudio.volume = 0.85;
+            const p = bgAudio.play();
+            if (p && typeof p.then === 'function') {
+                p.then(() => {
                     audioPlaying = true;
                     updateAudioIcon();
-                } catch (_) { }
+                }).catch(() => { });
+            } else {
+                audioPlaying = true;
+                updateAudioIcon();
             }
         }
         function pauseBgMusic() {
-            pendingYtPlay = false;
-            if (ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
-                try { ytPlayer.pauseVideo(); } catch (_) { }
+            if (bgAudio) {
+                try { bgAudio.pause(); } catch (_) { }
             }
             audioPlaying = false;
             updateAudioIcon();
