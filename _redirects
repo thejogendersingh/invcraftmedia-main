@@ -15,6 +15,13 @@
 # ACTIVE PRIORITY CLIENTS
 # ==========================================
 
+# Client: Sachin weds Amrita (Groom Side)
+/sachin-weds-amrita                            /sachin-weds-amrita/                                                302
+/sachin-weds-amrita/                           /invitations/sachin-weds-amrita/index.html                          200
+/sachin-weds-amrita/*                          /invitations/sachin-weds-amrita/:splat                              200
+/amrita-weds-sachin                            /sachin-weds-amrita/                                                302
+/amrita-weds-sachin/                           /sachin-weds-amrita/                                                302
+
 # Client: Priyanka weds Mohit (Bride Side)
 /priyanka-weds-mohit                           /priyanka-weds-mohit/                                              302
 /priyanka-weds-mohit/                          /invitations/priyanka-weds-mohit/index.html                        200
