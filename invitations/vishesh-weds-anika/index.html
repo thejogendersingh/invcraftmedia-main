@@ -916,15 +916,21 @@
 
         .wardrobe-card-copy h3 {
             margin-top: 1cqw !important;
-            font-family: 'Yatra One', 'Rozha One', 'Noto Serif Devanagari', serif !important;
+            font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', 'Cormorant Garamond', serif !important;
             font-size: clamp(1.35rem, 5.8cqw, 2.15rem) !important;
             line-height: 1.18 !important;
-            font-weight: 400 !important;
+            font-weight: 700 !important;
             color: #240E08 !important;
+            -webkit-text-fill-color: #240E08 !important;
+            background: none !important;
+            -webkit-background-clip: border-box !important;
             letter-spacing: 0.01em !important;
             text-transform: none !important;
             opacity: 1 !important;
             text-shadow: none !important;
+        }
+        .wardrobe-card-copy p {
+            -webkit-text-fill-color: currentColor !important;
         }
 
         .wardrobe-theme {
@@ -988,7 +994,7 @@
 
             .wardrobe-card-copy h3 {
                 font-size: clamp(1.3rem, 5.6cqw, 1.95rem) !important;
-                font-weight: 400 !important;
+                font-weight: 700 !important;
                 margin-top: .9cqw !important;
             }
         }
@@ -1082,11 +1088,17 @@
         .recipient-couple {
             display: block !important;
             margin-top: 3px !important;
-            font-family: 'Yatra One', 'Noto Serif Devanagari', serif !important;
+            font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', serif !important;
             font-size: clamp(1.4rem, 5.2vw, 1.9rem) !important;
-            font-weight: 400 !important;
+            font-weight: 800 !important;
             color: #6B1226 !important;
+            -webkit-text-fill-color: #6B1226 !important;
             line-height: 1.22 !important;
+        }
+        html[lang="en"] .recipient-couple {
+            font-family: 'Cormorant Garamond', Georgia, serif !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.03em !important;
         }
         .va-monogram-hero {
             width: clamp(86px, 23vw, 114px);
@@ -1527,7 +1539,7 @@
                         <h3>हलदातबान</h3>
                         <p class="wardrobe-theme">दोपहर 03.00 बजे · जबलपुर</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -1539,7 +1551,7 @@
                         <h3>तिलक समारोह</h3>
                         <p class="wardrobe-theme">संध्या 07.00 बजे · जबलपुर</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -1551,7 +1563,7 @@
                         <h3>संगीत संध्या</h3>
                         <p class="wardrobe-theme">रात्रि 08.00 बजे · जबलपुर</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -1564,7 +1576,7 @@
                         <h3>फूलों की होली<br>(कार्निवल)</h3>
                         <p class="wardrobe-theme">प्रातः 09.00 बजे · जबलपुर</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -1576,7 +1588,7 @@
                         <h3>चाकभात</h3>
                         <p class="wardrobe-theme">दोपहर 12.00 बजे · जबलपुर</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -1588,7 +1600,7 @@
                         <h3>वर निकासी एवं सामेला</h3>
                         <p class="wardrobe-theme">वर निकासी: संध्या 05.30 बजे<br>सामेला: संध्या 06.30 बजे</p>
                         <span class="wardrobe-divider" aria-hidden="true">✦</span>
-                        <p class="wardrobe-time-text">जबलपुर (म.प्र.)</p>
+                        <p class="wardrobe-time-text">पसरीचा, जबलपुर (म.प्र.)</p>
                     </div>
                 </article>
 
@@ -2599,12 +2611,12 @@
             const enEventDefs = [
                 ['14', 'wardrobe-card--mehendi', 'assets/ganesh-sthpana.png', 'Thursday, 14 January 2027', 'Ganesh Pujan', '10:00 AM · Keolari', 'Keolari, Dist. Seoni (M.P.)'],
                 ['14', 'wardrobe-card--mehendi', 'assets/funcation/Blue-White Vyah Haath Ceremony Arch.png', 'Thursday, 14 January 2027', 'Vyav Haath', '03:00 PM · Keolari', 'Keolari, Dist. Seoni (M.P.)'],
-                ['18', 'wardrobe-card--haldi', 'assets/haldi-final.png', 'Monday, 18 January 2027', 'Haldaatbaan', '03:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
-                ['18', 'wardrobe-card--wedding', 'assets/funcation/tilak.png', 'Monday, 18 January 2027', 'Tilak Ceremony', '07:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
-                ['18', 'wardrobe-card--sangeet', 'assets/sangeet-wardrobe-bg.png', 'Monday, 18 January 2027', 'Sangeet Evening', '08:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
-                ['19', 'wardrobe-card--sangeet', 'assets/funcation/Phoolon Ki Holi Celebration Frame.png', 'Tuesday, 19 January 2027', 'Phoolon Ki Holi<br>(Carnival)', '09:00 AM · Jabalpur', 'Jabalpur (M.P.)'],
-                ['19', 'wardrobe-card--wedding', 'assets/funcation/chakbhat.png', 'Tuesday, 19 January 2027', 'Chakbhat', '12:00 PM · Jabalpur', 'Jabalpur (M.P.)'],
-                ['19', 'wardrobe-card--wedding', 'assets/nikashi.png', 'Tuesday, 19 January 2027', 'Var Nikasi & Samela', 'Var Nikasi: 05:30 PM<br>Samela: 06:30 PM', 'Jabalpur (M.P.)'],
+                ['18', 'wardrobe-card--haldi', 'assets/haldi-final.png', 'Monday, 18 January 2027', 'Haldaatbaan', '03:00 PM · Jabalpur', 'Pasricha, Jabalpur (M.P.)'],
+                ['18', 'wardrobe-card--wedding', 'assets/funcation/tilak.png', 'Monday, 18 January 2027', 'Tilak Ceremony', '07:00 PM · Jabalpur', 'Pasricha, Jabalpur (M.P.)'],
+                ['18', 'wardrobe-card--sangeet', 'assets/sangeet-wardrobe-bg.png', 'Monday, 18 January 2027', 'Sangeet Evening', '08:00 PM · Jabalpur', 'Pasricha, Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--sangeet', 'assets/funcation/Phoolon Ki Holi Celebration Frame.png', 'Tuesday, 19 January 2027', 'Phoolon Ki Holi<br>(Carnival)', '09:00 AM · Jabalpur', 'Pasricha, Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--wedding', 'assets/funcation/chakbhat.png', 'Tuesday, 19 January 2027', 'Chakbhat', '12:00 PM · Jabalpur', 'Pasricha, Jabalpur (M.P.)'],
+                ['19', 'wardrobe-card--wedding', 'assets/nikashi.png', 'Tuesday, 19 January 2027', 'Var Nikasi & Samela', 'Var Nikasi: 05:30 PM<br>Samela: 06:30 PM', 'Pasricha, Jabalpur (M.P.)'],
                 ['19', 'wardrobe-card--reception', 'assets/vivah.png', 'Tuesday, 19 January 2027', 'Aashirwad Ceremony', '08:00 PM onwards', 'Hotel Pasricha - Banquets & Lawns,<br>Tilhari, Jabalpur (M.P.)']
             ];
             const enEventsHtml = enEventDefs
