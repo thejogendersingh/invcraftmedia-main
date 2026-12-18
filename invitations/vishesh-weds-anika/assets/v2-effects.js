@@ -21,7 +21,7 @@
     const original = element.innerText || element.textContent || '';
     element.setAttribute('aria-label', original.trim().replace(/\s+/gu, ' '));
     // Connected calligraphy must remain a single text run for its joins and swashes.
-    if (element.matches('.section-heading, .form-card-title')) return;
+    if (element.matches('.section-heading, .form-card-title, .wardrobe-card-copy h3')) return;
     const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
     const textNodes = [];
     while (walker.nextNode()) textNodes.push(walker.currentNode);
