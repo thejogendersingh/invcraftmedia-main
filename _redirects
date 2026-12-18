@@ -534,6 +534,10 @@
 /uditanshu-weds-shirali-4       /uditanshu-weds-shirali-4/                             302
 /uditanshu-weds-shirali-4/      /invitations/uditanshu-weds-shirali/index.html         200
 /uditanshu-weds-shirali-4/*     /invitations/uditanshu-weds-shirali/:splat             200
+# Client: uditanshu-weds-shirali-5 (10 & 11 Jan Functions + Meals/Breakfast)
+/uditanshu-weds-shirali-5       /uditanshu-weds-shirali-5/                             302
+/uditanshu-weds-shirali-5/      /invitations/uditanshu-weds-shirali/index.html         200
+/uditanshu-weds-shirali-5/*     /invitations/uditanshu-weds-shirali/:splat             200
 
 # Client: ishika-weds-ayush
 /ishika-weds-ayush              /ishika-weds-ayush/                                    302

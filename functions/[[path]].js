@@ -53,6 +53,7 @@ export async function onRequest(context) {
     '/uditanshu-weds-shirali-2': '/uditanshu-weds-shirali-2/',
     '/uditanshu-weds-shirali-3': '/uditanshu-weds-shirali-3/',
     '/uditanshu-weds-shirali-4': '/uditanshu-weds-shirali-4/',
+    '/uditanshu-weds-shirali-5': '/uditanshu-weds-shirali-5/',
     '/neha-weds-harsh': '/harsh-weds-neha/',
     '/neha-weds-harsh/': '/harsh-weds-neha/'
   };
@@ -73,7 +74,8 @@ export async function onRequest(context) {
     ['/chiranjeevi-weds-anusha/', '/invitations/chiranjeevi-k-s-weds-anusha-m/'],
     ['/uditanshu-weds-shirali-2/', '/invitations/uditanshu-weds-shirali/'],
     ['/uditanshu-weds-shirali-3/', '/invitations/uditanshu-weds-shirali/'],
-    ['/uditanshu-weds-shirali-4/', '/invitations/uditanshu-weds-shirali/']
+    ['/uditanshu-weds-shirali-4/', '/invitations/uditanshu-weds-shirali/'],
+    ['/uditanshu-weds-shirali-5/', '/invitations/uditanshu-weds-shirali/']
   ]) {
     if (pathname.startsWith(aliasPrefix)) {
       const subpath = pathname.slice(aliasPrefix.length) || 'index.html';

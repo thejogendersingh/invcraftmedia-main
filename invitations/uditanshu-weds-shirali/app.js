@@ -1332,9 +1332,13 @@
         events: ["mayraGroom", "mayraBride", "baraat", "varmala", "wedding"],
         meals: [],
       },
+      "5": {
+        events: ["haldi", "mayra", "sangeet", "baraat", "varmala", "wedding"],
+        meals: ["meal10Breakfast", "meal10Lunch", "meal10Dinner", "meal11Breakfast"],
+      },
     };
 
-    const pathMatch = window.location.pathname.match(/uditanshu-weds-shirali-([234])\b/i);
+    const pathMatch = window.location.pathname.match(/uditanshu-weds-shirali-([2345])\b/i);
     const variantKey = pathMatch ? pathMatch[1] : "1";
     const activeVariant = INVITE_VARIANTS[variantKey] || INVITE_VARIANTS["1"];
     const allowedEvents = new Set(activeVariant.events);
