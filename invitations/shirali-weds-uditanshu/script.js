@@ -252,7 +252,7 @@ const TRANSLATIONS = {
     storyStatusVal: "United for Eternity.",
 
     eventsTitle: "Shubh Parinay Prasang",
-    eventsCaption: "Join us in celebrating four joyous days of rituals & festive delight",
+    eventsCaption: "",
     ev0Pill: "8 Jan 2027 • Ganpati Sthapana",
     ev0Title: "Ganpati Sthapana",
     ev0Date: "Friday, 8 January 2027",
@@ -390,7 +390,7 @@ const TRANSLATIONS = {
     storyStatusVal: "सदा-सदा के लिए एक।",
 
     eventsTitle: "शुभ परिणय प्रसंग",
-    eventsCaption: "रस्मों, संगीत और परिवार संग खुशियों के चार पावन दिन",
+    eventsCaption: "",
     ev0Pill: "8 जनवरी 2027 • गणपति स्थापना",
     ev0Title: "गणपति स्थापना",
     ev0Date: "शुक्रवार, 8 जनवरी 2027",
