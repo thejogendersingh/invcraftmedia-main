@@ -59,28 +59,52 @@
 			text-align: center;
 		}
 		.siyaram-couple__photo {
-			--t: 2323 !important;
-			--h: 325 !important;
+			--l: 45 !important;
+			--t: 2348 !important;
+			--w: 300 !important;
+			--h: 410 !important;
 			align-items: flex-end !important;
 		}
 		.siyaram-couple__heading {
-			--t: 2664 !important;
+			--t: 2738 !important;
 			--fs: 27 !important;
 		}
 		.siyaram-couple__card {
-			--t: 2765 !important;
+			--t: 2825 !important;
 		}
 		@media (min-width: 1024px) {
 			.siyaram-couple__photo {
-				--t: 4845 !important;
-				--h: 465 !important;
+				--l: 500 !important;
+				--t: 4875 !important;
+				--w: 440 !important;
+				--h: 590 !important;
 			}
 			.siyaram-couple__heading {
-				--t: 5330 !important;
+				--t: 5425 !important;
 			}
 			.siyaram-couple__card {
-				--t: 5455 !important;
+				--t: 5535 !important;
 			}
+		}
+		.pv-divine-frame {
+			display: inline-block;
+			width: min(82vw, 310px);
+			padding: 7px;
+			margin: 8px auto 0;
+			border-radius: 20px;
+			background: linear-gradient(145deg, #f3dfb3, #c99a45 50%, #efd8a5);
+			border: 1px solid rgba(139, 90, 43, 0.35);
+			box-shadow: none !important;
+		}
+		.pv-divine-frame img {
+			display: block;
+			width: 100%;
+			aspect-ratio: 4 / 5;
+			object-fit: cover;
+			object-position: center 20%;
+			border-radius: 14px;
+			border: 1.5px solid #fff7e6;
+			box-shadow: none !important;
 		}
 	</style>
 </head>
@@ -110,7 +134,7 @@
 	</div>
 
 	<!-- ============ MAIN INVITATION CONTAINER ============ -->
-	<div class="siyaram-invitation siyaram-skin-siyaram-raghukul siyaram-is-ready" id="siyaram-invitation" data-siyaram-events="8" data-siyaram-venues="1">
+	<div class="siyaram-invitation siyaram-skin-siyaram-raghukul siyaram-is-ready" id="siyaram-invitation" data-siyaram-events="10" data-siyaram-venues="1">
 
 		<!-- Scroll to Explore Cue on Hero -->
 		<button type="button" class="siyaram-scrollcue" id="siyaram-scrollcue" aria-label="Scroll to explore invitation">
@@ -265,7 +289,7 @@
 
 				<!-- Couple Standing Portrait Cutout -->
 				<div class="siyaram-pos siyaram-couple__photo siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="60">
-					<img src="./assets/couple-img.png" alt="Pragya &amp; Vijay" draggable="false" class="siyaram-couple__photo-img">
+					<img src="./assets/event-ke-uper.png" alt="Pragya &amp; Vijay" draggable="false" class="siyaram-couple__photo-img">
 				</div>
 
 				<h2 class="siyaram-pos siyaram-couple__heading siyaram-shift-2 siyaram-reveal" data-siyaram-reveal="zoom">
@@ -291,7 +315,7 @@
 					</h2>
 					<p class="siyaram-timeline__subtext siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="120">Save these dates, we would love to celebrate with you</p>
 
-					<ol class="siyaram-events" data-siyaram-events style="--rows:4">
+					<ol class="siyaram-events" data-siyaram-events style="--rows:5">
 						
 						<!-- 1. Ganesh Nimantran -->
 						<li class="siyaram-event siyaram-reveal" data-siyaram-reveal="card-left" data-siyaram-delay="0">
@@ -421,23 +445,58 @@
 							<img class="siyaram-event__lotus" src="./assets/siyaram/images/events/timeline-lotus-motif.webp" alt="" draggable="false">
 						</li>
 
-						<!-- 6. Chak, Musical Evening & Bindora -->
+						<!-- 6. Chak -->
 						<li class="siyaram-event siyaram-reveal" data-siyaram-reveal="card-right" data-siyaram-delay="80">
 							<div class="siyaram-event__card">
 								<img class="siyaram-event__frame" src="./assets/siyaram/images/events/event-card-frame.webp" alt="" draggable="false">
-								<div class="siyaram-event__body siyaram-event__body--combo">
+								<div class="siyaram-event__body">
 									<span class="siyaram-event__date">15th Feb 2027</span>
-									<div class="siyaram-event__combo">
-										<div class="siyaram-event__combo-part">
-											<h3 class="siyaram-event__combo-title">Chak</h3>
-											<span class="siyaram-event__combo-time">10:15 AM</span>
-										</div>
-										<div class="siyaram-event__combo-sep" aria-hidden="true">❖</div>
-										<div class="siyaram-event__combo-part">
-											<h3 class="siyaram-event__combo-title">Musical Eve<br>&amp; Bindora</h3>
-											<span class="siyaram-event__combo-time">3:15 PM · 8:15 PM</span>
-										</div>
-									</div>
+									<h3 class="siyaram-event__title">Chak</h3>
+									<span class="siyaram-event__time">10:15 AM</span>
+								</div>
+							</div>
+							<div class="siyaram-event__info">
+								<span class="siyaram-event__place">At Residence</span>
+								<span class="siyaram-event__address">326, Ramanand Nagar, Brahma Colony, Sarvatra Gate, Alwar</span>
+								<a class="siyaram-event__directions" href="https://maps.google.com/?q=Ramanand+Nagar+Brahma+Colony+Alwar+Rajasthan" target="_blank" rel="noopener">
+									<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+									<span>Get Directions</span>
+								</a>
+							</div>
+							<img class="siyaram-event__ornament siyaram-event__ornament--right" src="./assets/siyaram/images/decorations/pillar-ornament-right.webp" alt="" draggable="false">
+							<img class="siyaram-event__lotus" src="./assets/siyaram/images/events/timeline-lotus-motif.webp" alt="" draggable="false">
+						</li>
+
+						<!-- 7. Musical Evening (At Payal Bagh Venue) -->
+						<li class="siyaram-event siyaram-reveal" data-siyaram-reveal="card-left" data-siyaram-delay="0">
+							<div class="siyaram-event__card">
+								<img class="siyaram-event__frame" src="./assets/siyaram/images/events/event-card-frame.webp" alt="" draggable="false">
+								<div class="siyaram-event__body">
+									<span class="siyaram-event__date">15th Feb 2027</span>
+									<h3 class="siyaram-event__title">Musical Evening</h3>
+									<span class="siyaram-event__time">3:15 PM</span>
+								</div>
+							</div>
+							<div class="siyaram-event__info">
+								<span class="siyaram-event__place">Payal Bagh</span>
+								<span class="siyaram-event__address">Kala Kuan, Jaipur Road, Alwar (Rajasthan)</span>
+								<a class="siyaram-event__directions" href="https://maps.google.com/?q=Payal+Bagh+Kala+Kuan+Jaipur+Road+Alwar+Rajasthan" target="_blank" rel="noopener">
+									<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+									<span>Get Directions</span>
+								</a>
+							</div>
+							<img class="siyaram-event__ornament siyaram-event__ornament--left" src="./assets/siyaram/images/decorations/pillar-ornament-left.webp" alt="" draggable="false">
+							<img class="siyaram-event__lotus" src="./assets/siyaram/images/events/timeline-lotus-motif.webp" alt="" draggable="false">
+						</li>
+
+						<!-- 8. Bindora (At Residence) -->
+						<li class="siyaram-event siyaram-reveal" data-siyaram-reveal="card-right" data-siyaram-delay="80">
+							<div class="siyaram-event__card">
+								<img class="siyaram-event__frame" src="./assets/siyaram/images/events/event-card-frame.webp" alt="" draggable="false">
+								<div class="siyaram-event__body">
+									<span class="siyaram-event__date">15th Feb 2027</span>
+									<h3 class="siyaram-event__title">Bindora</h3>
+									<span class="siyaram-event__time">8:15 PM</span>
 								</div>
 							</div>
 							<div class="siyaram-event__info">
@@ -524,6 +583,20 @@
 			</section>
 
 		</div><!-- End .siyaram-page--a -->
+
+		<!-- ============ 2b. COUPLE MOMENT SECTION ============ -->
+		<section class="siyaram-flow siyaram-blessings" id="siyaram-blessings" aria-label="Forever Together">
+			<h2 class="siyaram-flow__heading siyaram-reveal" data-siyaram-reveal="zoom">Forever Together</h2>
+			<p class="siyaram-blessings__subtext siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="60">
+				Two hearts, one promise, and a lifetime of love and blessings.
+			</p>
+
+			<div class="siyaram-blessings__art siyaram-reveal" data-siyaram-reveal="rise" data-siyaram-delay="100">
+				<div class="pv-divine-frame">
+					<img src="./assets/WhatsApp Image 2026-12-21 at 12.49.46 PM.jpeg" alt="Divine Blessings — Pragya &amp; Vijay" loading="lazy">
+				</div>
+			</div>
+		</section>
 
 		<!-- ============ 2. ROYAL FAMILY SECTION (NO BOXES - ROYAL TYPOGRAPHY) ============ -->
 		<section class="siyaram-flow siyaram-family" id="siyaram-family" aria-label="Our Families">
