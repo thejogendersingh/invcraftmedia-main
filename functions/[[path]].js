@@ -55,7 +55,9 @@ export async function onRequest(context) {
     '/uditanshu-weds-shirali-4': '/uditanshu-weds-shirali-4/',
     '/uditanshu-weds-shirali-5': '/uditanshu-weds-shirali-5/',
     '/neha-weds-harsh': '/harsh-weds-neha/',
-    '/neha-weds-harsh/': '/harsh-weds-neha/'
+    '/neha-weds-harsh/': '/harsh-weds-neha/',
+    '/vijay-weds-pragya': '/pragya-weds-vijay/',
+    '/vijay-weds-pragya/': '/pragya-weds-vijay/'
   };
 
   const aliasTarget = aliasRedirects[pathname] || aliasRedirects[lowerPath];
