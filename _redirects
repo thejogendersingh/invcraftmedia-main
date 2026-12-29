@@ -550,3 +550,8 @@
 /ishika-weds-ayush              /ishika-weds-ayush/                                    302
 /ishika-weds-ayush/             /invitations/ishika-weds-ayush/index.html              200
 /ishika-weds-ayush/*            /invitations/ishika-weds-ayush/:splat                  200
+
+# Client: jatin-weds-neelu (Jatin Bhurani & Neelu Ramnani)
+/jatin-weds-neelu               /jatin-weds-neelu/                                     302
+/jatin-weds-neelu/              /invitations/jatin-weds-neelu/index.html               200
+/jatin-weds-neelu/*             /invitations/jatin-weds-neelu/:splat                   200
