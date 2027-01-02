@@ -555,3 +555,8 @@
 /jatin-weds-neelu               /jatin-weds-neelu/                                     302
 /jatin-weds-neelu/              /invitations/jatin-weds-neelu/index.html               200
 /jatin-weds-neelu/*             /invitations/jatin-weds-neelu/:splat                   200
+
+# Client: ankita-weds-manan (Ankita Gupta & Manan Malik)
+/ankita-weds-manan              /ankita-weds-manan/                                    302
+/ankita-weds-manan/             /invitations/ankita-weds-manan/index.html              200
+/ankita-weds-manan/*            /invitations/ankita-weds-manan/:splat                  200
