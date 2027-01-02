@@ -539,31 +539,51 @@
 			text-transform: none !important;
 		}
 		.siyaram-event__body {
-			padding-left: 16% !important;
-			padding-right: 16% !important;
+			padding-top: 18% !important;
+			padding-bottom: 31% !important;
+			padding-left: 14% !important;
+			padding-right: 14% !important;
 			text-align: center !important;
 			align-items: center !important;
 			justify-content: center !important;
 		}
 		.siyaram-event__body:not(.siyaram-event__body--combo) {
 			justify-content: center !important;
-			padding-top: calc(var(--siyaram-u) * 18 * var(--siyaram-card-k, 1)) !important;
-			padding-bottom: calc(var(--siyaram-u) * 18 * var(--siyaram-card-k, 1)) !important;
+		}
+		.siyaram-event__body--combo {
+			padding-top: 15% !important;
+			padding-bottom: 32% !important;
+			gap: 2px !important;
+		}
+		.siyaram-event__combo {
+			gap: 2px !important;
+		}
+		.siyaram-event__combo-sep {
+			margin: 1px 0 !important;
+			font-size: 10px !important;
 		}
 		.siyaram-event__body .siyaram-event__title {
-			font-size: clamp(10.5px, 2.4vw, 13px) !important;
-			line-height: 1.22 !important;
-			max-width: 84% !important;
-			margin: calc(var(--siyaram-u) * 3 * var(--siyaram-card-k, 1)) auto !important;
+			font-size: clamp(12px, 3vw, 15px) !important;
+			line-height: 1.25 !important;
+			max-width: 88% !important;
+			margin: 4px auto !important;
 			text-align: center !important;
+		}
+		.siyaram-event__body .siyaram-event__combo-title {
+			font-size: clamp(11px, 2.5vw, 13.5px) !important;
+			line-height: 1.18 !important;
+			margin: 0 auto 1px !important;
 		}
 		.siyaram-event__body .siyaram-event__time,
 		.siyaram-event__body .siyaram-event__combo-time {
-			font-size: clamp(9px, 1.9vw, 11px) !important;
-			line-height: 1.25 !important;
-			max-width: 90% !important;
+			font-size: clamp(10px, 2.2vw, 12px) !important;
+			line-height: 1.22 !important;
+			max-width: 92% !important;
 			margin: 0 auto !important;
 			text-align: center !important;
+		}
+		.siyaram-event__info {
+			padding-bottom: 14px !important;
 		}
 		.siyaram-invitation .siyaram-scrollcue {
 			z-index: 9998 !important;
