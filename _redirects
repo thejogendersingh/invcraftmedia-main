@@ -560,3 +560,8 @@
 /ankita-weds-manan              /ankita-weds-manan/                                    302
 /ankita-weds-manan/             /invitations/ankita-weds-manan/index.html              200
 /ankita-weds-manan/*            /invitations/ankita-weds-manan/:splat                  200
+
+# Client: nitesh-weds-minakshi (Nitesh Garg & Minakshi Mittal)
+/nitesh-weds-minakshi           /nitesh-weds-minakshi/                                 302
+/nitesh-weds-minakshi/          /invitations/nitesh-weds-minakshi/index.html           200
+/nitesh-weds-minakshi/*         /invitations/nitesh-weds-minakshi/:splat               200
